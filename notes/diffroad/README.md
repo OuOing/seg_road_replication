@@ -13,8 +13,8 @@
 | 2 | `01_diffusion_basics.md` | 扩散模型基础、前向加噪、反向去噪与条件引导 (直觉大白话) | 已完成 |
 | 3 | `02_dsa_fpn_encoder.md` | DSA-FPN 条件编码器：复用 v2 的 DSA 并融合特征金字塔 | 已完成 |
 | 4 | `03_pag_decoder.md` | PAGDecoder 解码器：渐进式注意力引导与掩码生成 | 已完成 |
-| 5 | `04_topology_metrics.md` | 拓扑评估指标：突破传统 IoU，学习 APLS 与 TOPO-F1 | 准备开启 🚀 |
-| 6 | `05_review_and_comparison.md` | 三篇论文大一统复习总结与演进脉络收口 | 待开始 |
+| 5 | `04_topology_metrics.md` | 拓扑评估指标：从 IoU/F1、PCS 到 APLS、TOPO-F1 与最短路径 | 已完成 |
+| 6 | `05_review_and_comparison.md` | 三篇论文大一统复习总结与演进脉络收口 | 准备开启 🚀 |
 
 ## 核心演进主线
 

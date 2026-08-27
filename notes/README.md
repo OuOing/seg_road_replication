@@ -65,9 +65,14 @@ Recall：0.6135
 | 顺序 | 笔记 | 内容 | 状态 |
 | :--- | :--- | :--- | :--- |
 | 0 | `diffroad/README.md` | 第三篇笔记索引与学习路线 | 已建立 |
-| 1 | `diffroad/00_paper_overview.md` | 条件去噪扩散模型原理、动机与与前两篇的演进关系 | 核心原理进行中 |
+| 1 | `diffroad/00_paper_overview.md` | 论文动机、整体结构、与前两篇的演进关系 | 已完成 |
+| 2 | `diffroad/01_diffusion_basics.md` | 前向加噪、反向去噪与条件引导 | 已完成 |
+| 3 | `diffroad/02_dsa_fpn_encoder.md` | DSA-FPN 条件编码器与多尺度融合 | 已完成 |
+| 4 | `diffroad/03_pag_decoder.md` | 渐进式注意力引导解码器 | 已完成 |
+| 5 | `diffroad/04_topology_metrics.md` | IoU/F1、APLS、TOPO-F1 与最短路径复习 | 已完成 |
+| 6 | `diffroad/05_review_and_comparison.md` | 三篇论文统一复习与对比 | 准备开启 |
 
-第二篇学习主线：
+三篇论文演进主线：
 
 ```text
 SRA 固定采样        -> DSA 可变形注意力
