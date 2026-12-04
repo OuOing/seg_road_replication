@@ -21,17 +21,21 @@ from model import SegRoad
 STRUCTURE = np.ones((3, 3), dtype=np.uint8)
 
 
-def paired_bootstrap(records, repeats=500):
+def paired_bootstrap(records, repeats=500, comparisons=None):
     """Resample source images together so their tiles and pairs stay clustered."""
+    if comparisons is None:
+        comparisons = {"route_minus_endpoint": ("route_grid", "endpoint_score"),
+                       "route_minus_line": ("route_grid", "line_mean")}
     sources = {}
     for index, record in enumerate(records):
         source = record["tile"].rsplit("_y", 1)[0]
         sources.setdefault(source, []).append(index)
     groups = list(sources.values())
     labels = np.array([row["label"] for row in records], dtype=int)
+    score_names = {name for pair in comparisons.values() for name in pair}
     scores = {name: np.array([row[name] for row in records], dtype=float)
-              for name in ("route_grid", "endpoint_score", "line_mean")}
-    differences = {"route_minus_endpoint": [], "route_minus_line": []}
+              for name in score_names}
+    differences = {name: [] for name in comparisons}
     generator = np.random.default_rng(2026)
     for _ in range(repeats):
         selected = np.concatenate([groups[index] for index in generator.integers(len(groups), size=len(groups))])
@@ -41,8 +45,8 @@ def paired_bootstrap(records, repeats=500):
             name: average_precision_score(labels[selected], values[selected])
             for name, values in scores.items()
         }
-        differences["route_minus_endpoint"].append(average_precision["route_grid"] - average_precision["endpoint_score"])
-        differences["route_minus_line"].append(average_precision["route_grid"] - average_precision["line_mean"])
+        for name, (first, second) in comparisons.items():
+            differences[name].append(average_precision[first] - average_precision[second])
     return {"source_images": len(groups), "repeats": repeats,
             "ap_difference_95_percentile_intervals": {
                 name: np.quantile(values, (.025, .975)).tolist()

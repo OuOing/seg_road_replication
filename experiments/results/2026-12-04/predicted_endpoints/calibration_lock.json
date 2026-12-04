@@ -1,0 +1,196 @@
+{
+  "fit_sources": [
+    "valid_22829035_15",
+    "valid_22978990_15",
+    "valid_24179245_15",
+    "valid_18028945_15",
+    "valid_10228690_15",
+    "valid_24929245_15",
+    "valid_25229245_15"
+  ],
+  "calibration_sources": [
+    "valid_24328810_15",
+    "valid_22528900_15",
+    "valid_10978795_15",
+    "valid_21929020_15",
+    "valid_25229230_15",
+    "valid_10978735_15",
+    "valid_23128930_15"
+  ],
+  "features": {
+    "endpoint": [
+      "endpoint_score"
+    ],
+    "line": [
+      "endpoint_score",
+      "line_mean",
+      "distance"
+    ],
+    "route": [
+      "endpoint_score",
+      "line_mean",
+      "distance",
+      "route_grid"
+    ],
+    "route_pcs": [
+      "endpoint_score",
+      "line_mean",
+      "distance",
+      "route_grid",
+      "pcs_line_mean"
+    ]
+  },
+  "parameters": {
+    "endpoint": {
+      "features": [
+        "endpoint_score"
+      ],
+      "mean": [
+        0.7253117035051349
+      ],
+      "scale": [
+        0.029003320789199732
+      ],
+      "classifier_coefficient": [
+        [
+          0.09138558410788486
+        ]
+      ],
+      "classifier_intercept": [
+        -0.9440692614998666
+      ],
+      "calibration_coefficient": [
+        [
+          2.493267030174144
+        ]
+      ],
+      "calibration_intercept": [
+        1.357837816028105
+      ]
+    },
+    "line": {
+      "features": [
+        "endpoint_score",
+        "line_mean",
+        "distance"
+      ],
+      "mean": [
+        0.7253117035051349,
+        0.30333556214476265,
+        97.80282121120939
+      ],
+      "scale": [
+        0.029003320789199698,
+        0.19663965627604585,
+        35.895671616009274
+      ],
+      "classifier_coefficient": [
+        [
+          0.06472327866823738,
+          0.3994580723310773,
+          -0.02161436087804926
+        ]
+      ],
+      "classifier_intercept": [
+        -0.9768869887621231
+      ],
+      "calibration_coefficient": [
+        [
+          0.5396050341950615
+        ]
+      ],
+      "calibration_intercept": [
+        -0.4476942140544109
+      ]
+    },
+    "route": {
+      "features": [
+        "endpoint_score",
+        "line_mean",
+        "distance",
+        "route_grid"
+      ],
+      "mean": [
+        0.7253117035051349,
+        0.30333556214476265,
+        97.80282121120939,
+        0.3547701815372732
+      ],
+      "scale": [
+        0.029003320789199698,
+        0.19663965627604585,
+        35.895671616009274,
+        0.22648896903180993
+      ],
+      "classifier_coefficient": [
+        [
+          0.04318294283944289,
+          0.17038139292055673,
+          0.003012361654670874,
+          0.6574208681894885
+        ]
+      ],
+      "classifier_intercept": [
+        -1.0588623544089952
+      ],
+      "calibration_coefficient": [
+        [
+          0.680843737182426
+        ]
+      ],
+      "calibration_intercept": [
+        -0.2612145619954022
+      ]
+    },
+    "route_pcs": {
+      "features": [
+        "endpoint_score",
+        "line_mean",
+        "distance",
+        "route_grid",
+        "pcs_line_mean"
+      ],
+      "mean": [
+        0.7253117035051349,
+        0.30333556214476265,
+        97.80282121120939,
+        0.3547701815372732,
+        0.3492362982431242
+      ],
+      "scale": [
+        0.029003320789199698,
+        0.19663965627604585,
+        35.895671616009274,
+        0.22648896903180993,
+        0.18374349050388952
+      ],
+      "classifier_coefficient": [
+        [
+          0.042566794336811896,
+          0.3717251869992522,
+          -0.000291223099221115,
+          0.6561035004767916,
+          -0.20645202363947587
+        ]
+      ],
+      "classifier_intercept": [
+        -1.0582239134005298
+      ],
+      "calibration_coefficient": [
+        [
+          0.6833376686259028
+        ]
+      ],
+      "calibration_intercept": [
+        -0.25931375364984866
+      ]
+    }
+  },
+  "risk_thresholds": {
+    "endpoint": null,
+    "line": null,
+    "route": null,
+    "route_pcs": null
+  },
+  "risk_rule": "calibration disconnected cohort: >=30 accepts, empirical false fraction <=0.1"
+}

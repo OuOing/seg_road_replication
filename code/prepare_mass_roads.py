@@ -5,6 +5,7 @@ import hashlib
 import json
 import random
 import re
+import shutil
 import time
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -32,7 +33,7 @@ def download(url, destination):
 
 
 def download_pair(task):
-    root, split, name = task
+    root, split, name, reuse = task
     stem = f"{split}_{Path(name).stem}"
     records = []
     for remote_folder, local_folder, extension in (
@@ -41,6 +42,10 @@ def download_pair(task):
         remote_name = Path(name).stem + extension
         url = f"{BASE_URL}/{split}/{remote_folder}/{remote_name}"
         destination = root / local_folder / (stem + extension)
+        if reuse and not destination.exists():
+            cached = reuse / local_folder / destination.name
+            if cached.exists():
+                shutil.copyfile(cached, destination)
         download(url, destination)
         records.append({
             "split": split, "url": url,
@@ -57,6 +62,8 @@ def main():
     parser.add_argument("--train-count", type=int, default=64)
     parser.add_argument("--valid-count", type=int, default=14)
     parser.add_argument("--test-count", type=int, default=0)
+    parser.add_argument("--reuse-dir", type=Path)
+    parser.add_argument("--include-train-list", type=Path)
     parser.add_argument("--seed", type=int, default=42)
     args = parser.parse_args()
     root = Path(args.output_dir)
@@ -74,9 +81,16 @@ def main():
         names = sorted(set(re.findall(r'([0-9]+_[0-9]+\.tiff)', index, re.I)))
         if len(names) < count:
             raise ValueError(f"Requested {count} {split} images, found {len(names)}")
-        selected = sorted(random.Random(args.seed).sample(names, count))
+        included = []
+        if split == "train" and args.include_train_list:
+            included = sorted({name.removeprefix("train_") + ".tiff"
+                               for name in args.include_train_list.read_text().split()})
+            if not set(included) <= set(names) or len(included) > count:
+                raise ValueError("Included training sources must exist and fit within train-count")
+        remaining = sorted(set(names) - set(included))
+        selected = sorted(included + random.Random(args.seed).sample(remaining, count - len(included)))
         with ThreadPoolExecutor(max_workers=4) as executor:
-            tasks = [(root, split, name) for name in selected]
+            tasks = [(root, split, name, args.reuse_dir) for name in selected]
             for records in executor.map(download_pair, tasks):
                 manifest["files"].extend(records)
         (root / "splits" / f"{split}.txt").write_text(

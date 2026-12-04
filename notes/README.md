@@ -76,6 +76,8 @@ Recall：0.6135
 
 2026-12-04 新实验见[自主实验结果](../experiments/2026-12-04_autonomous_results.md)。已完成 Massachusetts 独立测试和局部路线评分诊断，论文写作与实验顺序见[第一篇论文路线](09_first_paper_fast_track.md)。
 
+后续[预测端点与校准实验](../experiments/2026-12-04_predicted_endpoint_results.md)发现端点定位误差是当前瓶颈，修复筛选条件未通过。已据此安排扩大训练数据的有限实验。
+
 三篇论文演进主线：
 
 ```text
