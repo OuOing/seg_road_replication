@@ -16,6 +16,10 @@ def parse_args():
     parser.add_argument("--checkpoint", required=True)
     parser.add_argument("--image", required=True)
     parser.add_argument("--output", required=True)
+    parser.add_argument(
+        "--probability-output",
+        help="Optionally save the model-grid road probabilities as a NumPy .npy file.",
+    )
     parser.add_argument("--model-size", choices=("s", "m", "l"), default="s")
     parser.add_argument("--image-height", type=int, default=512)
     parser.add_argument("--image-width", type=int, default=512)
@@ -48,6 +52,12 @@ def main():
     with torch.no_grad():
         seg_out, _ = model(image.to(device))
         probability = torch.sigmoid(seg_out)[0, 0].cpu().numpy()
+
+    if args.probability_output:
+        probability_path = Path(args.probability_output)
+        probability_path.parent.mkdir(parents=True, exist_ok=True)
+        np.save(probability_path, probability)
+        print(f"Saved road probabilities to {probability_path}")
 
     prediction = (probability >= args.threshold).astype(np.uint8) * 255
     output = Image.fromarray(prediction).resize(original_size, Image.NEAREST)

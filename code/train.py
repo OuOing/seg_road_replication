@@ -146,12 +146,18 @@ def parse_args(argv=None):
     parser.add_argument("--num-workers", type=int, default=0)
     parser.add_argument("--log-interval", type=int, default=200)
     parser.add_argument("--seed", type=int, default=42)
+    parser.add_argument(
+        "--patience", type=int, default=0,
+        help="Stop after this many epochs without validation IoU improvement; 0 disables.",
+    )
     parser.add_argument("--device", choices=DEVICE_CHOICES, default="auto")
     return parser.parse_args(argv)
 
 
 def main():
     args = parse_args()
+    if args.patience < 0:
+        raise ValueError("--patience must be nonnegative")
     set_seed(args.seed)
     device = select_device(args.device)
     pairs = collect_image_mask_pairs(args.image_dir, args.mask_dir)
@@ -220,7 +226,15 @@ def main():
             set_optimizer_learning_rate(optimizer, args.resume_learning_rate)
         start_epoch = checkpoint["epoch"] + 1
         if not args.reset_best_on_resume:
-            best_iou = checkpoint.get("metrics", {}).get("iou", -1.0)
+            best_checkpoint = checkpoint
+            recorded_best = checkpoint.get("best_iou", checkpoint.get("metrics", {}).get("iou", -1.0))
+            historical_path = Path(args.resume).with_name("best.pt")
+            if historical_path.exists():
+                historical = torch.load(historical_path, map_location="cpu")
+                if historical.get("metrics", {}).get("iou", -1.0) == recorded_best:
+                    best_checkpoint = historical
+            best_iou = best_checkpoint.get("metrics", {}).get("iou", -1.0)
+            torch.save(best_checkpoint, output_dir / "best.pt")
         print(f"Resuming from epoch {checkpoint['epoch']}: {args.resume}")
         if args.resume_learning_rate is not None:
             print(f"Overriding resumed learning rate: {args.resume_learning_rate}")
@@ -229,6 +243,7 @@ def main():
 
     print(f"Using device: {device}")
     print(f"Training samples: {len(train_dataset)}; validation samples: {len(val_dataset)}")
+    epochs_without_improvement = 0
     for epoch in range(start_epoch, args.epochs + 1):
         train_metrics = run_epoch(
             model,
@@ -265,17 +280,26 @@ def main():
             f"{val_metrics['elapsed_seconds']:.0f}s"
         )
 
+        improved = val_metrics["iou"] > best_iou
+        if improved:
+            best_iou = val_metrics["iou"]
+            epochs_without_improvement = 0
+        else:
+            epochs_without_improvement += 1
         checkpoint = {
             "epoch": epoch,
             "model": model.state_dict(),
             "optimizer": optimizer.state_dict(),
             "args": vars(args),
             "metrics": val_metrics,
+            "best_iou": best_iou,
         }
         torch.save(checkpoint, output_dir / "last.pt")
-        if val_metrics["iou"] > best_iou:
-            best_iou = val_metrics["iou"]
+        if improved:
             torch.save(checkpoint, output_dir / "best.pt")
+        if args.patience and epochs_without_improvement >= args.patience:
+            print(f"Early stopping after {epochs_without_improvement} epochs without improvement.", flush=True)
+            break
 
 
 if __name__ == "__main__":

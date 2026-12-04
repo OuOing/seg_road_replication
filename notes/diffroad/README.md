@@ -15,6 +15,10 @@
 | 4 | `03_pag_decoder.md` | PAGDecoder 解码器：渐进式注意力引导与掩码生成 | 已完成 |
 | 5 | `04_topology_metrics.md` | 拓扑评估指标：从 IoU/F1、PCS 到 APLS、TOPO-F1 与最短路径 | 已完成 |
 | 6 | `05_review_and_comparison.md` | 三篇论文大一统复习总结与演进脉络收口 | 准备开启 🚀 |
+| 7 | [道路拓扑与置信度](06_topology_confidence.md) | 用阈值扫描衡量端点连通稳定性 | 已验证合成示例 |
+| 8 | [文献核查与研究方向](07_literature_and_research_direction.md) | 先例、创新边界与验证方案 | 已完成范围内检索 |
+
+2026-12-04 补充[真实数据实验](../../experiments/2026-12-04_autonomous_results.md)，包括分割独立测试和路线评分诊断。
 
 ## 核心演进主线
 

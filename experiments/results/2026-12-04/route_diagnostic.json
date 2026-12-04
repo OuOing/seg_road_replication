@@ -1,0 +1,40 @@
+{
+  "checkpoint": "runs/mass_roads/autonomous/pcs_on/best.pt",
+  "split": "test",
+  "tiles": 60,
+  "pairs": 1551,
+  "positive_fraction": 0.5983236621534493,
+  "protocol": "GT skeleton endpoints, 8-neighbor local mask connectivity; diagnostic only",
+  "scores": {
+    "endpoint_score": {
+      "average_precision": 0.6830279585152632,
+      "roc_auc": 0.6054668041180052
+    },
+    "endpoint_grid": {
+      "average_precision": 0.6671074430271731,
+      "roc_auc": 0.6003487020534676
+    },
+    "line_mean": {
+      "average_precision": 0.8284320030774539,
+      "roc_auc": 0.7187084878507777
+    },
+    "route_grid": {
+      "average_precision": 0.8910013870364891,
+      "roc_auc": 0.8498894739026954
+    }
+  },
+  "bootstrap": {
+    "source_images": 33,
+    "repeats": 500,
+    "ap_difference_95_percentile_intervals": {
+      "route_minus_endpoint": [
+        0.14033371999647534,
+        0.26450824634979003
+      ],
+      "route_minus_line": [
+        0.025588694566186742,
+        0.09777160440380886
+      ]
+    }
+  }
+}

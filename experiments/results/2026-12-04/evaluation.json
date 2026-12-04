@@ -1,0 +1,140 @@
+{
+  "initial": {
+    "checkpoint": "runs\\mass_roads\\segroad-s-tiles\\best.pt",
+    "epoch": 37,
+    "sha256": "07898ed8b8e9d0336b37a28fc54946a772d4b4cbc593b3f08a0a2d5fbb6ed3d6",
+    "threshold": 0.7,
+    "validation": {
+      "threshold": 0.7,
+      "iou": 0.4436425641792948,
+      "f1": 0.6146154721345466,
+      "precision": 0.6154627743544517,
+      "recall": 0.613770599379464,
+      "accuracy": 0.9468746488056456,
+      "predicted_positive_ratio": 0.06883024790930349,
+      "target_positive_ratio": 0.06902001396058077
+    },
+    "validation_fixed_05": {
+      "threshold": 0.5,
+      "iou": 0.43178668860976643,
+      "f1": 0.603143830317297,
+      "precision": 0.517980140350905,
+      "recall": 0.7218223473631118,
+      "accuracy": 0.934438705444333,
+      "predicted_positive_ratio": 0.09618165757920978,
+      "target_positive_ratio": 0.06902001396058077
+    },
+    "test": {
+      "threshold": 0.7,
+      "iou": 0.4646647401774874,
+      "f1": 0.6344997470427731,
+      "precision": 0.6233688454113541,
+      "recall": 0.6460354870131904,
+      "accuracy": 0.965022919669983,
+      "predicted_positive_ratio": 0.048702620594950174,
+      "target_positive_ratio": 0.04699385247262963
+    },
+    "test_fixed_05": {
+      "threshold": 0.5,
+      "iou": 0.44691807139096357,
+      "f1": 0.6177516821593054,
+      "precision": 0.5275971152505057,
+      "recall": 0.7450671372940408,
+      "accuracy": 0.9566690700124442,
+      "predicted_positive_ratio": 0.06636422777932782,
+      "target_positive_ratio": 0.04699385247262963
+    }
+  },
+  "pcs_on": {
+    "checkpoint": "runs\\mass_roads\\autonomous\\pcs_on\\best.pt",
+    "epoch": 55,
+    "sha256": "ef676c9614858d982b4b60ad01d7e542bf2555a360090e738a8f28dbd107eb5d",
+    "threshold": 0.7,
+    "validation": {
+      "threshold": 0.7,
+      "iou": 0.48614227329040866,
+      "f1": 0.6542337768296916,
+      "precision": 0.6325452792524067,
+      "recall": 0.677462483676844,
+      "accuracy": 0.9505757831391806,
+      "predicted_positive_ratio": 0.07392114306253078,
+      "target_positive_ratio": 0.06902001396058077
+    },
+    "validation_fixed_05": {
+      "threshold": 0.5,
+      "iou": 0.46432968747067366,
+      "f1": 0.6341873088253035,
+      "precision": 0.5441380159438408,
+      "recall": 0.7599516787213653,
+      "accuracy": 0.9394893040732704,
+      "predicted_positive_ratio": 0.09639443291558131,
+      "target_positive_ratio": 0.06902001396058077
+    },
+    "test": {
+      "threshold": 0.7,
+      "iou": 0.5074178296012486,
+      "f1": 0.6732277965391844,
+      "precision": 0.6555630125236255,
+      "recall": 0.6918710383768824,
+      "accuracy": 0.9684369353210025,
+      "predicted_positive_ratio": 0.0495965832215047,
+      "target_positive_ratio": 0.04699385247262963
+    },
+    "test_fixed_05": {
+      "threshold": 0.5,
+      "iou": 0.48875240050638985,
+      "f1": 0.6565932170601484,
+      "precision": 0.5754672647551978,
+      "recall": 0.7643463308071576,
+      "accuracy": 0.9624271955079223,
+      "predicted_positive_ratio": 0.062418109435343094,
+      "target_positive_ratio": 0.04699385247262963
+    }
+  },
+  "pcs_off": {
+    "checkpoint": "runs\\mass_roads\\autonomous\\pcs_off\\best.pt",
+    "epoch": 48,
+    "sha256": "aef7cf13957e91a44e6a4c0272e22dcb8b06cbc1a0df9a728ae24f9d6fa45df3",
+    "threshold": 0.7,
+    "validation": {
+      "threshold": 0.7,
+      "iou": 0.4783539419383683,
+      "f1": 0.6471439503332649,
+      "precision": 0.6372755274708133,
+      "recall": 0.6573229151907757,
+      "accuracy": 0.9505256168426001,
+      "predicted_positive_ratio": 0.07119124276297412,
+      "target_positive_ratio": 0.06902001396058077
+    },
+    "validation_fixed_05": {
+      "threshold": 0.5,
+      "iou": 0.4605086376496677,
+      "f1": 0.6306140069153855,
+      "precision": 0.5440464977151921,
+      "recall": 0.7499435242862785,
+      "accuracy": 0.9393612392364957,
+      "predicted_positive_ratio": 0.09514097183469714,
+      "target_positive_ratio": 0.06902001396058077
+    },
+    "test": {
+      "threshold": 0.7,
+      "iou": 0.502973350764923,
+      "f1": 0.6693043665234055,
+      "precision": 0.6518152149110789,
+      "recall": 0.6877580185938923,
+      "accuracy": 0.9680617282720371,
+      "predicted_positive_ratio": 0.049585216980672434,
+      "target_positive_ratio": 0.04699385247262963
+    },
+    "test_fixed_05": {
+      "threshold": 0.5,
+      "iou": 0.48424282766129945,
+      "f1": 0.6525115464209417,
+      "precision": 0.5682667921006544,
+      "recall": 0.7660822846927418,
+      "accuracy": 0.9616559000512631,
+      "predicted_positive_ratio": 0.06335256321359918,
+      "target_positive_ratio": 0.04699385247262963
+    }
+  }
+}

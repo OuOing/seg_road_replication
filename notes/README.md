@@ -71,6 +71,10 @@ Recall：0.6135
 | 4 | `diffroad/03_pag_decoder.md` | 渐进式注意力引导解码器 | 已完成 |
 | 5 | `diffroad/04_topology_metrics.md` | IoU/F1、APLS、TOPO-F1 与最短路径复习 | 已完成 |
 | 6 | `diffroad/05_review_and_comparison.md` | 三篇论文统一复习与对比 | 准备开启 |
+| 7 | [道路拓扑与置信度](diffroad/06_topology_confidence.md) | 用阈值扫描衡量端点连通稳定性 | 已验证合成示例 |
+| 8 | [文献核查与研究方向](diffroad/07_literature_and_research_direction.md) | 先例、创新边界与验证方案 | 已完成范围内检索 |
+
+2026-12-04 新实验见[自主实验结果](../experiments/2026-12-04_autonomous_results.md)。已完成 Massachusetts 独立测试和局部路线评分诊断，论文写作与实验顺序见[第一篇论文路线](09_first_paper_fast_track.md)。
 
 三篇论文演进主线：
 
@@ -87,11 +91,11 @@ PCS                -> 继续保留，强化连通性
 
 1. **Seg-Road (v1)**: [MDPI Remote Sensing (2023)](https://www.mdpi.com/2072-4292/15/6/1602)
    * 本地文件：`docs/Seg-Road A Segmentation Network for Road Extraction Based on Transformer and CNN with Connectivity Structures.pdf`
-2. **SegRoadV2**: [Taylor & Francis - International Journal of Digital Earth (2025)](https://www.tandfonline.com/doi/full/10.1080/17538947.2025.2458425)
+2. **SegRoadV2**: [Taylor & Francis - International Journal of Digital Earth (2025)](https://www.tandfonline.com/doi/full/10.1080/17538947.2025.2480267)
    * 本地文件：`docs/SegRoadv2 - hybrid deformable self-attention and convolutional network for road extraction with connectivity structure.pdf`
-3. **DiffRoad**: [IEEE Transactions on Geoscience and Remote Sensing (2026)](https://ieeexplore.ieee.org/document/10444004) / [ResearchGate](https://www.researchgate.net/publication/378418047_DiffRoad_A_Conditional_Diffusion-Based_Network_for_Accurate_Road_Extraction)
+3. **DiffRoad**: [IEEE Transactions on Geoscience and Remote Sensing (2026)](https://doi.org/10.1109/TGRS.2026.3687930) / [作者代码仓库](https://github.com/Yu-zhengbo/DiffRoad)
    * 本地文件：`docs/DiffRoad - A Conditional Diffusion-Based Network for Accurate Road Extraction.pdf`
-4. **FDMamba**: [Taylor & Francis - International Journal of Digital Earth (2026)](https://www.tandfonline.com/doi/full/10.1080/17538947.2026.2626262)
+4. **FDMamba**: [Taylor & Francis - GIScience & Remote Sensing (2026)](https://www.tandfonline.com/doi/full/10.1080/15481603.2026.2691462)
    * 本地文件：`docs/FDMamba - frequency-enhanced deformable Mamba for topology-aware road extraction.pdf`
 
 学习顺序：
