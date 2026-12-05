@@ -40,6 +40,13 @@ def set_optimizer_learning_rate(optimizer, learning_rate):
         group["lr"] = learning_rate
 
 
+def save_checkpoint(checkpoint, destination):
+    destination = Path(destination)
+    temporary = destination.with_suffix(destination.suffix + ".part")
+    torch.save(checkpoint, temporary)
+    temporary.replace(destination)
+
+
 def run_epoch(
     model,
     loader,
@@ -234,7 +241,7 @@ def main():
                 if historical.get("metrics", {}).get("iou", -1.0) == recorded_best:
                     best_checkpoint = historical
             best_iou = best_checkpoint.get("metrics", {}).get("iou", -1.0)
-            torch.save(best_checkpoint, output_dir / "best.pt")
+            save_checkpoint(best_checkpoint, output_dir / "best.pt")
         print(f"Resuming from epoch {checkpoint['epoch']}: {args.resume}")
         if args.resume_learning_rate is not None:
             print(f"Overriding resumed learning rate: {args.resume_learning_rate}")
@@ -294,9 +301,9 @@ def main():
             "metrics": val_metrics,
             "best_iou": best_iou,
         }
-        torch.save(checkpoint, output_dir / "last.pt")
+        save_checkpoint(checkpoint, output_dir / "last.pt")
         if improved:
-            torch.save(checkpoint, output_dir / "best.pt")
+            save_checkpoint(checkpoint, output_dir / "best.pt")
         if args.patience and epochs_without_improvement >= args.patience:
             print(f"Early stopping after {epochs_without_improvement} epochs without improvement.", flush=True)
             break
