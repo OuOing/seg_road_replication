@@ -1,6 +1,6 @@
 {
   "phase": "stage_1",
-  "updated_unix": 1796471489.4387174,
+  "updated_unix": 1796474283.1587377,
   "command": [
     "C:\\Users\\21373\\Documents\\Codex\\2026-08-16\\https-github-com-ouoing-seg-road\\seg_road_replication\\.venv\\Scripts\\python.exe",
     "-u",
@@ -40,6 +40,10 @@
     "--seed",
     "42",
     "--device",
-    "cuda"
+    "cuda",
+    "--resume",
+    "runs\\mass_roads\\full_1108\\stage_1\\last.pt",
+    "--resume-learning-rate",
+    "0.0001"
   ]
 }

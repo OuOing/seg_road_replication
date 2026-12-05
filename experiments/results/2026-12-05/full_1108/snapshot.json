@@ -1,5 +1,5 @@
 {
-  "snapshot_unix": 1796471945.6957042,
+  "snapshot_unix": 1796475287.3579588,
   "phase_at_snapshot": "stage_1",
   "training_complete": false,
   "source_manifest_sha256_lf": "5b6ef6539413bd5b9d5cd7171e8aed8dd0d50626224704727e5b54aa4c54d2e2",
@@ -34,19 +34,27 @@
     },
     {
       "path": "status.json",
-      "sha256": "5d07dd91cca5c69ae8f653ccf029be9e21b12bd732dadb30bd2a49babd94b4b8"
+      "sha256": "9abdd8f3f9d9e6f4b6208e22ab26409d54754dfa311d1e32297845f24c979145"
     },
     {
       "path": "cuda_execution_change.json",
-      "sha256": "fb085f36a6334833af5d026194a6ab7d43d386113c5da6a19e63c4c7d3952329"
+      "sha256": "1170611986eee50f0841afbd668c928fe3124c6baefe0026fd2d59283d796ecc"
+    },
+    {
+      "path": "execution_events.jsonl",
+      "sha256": "91be5d47e6153cb8a83838d13f7c3767abe14e3a0920908a169f6d2da388b12f"
     },
     {
       "path": "stage_1_command.json",
-      "sha256": "f8ae93bc93c7408ecae37a1cf32416d853adbf9d8474208aa01390a9f67bb096"
+      "sha256": "64f93e9e929828c11570366083e26d2da13e3743af3051b9b8cf5933e2779185"
     },
     {
       "path": "stage_1.log",
-      "sha256": "de1040cabe3da23636a458490af93d346c3866a5556be6ed9be56a4b2f9fdb77"
+      "sha256": "9acaf1eb527d250a5fbcad2832d18d8b17b72f0a8d139b17ac6ed0c92460763b"
+    },
+    {
+      "path": "stage_1_model_backup.json",
+      "sha256": "ebca5b0eb6c8dcdebffd74aa6702cfc26625d5a8c7e2d567cfd47b59bffd3293"
     }
   ],
   "hash_policy": "Text normalize CRLF to LF, as in export_research_results",

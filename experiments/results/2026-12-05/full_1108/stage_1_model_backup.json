@@ -1,0 +1,7 @@
+{
+  "epoch": 4,
+  "source_checkpoint_sha256": "c99526c096cd241b89a0d9223215bebad8333846d69ebf8f8c3b6bd87ccc7505",
+  "model_only_sha256": "644b86b389c580a62011c3f60b9c2d6dac7746b9c4c92ea00186edf163d17a79",
+  "bytes": 15979744,
+  "note": "Portable inference weights; full optimizer resume still uses best.pt or last.pt"
+}

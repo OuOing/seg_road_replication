@@ -146,8 +146,8 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--from-scratch", action="store_true",
                         help="Explicitly initialize a new baseline when the previous segmentation weights are unavailable")
-    parser.add_argument("--cuda-launch-blocking", choices=("0", "1"), default="0",
-                        help="Use 1 only for synchronous CUDA debugging; normal training uses 0")
+    parser.add_argument("--cuda-launch-blocking", choices=("0", "1"), default="1",
+                        help="Keep 1 for this host after an asynchronous cuBLAS failure; 0 is an explicit override")
     args = parser.parse_args()
     os.environ["CUDA_LAUNCH_BLOCKING"] = args.cuda_launch_blocking
     os.environ["OMP_NUM_THREADS"] = "2"

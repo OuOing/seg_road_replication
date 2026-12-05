@@ -1,6 +1,6 @@
 {
   "previous_mode": "1",
-  "selected_mode": "0",
+  "selected_mode": "1",
   "warmup_steps": 3,
   "measured_steps": 40,
   "training_tiles": 2,
@@ -27,5 +27,12 @@
     "loss": 1.3131369054317474,
     "elapsed_seconds": 8.128441200002271
   },
-  "note": "Two independent short runs while sharing GPU with main training. Not a publishable speed benchmark. Switch only after a complete epoch checkpoint."
+  "note": "Two independent short runs while sharing GPU with main training. Not a publishable speed benchmark. Switch only after a complete epoch checkpoint.",
+  "switch_completed": true,
+  "resumed_epoch": 1,
+  "validation_iou_before_switch": 0.45627932676130667,
+  "async_mode_abandoned": true,
+  "failure": "CUBLAS_STATUS_INTERNAL_ERROR during incomplete epoch 5",
+  "recovery_epoch": 4,
+  "gpu_smoke_test_passed": true
 }

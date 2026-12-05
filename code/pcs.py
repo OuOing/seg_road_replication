@@ -21,8 +21,8 @@ def generate_pcs_labels_numpy(road_mask: np.ndarray, r: int = 2) -> np.ndarray:
     H, W = road_mask.shape
     pcs_label = np.zeros((8, H, W), dtype=np.uint8)
     
-    # 8 directions offsets: (dy, dx)
-    # 0: Top-Left, 1: Top, 2: Top-Right, 3: Left, 4: Right, 5: Bottom-Left, 6: Bottom, 7: Bottom-Right
+    # These are content-shift offsets. At (y, x), the queried neighbor is
+    # (y - dy, x - dx); channel 0 therefore queries the bottom-right neighbor.
     directions = [
         (-r, -r), (-r, 0), (-r, r),
         (0, -r),           (0, r),
@@ -121,8 +121,8 @@ def reverse_mapping_numpy(pcs_pred: np.ndarray, r: int = 2, threshold: float = 0
         # If connection exists, both current pixel and neighbor pixel are road pixels
         seg_out[active_y, active_x] = 1
         
-        target_y = active_y + dy
-        target_x = active_x + dx
+        target_y = active_y - dy
+        target_x = active_x - dx
         
         valid = (target_y >= 0) & (target_y < H) & (target_x >= 0) & (target_x < W)
         seg_out[target_y[valid], target_x[valid]] = 1
@@ -156,6 +156,8 @@ def reverse_mapping_pytorch(pcs_pred: "torch.Tensor", r: int = 2, threshold: flo
     ]
     
     for idx, (dy, dx) in enumerate(directions):
+        # Labels query the opposite of the content shift used by the generator.
+        dy, dx = -dy, -dx
         mask = pcs_pred[:, idx] >= threshold  # (B, H, W) boolean mask
         
         # 1. Current pixels where connectivity is true
@@ -199,8 +201,8 @@ if __name__ == "__main__":
     pcs_labels = generate_pcs_labels_numpy(mock_road, r=2)
     print(f"\nGenerated PCS labels shape: {pcs_labels.shape}")
     
-    # Let's inspect the Top-Left channel (direction idx = 0: dy=-2, dx=-2)
-    print("\nTop-Left connectivity channel (should have 1s along diagonal except top-left limits):")
+    # Channel 0 shifts content up-left and queries the bottom-right neighbor.
+    print("\nChannel 0: bottom-right neighbor connectivity (except bottom-right limits):")
     print(pcs_labels[0])
     
     # Reverse map back to segmentation

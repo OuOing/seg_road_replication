@@ -2,6 +2,8 @@
 
 本篇笔记整理了关于 **像素连通性结构 (Pixel Connectivity Structure, PCS)** 的核心知识点、数学公式以及 Python 代码中的基础函数应用。
 
+2026-12-05 实现方向核查：`code/pcs.py` 的 `directions` 存放掩码内容的平移量，查询当前像素的真实邻居时要取相反方向。通道零的内容平移为左上，实际查询邻居为右下。标签生成的数组和训练通道顺序保持不变，反向映射已修正相反方向的错误。现有分割结果使用分割头推理，未采用这段反向映射。下文数学公式中的 `dy_d, dx_d` 指真实邻居偏移，等于代码平移量的负值。
+
 ---
 
 ## 1. 核心概念与背景
@@ -59,11 +61,11 @@ directions = [
 for idx, (dy, dx) in enumerate(directions):
     shifted = np.zeros_like(road_mask)
     # 通过边界裁剪获取平移切片，防止越界
-    # 最终计算并集：当前点与平移后的邻居点进行与操作
+    # 最终计算交集：当前点与平移后的邻居点进行与操作
     pcs_label[idx] = road_mask & shifted
 ```
 
-在推理时，通过反向映射（Reverse Mapping），若预测通道 `d` 的连通值大于设定阈值，则将当前坐标 `(y, x)` 及其邻居 `(y + dy, x + dx)` 的分割值均设为 1，以此减少分割图的断裂。
+在推理时，通过反向映射（Reverse Mapping），若预测通道 `d` 的连通值大于设定阈值，则将当前坐标 `(y, x)` 及其邻居 `(y - shift_dy, x - shift_dx)` 的分割值均设为 1。这里 `shift_dy, shift_dx` 来自代码 `directions`，表示内容平移。没有任何已支持连接的孤立道路点不能仅由 PCS 反向映射恢复，不能因此将反向映射当作完整道路标签的通用无损重建。
 
 ---
 
@@ -664,8 +666,8 @@ active_y, active_x = np.where(pcs_pred[idx] >= threshold)
 ```python
 seg_out[active_y, active_x] = 1
 
-target_y = active_y + dy
-target_x = active_x + dx
+target_y = active_y - dy
+target_x = active_x - dx
 seg_out[target_y[valid], target_x[valid]] = 1
 ```
 

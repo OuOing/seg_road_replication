@@ -37,5 +37,9 @@
   "--seed",
   "42",
   "--device",
-  "cuda"
+  "cuda",
+  "--resume",
+  "runs\\mass_roads\\full_1108\\stage_1\\last.pt",
+  "--resume-learning-rate",
+  "0.0001"
 ]

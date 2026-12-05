@@ -3,7 +3,10 @@
 import hashlib
 import io
 import json
+import os
 from pathlib import Path
+import subprocess
+import sys
 import time
 
 import torch
@@ -48,7 +51,37 @@ def main():
         lines = log.read_text(encoding="utf-8", errors="replace").splitlines() if log.exists() else []
         print(json.dumps({"phase": phase, "latest_log_line": lines[-1] if lines else None,
                           "portable_backups": list(signatures)}), flush=True)
-        if phase in ("complete", "failed", "stopped"):
+        if phase == "failed" and not (root / "STOP_REQUESTED").exists():
+            error = state.get("error", "")
+            training_failure = "CalledProcessError" in error and "code/train.py" in error
+            failures = root / "automatic_gpu_recoveries.jsonl"
+            attempts = len(failures.read_text().splitlines()) if failures.exists() else 0
+            last_trace = ""
+            for stage in ("stage_2", "stage_1"):
+                candidate = root / f"{stage}.log"
+                if candidate.exists():
+                    last_trace = candidate.read_text(encoding="utf-8", errors="replace").rsplit("Traceback (most recent call last)", 1)[-1]
+                    break
+            retryable = any(message in last_trace for message in (
+                "CUBLAS_STATUS_INTERNAL_ERROR", "an illegal instruction was encountered"))
+            if training_failure and retryable and attempts < 2:
+                initialization = json.loads((root / "initialization.json").read_text())
+                command = [sys.executable, "-u", "code/run_full_training.py", "--cuda-launch-blocking", "1"]
+                if initialization["from_scratch"]:
+                    command.append("--from-scratch")
+                with (root / "full_training_recovery_runner.log").open("a", encoding="utf-8") as stream:
+                    process = subprocess.Popen(command, stdout=stream, stderr=subprocess.STDOUT,
+                                               creationflags=subprocess.CREATE_NO_WINDOW if os.name == "nt" else 0)
+                with failures.open("a", encoding="utf-8") as stream:
+                    stream.write(json.dumps({"attempt": attempts + 1, "started_unix": time.time(),
+                                             "pid": process.pid, "cuda_launch_blocking": "1",
+                                             "reason": last_trace[-1000:]}) + "\n")
+                time.sleep(10)
+                if process.poll() is not None:
+                    print(json.dumps({"recovery_process_exit": process.returncode}), flush=True)
+                    break
+                continue
+        if phase in ("complete", "failed", "stopped") or (root / "STOP_REQUESTED").exists():
             break
         time.sleep(45)
 

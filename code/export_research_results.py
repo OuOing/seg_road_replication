@@ -12,7 +12,7 @@ import torch
 
 def artifact_hash(path):
     contents = path.read_bytes()
-    if path.suffix in (".json", ".csv", ".txt"):
+    if path.suffix in (".json", ".jsonl", ".csv", ".txt", ".log"):
         contents = contents.replace(b"\r\n", b"\n")
     return hashlib.sha256(contents).hexdigest()
 
@@ -68,7 +68,7 @@ def main():
             if (visual / name).exists():
                 copy(visual / name, Path("visual_head") / name)
     manifest = {"exported_files": files,
-                "sha256_policy": "JSON/CSV/TXT normalize CRLF to LF before hashing; other files hash raw bytes",
+                "sha256_policy": "JSON/JSONL/CSV/TXT/LOG normalize CRLF to LF before hashing; other files hash raw bytes",
                 "scope": "Exploratory development results. Test sources have informed subsequent study design.",
                 "excluded": ["source imagery", "dense feature caches", "model weights", "full candidate CSVs"]}
     environment = {"python": platform.python_version(), "system": platform.system(),
