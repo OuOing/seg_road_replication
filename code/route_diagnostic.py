@@ -1,4 +1,4 @@
-"""Diagnose local mask connectivity using privileged ground-truth road endpoints."""
+"""Diagnose local mask connectivity using privileged ground-truth skeleton points."""
 
 import argparse
 import csv
@@ -148,7 +148,7 @@ def main():
     summary = {"checkpoint": args.checkpoint, "split": args.split,
                "tiles": len(dataset), "pairs": len(records),
                "positive_fraction": float(labels.mean()),
-               "protocol": "GT skeleton endpoints, 8-neighbor local mask connectivity; diagnostic only",
+               "protocol": "GT skeleton control points (not degree-one endpoints), 8-neighbor local mask connectivity; diagnostic only",
                "scores": {}}
     for name in ("endpoint_score", "endpoint_grid", "line_mean", "route_grid"):
         scores = np.array([row[name] for row in records])

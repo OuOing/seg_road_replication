@@ -1,0 +1,45 @@
+{
+  "scope": "Post-hoc ground-truth geometry audit, no feature/model/repair selection",
+  "note": "Curved true routes can have low straight-line overlap. This is not an edge-existence label or a repair evaluation.",
+  "cohorts": {
+    "all": {
+      "count": 11243,
+      "mean_line_road_fraction": 0.18793606414004552,
+      "mean_line_within_4_pixels_fraction": 0.3162100961656654,
+      "fraction_below_half_within_4_pixels": 0.7675887218713866,
+      "line_within_4_pixels_fraction_quantiles": [
+        0.0,
+        0.06976744186046512,
+        0.22077922077922077,
+        0.4653121562156216,
+        1.0
+      ]
+    },
+    "reachable": {
+      "count": 4004,
+      "mean_line_road_fraction": 0.36680525689895227,
+      "mean_line_within_4_pixels_fraction": 0.5748247560882317,
+      "fraction_below_half_within_4_pixels": 0.4902597402597403,
+      "line_within_4_pixels_fraction_quantiles": [
+        0.0,
+        0.28223450454007104,
+        0.5102040816326531,
+        1.0,
+        1.0
+      ]
+    },
+    "reachable_predicted_disconnected": {
+      "count": 3529,
+      "mean_line_road_fraction": 0.36226433519769224,
+      "mean_line_within_4_pixels_fraction": 0.5703406158201246,
+      "fraction_below_half_within_4_pixels": 0.49362425616321903,
+      "line_within_4_pixels_fraction_quantiles": [
+        0.0,
+        0.2826086956521739,
+        0.5064102564102564,
+        0.983739837398374,
+        1.0
+      ]
+    }
+  }
+}

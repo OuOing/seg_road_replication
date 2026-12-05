@@ -1,0 +1,303 @@
+{
+  "fit_sources": [
+    "valid_22829035_15",
+    "valid_22978990_15",
+    "valid_24179245_15",
+    "valid_18028945_15",
+    "valid_10228690_15",
+    "valid_24929245_15",
+    "valid_25229245_15"
+  ],
+  "calibration_sources": [
+    "valid_24328810_15",
+    "valid_22528900_15",
+    "valid_10978795_15",
+    "valid_21929020_15",
+    "valid_25229230_15",
+    "valid_10978735_15",
+    "valid_23128930_15"
+  ],
+  "features": {
+    "endpoint": [
+      "endpoint_score"
+    ],
+    "line": [
+      "endpoint_score",
+      "line_mean",
+      "distance"
+    ],
+    "route": [
+      "endpoint_score",
+      "line_mean",
+      "distance",
+      "route_grid"
+    ],
+    "route_pcs": [
+      "endpoint_score",
+      "line_mean",
+      "distance",
+      "route_grid",
+      "pcs_line_mean"
+    ],
+    "line_geometry": [
+      "endpoint_score",
+      "line_mean",
+      "distance",
+      "minimum_alignment",
+      "minimum_trace_steps"
+    ],
+    "route_geometry": [
+      "endpoint_score",
+      "line_mean",
+      "distance",
+      "minimum_alignment",
+      "minimum_trace_steps",
+      "route_grid"
+    ]
+  },
+  "parameters": {
+    "endpoint": {
+      "features": [
+        "endpoint_score"
+      ],
+      "mean": [
+        0.4047661597004852
+      ],
+      "scale": [
+        0.2828141937690129
+      ],
+      "classifier_coefficient": [
+        [
+          1.0280333020786772
+        ]
+      ],
+      "classifier_intercept": [
+        -1.1491945919299802
+      ],
+      "calibration_coefficient": [
+        [
+          0.8416768548496215
+        ]
+      ],
+      "calibration_intercept": [
+        -0.23840895451307811
+      ]
+    },
+    "line": {
+      "features": [
+        "endpoint_score",
+        "line_mean",
+        "distance"
+      ],
+      "mean": [
+        0.4047661597004852,
+        0.24128324254418626,
+        97.80282121120939
+      ],
+      "scale": [
+        0.2828141937690127,
+        0.2068739452752383,
+        35.895671616009274
+      ],
+      "classifier_coefficient": [
+        [
+          0.8368259282153357,
+          0.49741339638422827,
+          -0.006468853894164192
+        ]
+      ],
+      "classifier_intercept": [
+        -1.1680837637530146
+      ],
+      "calibration_coefficient": [
+        [
+          0.7828342343230968
+        ]
+      ],
+      "calibration_intercept": [
+        -0.2678492347659398
+      ]
+    },
+    "route": {
+      "features": [
+        "endpoint_score",
+        "line_mean",
+        "distance",
+        "route_grid"
+      ],
+      "mean": [
+        0.4047661597004852,
+        0.24128324254418626,
+        97.80282121120939,
+        0.24136732329084715
+      ],
+      "scale": [
+        0.2828141937690127,
+        0.2068739452752383,
+        35.895671616009274,
+        0.24292583726001304
+      ],
+      "classifier_coefficient": [
+        [
+          0.17794837975486294,
+          0.2674496862923642,
+          0.028220297139441845,
+          0.9939899188983989
+        ]
+      ],
+      "classifier_intercept": [
+        -1.182788199917727
+      ],
+      "calibration_coefficient": [
+        [
+          0.8284360705435252
+        ]
+      ],
+      "calibration_intercept": [
+        -0.14641685258677817
+      ]
+    },
+    "route_pcs": {
+      "features": [
+        "endpoint_score",
+        "line_mean",
+        "distance",
+        "route_grid",
+        "pcs_line_mean"
+      ],
+      "mean": [
+        0.4047661597004852,
+        0.24128324254418626,
+        97.80282121120939,
+        0.24136732329084715,
+        0.300379132958796
+      ],
+      "scale": [
+        0.2828141937690127,
+        0.2068739452752383,
+        35.895671616009274,
+        0.24292583726001304,
+        0.1973053660004404
+      ],
+      "classifier_coefficient": [
+        [
+          0.17835647423281245,
+          0.2577546551719643,
+          0.028582712180555813,
+          0.9933962189227493,
+          0.009615671620818809
+        ]
+      ],
+      "classifier_intercept": [
+        -1.1825288964186806
+      ],
+      "calibration_coefficient": [
+        [
+          0.8288785362066454
+        ]
+      ],
+      "calibration_intercept": [
+        -0.14621092570624006
+      ]
+    },
+    "line_geometry": {
+      "features": [
+        "endpoint_score",
+        "line_mean",
+        "distance",
+        "minimum_alignment",
+        "minimum_trace_steps"
+      ],
+      "mean": [
+        0.4047661597004852,
+        0.24128324254418626,
+        97.80282121120939,
+        -0.012710874274082356,
+        0.0019312475859405175
+      ],
+      "scale": [
+        0.2828141937690127,
+        0.2068739452752383,
+        35.895671616009274,
+        0.09793799679142966,
+        0.0982471791578018
+      ],
+      "classifier_coefficient": [
+        [
+          0.8388934906208942,
+          0.4978836461153151,
+          -0.006450440169785973,
+          0.02778571404367219,
+          -0.09462529522958177
+        ]
+      ],
+      "classifier_intercept": [
+        -1.1696474964820645
+      ],
+      "calibration_coefficient": [
+        [
+          0.7889175504906698
+        ]
+      ],
+      "calibration_intercept": [
+        -0.2579922708258873
+      ]
+    },
+    "route_geometry": {
+      "features": [
+        "endpoint_score",
+        "line_mean",
+        "distance",
+        "minimum_alignment",
+        "minimum_trace_steps",
+        "route_grid"
+      ],
+      "mean": [
+        0.4047661597004852,
+        0.24128324254418626,
+        97.80282121120939,
+        -0.012710874274082356,
+        0.0019312475859405175,
+        0.24136732329084715
+      ],
+      "scale": [
+        0.2828141937690127,
+        0.2068739452752383,
+        35.895671616009274,
+        0.09793799679142966,
+        0.0982471791578018,
+        0.24292583726001304
+      ],
+      "classifier_coefficient": [
+        [
+          0.17807280051335325,
+          0.26674930918980577,
+          0.028684052730265284,
+          -0.018315484280705487,
+          -0.06784603381704826,
+          0.9926863486195963
+        ]
+      ],
+      "classifier_intercept": [
+        -1.1826571473958338
+      ],
+      "calibration_coefficient": [
+        [
+          0.8286874579060751
+        ]
+      ],
+      "calibration_intercept": [
+        -0.14725149637187812
+      ]
+    }
+  },
+  "risk_thresholds": {
+    "endpoint": null,
+    "line": null,
+    "route": null,
+    "route_pcs": null,
+    "line_geometry": null,
+    "route_geometry": null
+  },
+  "risk_rule": "calibration disconnected cohort: >=30 accepts, empirical false fraction <=0.1"
+}

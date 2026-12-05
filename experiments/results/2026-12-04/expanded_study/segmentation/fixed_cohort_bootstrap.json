@@ -1,0 +1,10 @@
+{
+  "source_images": 49,
+  "repeats": 500,
+  "ap_difference_95_percentile_intervals": {
+    "expanded_minus_old_route_geometry": [
+      0.16908619564685792,
+      0.2755570946917287
+    ]
+  }
+}

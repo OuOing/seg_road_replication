@@ -20,6 +20,8 @@ FEATURES = {
     "line": ["endpoint_score", "line_mean", "distance"],
     "route": ["endpoint_score", "line_mean", "distance", "route_grid"],
     "route_pcs": ["endpoint_score", "line_mean", "distance", "route_grid", "pcs_line_mean"],
+    "line_geometry": ["endpoint_score", "line_mean", "distance", "minimum_alignment", "minimum_trace_steps"],
+    "route_geometry": ["endpoint_score", "line_mean", "distance", "minimum_alignment", "minimum_trace_steps", "route_grid"],
 }
 
 
@@ -69,13 +71,21 @@ def select_risk_threshold(labels, probabilities):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--data-dir", default="runs/mass_roads/predicted_endpoints")
+    parser.add_argument("--validation-sources", default="data/mass_roads_probe/splits/valid.txt")
+    parser.add_argument("--source-split-seed", type=int, default=42)
+    parser.add_argument("--output-dir", type=Path)
     args = parser.parse_args()
     root = Path(args.data_dir)
+    output = args.output_dir or root
+    output.mkdir(parents=True, exist_ok=True)
     validation = read_records(root / "valid_pairs.csv")
-    sources = sorted({row["source"] for row in validation})
+    features = {name: columns for name, columns in FEATURES.items() if set(columns) <= set(validation[0])}
+    sources = sorted(Path(args.validation_sources).read_text().split())
     if len(sources) != 14:
-        raise ValueError(f"Expected candidates from all 14 validation sources, got {len(sources)}")
-    sources = list(np.random.default_rng(42).permutation(sources))
+        raise ValueError(f"Expected 14 validation source IDs, got {len(sources)}")
+    if not {row["source"] for row in validation} <= set(sources):
+        raise ValueError("Candidate source IDs do not match the declared validation split")
+    sources = list(np.random.default_rng(args.source_split_seed).permutation(sources))
     fit_sources, calibration_sources = sources[:7], sources[7:]
     fitting = [row for row in validation if row["source"] in fit_sources]
     calibration = [row for row in validation if row["source"] in calibration_sources]
@@ -87,7 +97,7 @@ def main():
     models = {}
     parameters = {}
     risk_locks = {}
-    for name, columns in FEATURES.items():
+    for name, columns in features.items():
         model = make_pipeline(StandardScaler(), LogisticRegression(C=1, max_iter=1000, random_state=42))
         model.fit(matrix(fitting, columns), fitted_labels)
         logits = model.decision_function(matrix(calibration, columns)).reshape(-1, 1)
@@ -107,10 +117,11 @@ def main():
             "calibration_intercept": calibrator.intercept_.tolist(),
         }
     lock = {"fit_sources": fit_sources, "calibration_sources": calibration_sources,
-            "features": FEATURES, "parameters": parameters, "risk_thresholds": risk_locks,
+            "source_split_seed": args.source_split_seed,
+            "features": features, "parameters": parameters, "risk_thresholds": risk_locks,
             "risk_rule": "calibration disconnected cohort: >=30 accepts, empirical false fraction <=0.1"}
-    (root / "calibration_lock.json").write_text(json.dumps(lock, indent=2), encoding="utf-8")
-    joblib.dump(models, root / "calibrators.joblib")
+    (output / "calibration_lock.json").write_text(json.dumps(lock, indent=2), encoding="utf-8")
+    joblib.dump(models, output / "calibrators.joblib")
     print("Calibration sources, models and repair thresholds locked before reading test candidates.", flush=True)
     test = read_records(root / "test_pairs.csv")
     labels = np.array([row["label"] for row in test], dtype=int)
@@ -124,7 +135,7 @@ def main():
             "disconnected": probability_metrics(labels[disconnected], values[disconnected])}
     output_records = []
     model_probabilities = {}
-    for name, columns in FEATURES.items():
+    for name, columns in features.items():
         model, calibrator = models[name]
         raw = model.predict_proba(matrix(test, columns))[:, 1]
         logits = model.decision_function(matrix(test, columns)).reshape(-1, 1)
@@ -148,7 +159,7 @@ def main():
                                    "end_row": row["end_row"], "end_column": row["end_column"],
                                    "label": row["label"], "pred_connected": row["pred_connected"],
                                    "probability": float(value)})
-    with (root / "test_probabilities.csv").open("w", newline="", encoding="utf-8") as stream:
+    with (output / "test_probabilities.csv").open("w", newline="", encoding="utf-8") as stream:
         writer = csv.DictWriter(stream, fieldnames=list(output_records[0]))
         writer.writeheader()
         writer.writerows(output_records)
@@ -157,10 +168,12 @@ def main():
          **{name: float(values[index]) for name, values in model_probabilities.items()}}
         for index, row in enumerate(test)
     ]
-    summary["bootstrap"] = paired_bootstrap(
-        bootstrap_records, comparisons={"route_minus_line": ("route", "line"),
-                                        "route_pcs_minus_line": ("route_pcs", "line")})
-    (root / "calibration_results.json").write_text(json.dumps(summary, indent=2), encoding="utf-8")
+    comparisons = {"route_minus_line": ("route", "line"),
+                   "route_pcs_minus_line": ("route_pcs", "line")}
+    if "route_geometry" in model_probabilities:
+        comparisons["route_geometry_minus_line_geometry"] = ("route_geometry", "line_geometry")
+    summary["bootstrap"] = paired_bootstrap(bootstrap_records, comparisons=comparisons)
+    (output / "calibration_results.json").write_text(json.dumps(summary, indent=2), encoding="utf-8")
     print(json.dumps({name: value["test_risk"] for name, value in summary["models"].items()}, indent=2))
 
 

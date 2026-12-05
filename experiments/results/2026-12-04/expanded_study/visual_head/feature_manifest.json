@@ -1,0 +1,31 @@
+{
+  "checkpoint": "runs/mass_roads/expanded_256/best.pt",
+  "sha256": "0f3d1a95a9e2cce9a799e6cb97afe9ba3ff5375d7b124137d0b72fb4e75f25af",
+  "visual_layout": "endpoint mean, endpoint absolute difference, 16-point straight-line mean",
+  "scalar_columns": [
+    "endpoint_score",
+    "line_mean",
+    "distance",
+    "minimum_alignment",
+    "minimum_trace_steps",
+    "pcs_line_mean",
+    "route_grid"
+  ],
+  "splits": {
+    "train": {
+      "tiles": 576,
+      "pairs": 14310,
+      "positive_fraction": 0.3471698113207547
+    },
+    "valid": {
+      "tiles": 126,
+      "pairs": 4628,
+      "positive_fraction": 0.33167675021607607
+    },
+    "test": {
+      "tiles": 441,
+      "pairs": 11243,
+      "positive_fraction": 0.3561327047940941
+    }
+  }
+}

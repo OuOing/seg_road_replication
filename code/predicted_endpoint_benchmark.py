@@ -16,6 +16,29 @@ from dataset import RoadDataset, collect_image_mask_pairs, select_pairs_from_lis
 from device import select_device
 from model import SegRoad
 from route_diagnostic import STRUCTURE, score_pairs
+from route_confidence import NEIGHBORS_8
+
+
+def endpoint_direction(skeleton, start, maximum_steps=16):
+    previous = None
+    current = start
+    steps = 0
+    if not skeleton[start]:
+        return np.zeros(2), steps
+    for _ in range(maximum_steps):
+        neighbors = []
+        for row_offset, column_offset in NEIGHBORS_8:
+            point = (current[0] + row_offset, current[1] + column_offset)
+            if (0 <= point[0] < skeleton.shape[0] and 0 <= point[1] < skeleton.shape[1]
+                    and point != previous and skeleton[point]):
+                neighbors.append(point)
+        if len(neighbors) != 1:
+            break
+        previous, current = current, neighbors[0]
+        steps += 1
+    outward = np.array(start, dtype=float) - np.array(current, dtype=float)
+    norm = np.linalg.norm(outward)
+    return outward / norm if norm else outward, steps
 
 
 def predicted_pairs(probability, generator, threshold=.7, maximum=64):
@@ -37,28 +60,48 @@ def predicted_pairs(probability, generator, threshold=.7, maximum=64):
     return candidates
 
 
-def labeled_candidates(probability, pcs, target, candidates):
+def reference_labels(target, candidates, radii=(8,)):
     truth_components, count = ndimage.label(target, structure=STRUCTURE)
     distance, nearest = ndimage.distance_transform_edt(~target, return_indices=True)
+    point_information = {}
+    for point in {point for pair in candidates for point in pair}:
+        component = int(truth_components[tuple(nearest[:, point[0], point[1]])]) if count else 0
+        point_information[point] = (float(distance[point]), component)
+    result = {}
+    for radius in radii:
+        labels = []
+        for start, end in candidates:
+            start_distance, start_component = point_information[start]
+            end_distance, end_component = point_information[end]
+            start_matched = bool(start_component and start_distance <= radius)
+            end_matched = bool(end_component and end_distance <= radius)
+            label = int(start_matched and end_matched and start_component == end_component)
+            labels.append((label, start_matched, end_matched))
+        result[radius] = labels
+    return result
+
+
+def labeled_candidates(probability, pcs, target, candidates):
     predicted_components, _ = ndimage.label(probability >= .7, structure=STRUCTURE)
-    pairs = []
-    matches = []
-    for start, end in candidates:
-        start_matched = bool(count and distance[start] <= 8)
-        end_matched = bool(count and distance[end] <= 8)
-        start_component = int(truth_components[tuple(nearest[:, start[0], start[1]])]) if start_matched else 0
-        end_component = int(truth_components[tuple(nearest[:, end[0], end[1]])]) if end_matched else 0
-        label = int(start_matched and end_matched and start_component == end_component)
-        pairs.append((start, end, label))
-        matches.append((start_matched, end_matched))
+    skeleton = skeletonize(probability >= .7)
+    directions = {point: endpoint_direction(skeleton, point)
+                  for candidate in candidates for point in candidate}
+    truth = reference_labels(target, candidates)[8]
+    pairs = [(start, end, label) for (start, end), (label, _, _) in zip(candidates, truth)]
     records = score_pairs(probability, pairs)
-    for record, (start, end, _), (start_matched, end_matched) in zip(records, pairs, matches):
+    for record, (start, end, _), (_, start_matched, end_matched) in zip(records, pairs, truth):
         rows, columns = line(*start, *end)
+        direction = np.array(end, dtype=float) - np.array(start, dtype=float)
+        direction /= np.linalg.norm(direction)
+        first_direction, first_steps = directions[start]
+        second_direction, second_steps = directions[end]
         record.update({
             "start_matched": int(start_matched), "end_matched": int(end_matched),
             "pred_connected": int(bool(predicted_components[start]) and predicted_components[start] == predicted_components[end]),
             "distance": float(np.linalg.norm(np.array(start) - np.array(end))),
             "pcs_line_mean": float(pcs[:, rows, columns].max(axis=0).mean()),
+            "minimum_alignment": float(min(np.dot(first_direction, direction), np.dot(second_direction, -direction))),
+            "minimum_trace_steps": min(first_steps, second_steps),
         })
     return records
 

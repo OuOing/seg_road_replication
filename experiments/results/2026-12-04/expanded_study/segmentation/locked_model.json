@@ -1,0 +1,16 @@
+{
+  "checkpoint": "runs\\mass_roads\\expanded_256\\best.pt",
+  "sha256": "0f3d1a95a9e2cce9a799e6cb97afe9ba3ff5375d7b124137d0b72fb4e75f25af",
+  "epoch": 65,
+  "threshold": 0.7,
+  "validation": {
+    "threshold": 0.7,
+    "iou": 0.5215488414701263,
+    "f1": 0.6855498676310193,
+    "precision": 0.6828574412805051,
+    "recall": 0.6882637106583297,
+    "accuracy": 0.9564214736696245,
+    "predicted_positive_ratio": 0.06956645420619398,
+    "target_positive_ratio": 0.06902001396058077
+  }
+}

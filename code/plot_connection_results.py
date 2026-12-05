@@ -17,15 +17,23 @@ from sklearn.metrics import average_precision_score, precision_recall_curve, roc
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--data-dir", default="runs/mass_roads/predicted_endpoints")
+    parser.add_argument("--geometry", action="store_true", help="Compare the stronger geometry baselines.")
     args = parser.parse_args()
     root = Path(args.data_dir)
     with (root / "test_probabilities.csv").open(newline="", encoding="utf-8") as stream:
         records = list(csv.DictReader(stream))
     figure, axes = plt.subplots(1, 3, figsize=(14, 4.4), layout="constrained")
-    for name, label, color in (("endpoint", "Endpoint", "#777777"),
-                               ("line", "Line features", "#d97706"),
-                               ("route", "Line + route", "#2563eb")):
+    comparisons = (("endpoint", "Endpoint", "#777777"),
+                   ("line", "Line features", "#d97706"),
+                   ("route", "Line + route", "#2563eb"))
+    if args.geometry:
+        comparisons = (("endpoint", "Endpoint", "#777777"),
+                       ("line_geometry", "Line + geometry", "#d97706"),
+                       ("route_geometry", "Geometry + route", "#2563eb"))
+    for name, label, color in comparisons:
         rows = [row for row in records if row["model"] == name]
+        if not rows:
+            raise ValueError(f"Missing model predictions: {name}")
         target = np.array([int(float(row["label"])) for row in rows])
         probability = np.array([float(row["probability"]) for row in rows])
         precision, recall, _ = precision_recall_curve(target, probability)
@@ -50,9 +58,10 @@ def main():
         axis.set_ylim(0, 1)
         axis.grid(alpha=.2)
         axis.legend(fontsize=8, loc="best")
-    figure.savefig(root / "connection_diagnostic.png", dpi=200)
+    filename = "connection_diagnostic_geometry.png" if args.geometry else "connection_diagnostic.png"
+    figure.savefig(root / filename, dpi=200)
     plt.close(figure)
-    print(root / "connection_diagnostic.png")
+    print(root / filename)
 
 
 if __name__ == "__main__":

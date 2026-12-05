@@ -1,0 +1,26 @@
+{
+  "sources": 49,
+  "repeats": 500,
+  "paired_percentile_intervals_95": {
+    "pcs_on_minus_off": {
+      "cldice": [
+        -0.0019119024167326192,
+        0.008445542111763729
+      ],
+      "bidirectional_path_similarity": [
+        -0.007181164797936789,
+        0.010973722764230686
+      ]
+    },
+    "expanded_minus_pcs_on": {
+      "cldice": [
+        0.02595300873048137,
+        0.041822333825163406
+      ],
+      "bidirectional_path_similarity": [
+        0.035949610486500624,
+        0.07044401108001846
+      ]
+    }
+  }
+}

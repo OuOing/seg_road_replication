@@ -1,0 +1,247 @@
+{
+  "exported_files": [
+    {
+      "path": "segmentation/evaluation.json",
+      "bytes": 1153,
+      "sha256": "4cfdd80e93bb5420eba1d16db39dd9e976b7f6aaeac84d7d7942aca9beac904f"
+    },
+    {
+      "path": "segmentation/locked_model.json",
+      "bytes": 506,
+      "sha256": "8e2c7ab60c3bb2627fa103b5dc074fcaeecc4d4a5e654406a1599944a160208c"
+    },
+    {
+      "path": "segmentation/status.json",
+      "bytes": 62,
+      "sha256": "89fd6d111170df40c61f533a453bf3fffaa8562a7edec4f6540ead87cec50c0b"
+    },
+    {
+      "path": "segmentation/command.json",
+      "bytes": 905,
+      "sha256": "fc4487494cd4bfe5df4a010e6b10a9b43603ca01b604c62876c4cceceab8cb53"
+    },
+    {
+      "path": "segmentation/validation.csv",
+      "bytes": 1065,
+      "sha256": "0b9618e3651eaeca1302a64397f621aabd9f27464c426bcd13536c5770f2b0c0"
+    },
+    {
+      "path": "segmentation/test.csv",
+      "bytes": 371,
+      "sha256": "950d10670a355d2fad47f6116a78d3c48a72bc1b727493af733440b17fbdab23"
+    },
+    {
+      "path": "segmentation/fixed_cohort_bootstrap.json",
+      "bytes": 203,
+      "sha256": "f68b35b0bf05b1ce017799a5022661e62fd42e00f4ea6eddcf19ed6b5cc488e4"
+    },
+    {
+      "path": "original_geometry/protocol.json",
+      "bytes": 816,
+      "sha256": "a762656ac9514b3d9f950d8669b2ef1f17eaf6a3d0d7bd9beef5516585c12280"
+    },
+    {
+      "path": "original_geometry/calibration_lock.json",
+      "bytes": 6740,
+      "sha256": "2ad8107509691d8fd0aaf536dd379e8e3ff4c163c14b682158771e3193236e2c"
+    },
+    {
+      "path": "original_geometry/calibration_results.json",
+      "bytes": 35285,
+      "sha256": "a18e364b73b19bfc2c06d49f7931d566b411bdde19f177e6f978fb482ef2f571"
+    },
+    {
+      "path": "expanded_actual/protocol.json",
+      "bytes": 793,
+      "sha256": "415aaad6c34a81b120f7973f8a03e9f73abcef2a1dfc415145b2eb24afc5726c"
+    },
+    {
+      "path": "expanded_actual/calibration_lock.json",
+      "bytes": 6747,
+      "sha256": "12e1729c269e4404e79618c9e362f6c4ef68c0735bea786a04a457d71eb2f934"
+    },
+    {
+      "path": "expanded_actual/calibration_results.json",
+      "bytes": 35379,
+      "sha256": "48cfcf147b52fa7f9b877c16ca492f4762297653e7f9d18de7d0a79caece29aa"
+    },
+    {
+      "path": "expanded_fixed/protocol.json",
+      "bytes": 823,
+      "sha256": "dea0623e032243107531a4892f94b78c51660f2e0a9dbae0e4152e2d9de7365a"
+    },
+    {
+      "path": "expanded_fixed/calibration_lock.json",
+      "bytes": 6743,
+      "sha256": "7ecdf3fcc4c22696c82847b23597bf9f8988fd130c45b8e0d4e887be64e31d8c"
+    },
+    {
+      "path": "expanded_fixed/calibration_results.json",
+      "bytes": 48585,
+      "sha256": "e6d8b091f48335708d7695bda0e39d6430c1b00ce801ce5ef4e14814f6662cef"
+    },
+    {
+      "path": "sensitivity/calibration_split_sensitivity.csv",
+      "bytes": 6933,
+      "sha256": "c66d742c1998d8782864ad7b72d2c9aff04b1de147a78723adb847623b5b30c0"
+    },
+    {
+      "path": "sensitivity/matching_radius_sensitivity.csv",
+      "bytes": 1218,
+      "sha256": "b4799e00a8cfa8ec1fe077c74cc328f3b185877ffd135491d80d753177ccf2d1"
+    },
+    {
+      "path": "data_audit.json",
+      "bytes": 802,
+      "sha256": "01b9198540845567d5195cee45c82831f31295dc298162d1ce22783605a494f1"
+    },
+    {
+      "path": "candidate_geometry_audit.json",
+      "bytes": 1479,
+      "sha256": "f291a4a931c9dc4fdd079fc2c4a283bf5b1c3334964b74a8a9dd3abc59ed1d84"
+    },
+    {
+      "path": "topology/summary.json",
+      "bytes": 3870,
+      "sha256": "149d75c98a2c77ea625465f668e6a0f4fa006ba1b4acb0a418716eadb97d72b8"
+    },
+    {
+      "path": "topology/bootstrap.json",
+      "bytes": 564,
+      "sha256": "4c71e5d49658dee7c957fe1ba4cbf5a74db2501c6986add0bc4ef483e0ebf305"
+    },
+    {
+      "path": "topology/initial_per_tile.csv",
+      "bytes": 38009,
+      "sha256": "6f408d6859cae5dbe26ff9899ee738a3d8fa0bc1f3dc7ad38ebe1f0ba9b7633e"
+    },
+    {
+      "path": "topology/pcs_on_per_tile.csv",
+      "bytes": 37967,
+      "sha256": "68d6722af247ee83ab49b65dcbd6eb547806608c0a3475be5639563fa760d869"
+    },
+    {
+      "path": "topology/pcs_off_per_tile.csv",
+      "bytes": 38067,
+      "sha256": "88ee64bb222943b939765f774f91364260666f6ca308a0f38d9abbdc94e9d1ba"
+    },
+    {
+      "path": "topology/expanded_256_per_tile.csv",
+      "bytes": 38167,
+      "sha256": "cdabc8c6180c2801e96dce8310f7701fcc308d865de0a58b57a6626fd2b01de4"
+    },
+    {
+      "path": "spacenet_graph_pilot/summary.json",
+      "bytes": 14099,
+      "sha256": "c6b1e50ef88ea608142c3fc6154f2288902a4cc5fe2f77ea52e45c2bd13d2f2d"
+    },
+    {
+      "path": "spacenet_graph_pilot/graph_example.png",
+      "bytes": 191908,
+      "sha256": "6cf10e7fab25d7f5d7a99600f3066df36d0846c3cdd50b6afd2cbb8a034e063c"
+    },
+    {
+      "path": "spacenet_graph_pilot/vector_manifest.json",
+      "bytes": 888,
+      "sha256": "610bb7928de03d9e9d8a80b1024e1ed8d977c1b39762ffc114d9f5edb27727be"
+    },
+    {
+      "path": "segmentation/train_256_sources.txt",
+      "bytes": 4864,
+      "sha256": "3fe79db3bf1a3414f2f9c574c5f387a91ddb281139b123128131853a559bc120"
+    },
+    {
+      "path": "visual_head/train_64_sources.txt",
+      "bytes": 1216,
+      "sha256": "a34f564f0679d13ac2216e2e36acdaf0c9508461a5b3403a18d05f8ef51d10e4"
+    },
+    {
+      "path": "visual_head/feature_manifest.json",
+      "bytes": 782,
+      "sha256": "50d4c1195be1a0c6d6b90c11030db5658c8d1b27f228e800a093df40eed3e0c6"
+    },
+    {
+      "path": "visual_head/results.json",
+      "bytes": 37802,
+      "sha256": "0cc4d2f1743cce63b79dc14a83ed7ae361e8bc0b2e4c1a68245e5efef39fd17e"
+    },
+    {
+      "path": "visual_head/status.json",
+      "bytes": 53,
+      "sha256": "d28b1db6a090df51f4be8688aa32a0d5985243512a2e06656b0e2868e8746a1c"
+    },
+    {
+      "path": "visual_head/training_history.csv",
+      "bytes": 7542,
+      "sha256": "283ec9b49a2f56d9d788528442e67560f7ce6d94192f7cfa083fbac6287d947c"
+    },
+    {
+      "path": "visual_head/seed_42_scalar_route_lock.json",
+      "bytes": 740,
+      "sha256": "efbf081aa1949a3e0fc20be1c4d815b2b11c33968f1f4bb43e4f2996430c63fb"
+    },
+    {
+      "path": "visual_head/seed_42_visual_no_route_lock.json",
+      "bytes": 747,
+      "sha256": "263b99cda72f748b796f67dc98be10da424772c734a43f4bf180ad2613975e0c"
+    },
+    {
+      "path": "visual_head/seed_42_visual_route_lock.json",
+      "bytes": 742,
+      "sha256": "bc5df1716db50353f3402439096b985bce1b6b6bac737014f11afa8c8aa85460"
+    },
+    {
+      "path": "visual_head/seed_43_scalar_route_lock.json",
+      "bytes": 741,
+      "sha256": "63233bf4108acd3f3e2d200561eb57b0fdd7e18d54f524806a4cfc46382e8dbd"
+    },
+    {
+      "path": "visual_head/seed_43_visual_no_route_lock.json",
+      "bytes": 749,
+      "sha256": "5fc24c4661761786ddec6645f3ee967958ab5019c8a82186f09ad561907cb1a0"
+    },
+    {
+      "path": "visual_head/seed_43_visual_route_lock.json",
+      "bytes": 742,
+      "sha256": "0c46d651a449213b697504d2f20caac00270d779d09e0b9cd081af036422b966"
+    },
+    {
+      "path": "visual_head/seed_44_scalar_route_lock.json",
+      "bytes": 741,
+      "sha256": "2d95045a6faf9bfcdea28dc6855de57a27272beaa9ecb9b561a672ed403a42d7"
+    },
+    {
+      "path": "visual_head/seed_44_visual_no_route_lock.json",
+      "bytes": 748,
+      "sha256": "bc33ae3cacc77f94ba8164b764469479c66da80e4acfb692187cc866aba20482"
+    },
+    {
+      "path": "visual_head/seed_44_visual_route_lock.json",
+      "bytes": 831,
+      "sha256": "cd10a531f66d5facf5c87dd668d20c2161a3283f57e4302b3c3ec35e05d71a91"
+    },
+    {
+      "path": "visual_head/paired_comparison.json",
+      "bytes": 811,
+      "sha256": "5285ebcbae2451d830e0afc5597f6ed7c75fd756fc4f2f263e6415a12c5596cc"
+    },
+    {
+      "path": "visual_head/connection_diagnostic.png",
+      "bytes": 136226,
+      "sha256": "a460ace22e97c468365b7a141984f6770a15fed2e065740a43204ed0cb1a0ae6"
+    },
+    {
+      "path": "environment.json",
+      "bytes": 434,
+      "sha256": "d97612530fddda9fa090a8c03d84bb94b38eadb09c892dd1a1456cef9d26e175"
+    }
+  ],
+  "sha256_policy": "JSON/CSV/TXT normalize CRLF to LF before hashing; other files hash raw bytes",
+  "scope": "Exploratory development results. Test sources have informed subsequent study design.",
+  "excluded": [
+    "source imagery",
+    "dense feature caches",
+    "model weights",
+    "full candidate CSVs"
+  ]
+}

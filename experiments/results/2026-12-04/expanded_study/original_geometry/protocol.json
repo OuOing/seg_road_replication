@@ -1,0 +1,26 @@
+{
+  "checkpoint": "runs/mass_roads/autonomous/pcs_on/best.pt",
+  "sha256": "ef676c9614858d982b4b60ad01d7e542bf2555a360090e738a8f28dbd107eb5d",
+  "prediction_threshold": 0.7,
+  "match_radius": 8,
+  "seed": 42,
+  "splits": {
+    "valid": {
+      "tiles": 126,
+      "nonempty_tiles": 115,
+      "pairs": 5617,
+      "positive_fraction": 0.27790635570589284,
+      "both_endpoints_matched_fraction": 0.30122841374399145,
+      "predicted_disconnected_pairs": 5134
+    },
+    "test": {
+      "tiles": 441,
+      "nonempty_tiles": 366,
+      "pairs": 14468,
+      "positive_fraction": 0.28372961017417747,
+      "both_endpoints_matched_fraction": 0.32174453967376276,
+      "predicted_disconnected_pairs": 13214
+    }
+  },
+  "candidate_coordinates_from": "runs\\mass_roads\\predicted_endpoints"
+}

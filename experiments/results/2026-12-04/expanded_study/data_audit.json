@@ -1,0 +1,39 @@
+{
+  "encoder": {
+    "files_checked": 638,
+    "image_dimensions": [
+      [
+        1500,
+        1500
+      ]
+    ],
+    "source_counts": {
+      "train": 256,
+      "valid": 14,
+      "test": 49
+    }
+  },
+  "head": {
+    "files_checked": 156,
+    "image_dimensions": [
+      [
+        1500,
+        1500
+      ]
+    ],
+    "source_counts": {
+      "train": 64,
+      "valid": 14,
+      "test": 0
+    }
+  },
+  "source_overlaps": {
+    "encoder_train_with_head_train": 0,
+    "encoder_train_with_validation": 0,
+    "encoder_train_with_test": 0,
+    "head_train_with_validation": 0,
+    "head_train_with_test": 0,
+    "validation_with_test": 0
+  },
+  "note": "Source identity separation; geographic adjacency and prior test-informed design remain limitations."
+}

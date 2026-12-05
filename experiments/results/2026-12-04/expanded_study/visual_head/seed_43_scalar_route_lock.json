@@ -1,0 +1,34 @@
+{
+  "run": "seed_43_scalar_route",
+  "condition": "scalar_route",
+  "seed": 43,
+  "best_epoch": 19,
+  "validation_ap": 0.534060744239908,
+  "calibration_risk": null,
+  "validation_sources": [
+    "valid_22829035_15",
+    "valid_22978990_15",
+    "valid_24179245_15",
+    "valid_18028945_15",
+    "valid_10228690_15",
+    "valid_24929245_15",
+    "valid_25229245_15"
+  ],
+  "calibration_sources": [
+    "valid_24328810_15",
+    "valid_22528900_15",
+    "valid_10978795_15",
+    "valid_21929020_15",
+    "valid_25229230_15",
+    "valid_10978735_15",
+    "valid_23128930_15"
+  ],
+  "calibration_coefficient": [
+    [
+      1.1532829999923706
+    ]
+  ],
+  "calibration_intercept": [
+    0.06923460960388184
+  ]
+}

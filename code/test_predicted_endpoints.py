@@ -3,7 +3,7 @@ import unittest
 import numpy as np
 
 from calibrate_connections import probability_metrics, select_risk_threshold
-from predicted_endpoint_benchmark import labeled_candidates, predicted_pairs
+from predicted_endpoint_benchmark import endpoint_direction, labeled_candidates, predicted_pairs, reference_labels
 
 
 class PredictedEndpointTests(unittest.TestCase):
@@ -38,11 +38,30 @@ class PredictedEndpointTests(unittest.TestCase):
                                      probability.astype(bool), [((20, 20), (40, 40))])
         self.assertEqual(records[0]["pred_connected"], 0)
 
+    def test_directions_point_outward_at_a_straight_gap(self):
+        skeleton = np.zeros((64, 64), dtype=bool)
+        skeleton[32, 8:24] = True
+        skeleton[32, 40:56] = True
+        left, left_steps = endpoint_direction(skeleton, (32, 23))
+        right, right_steps = endpoint_direction(skeleton, (32, 40))
+        np.testing.assert_array_equal(left, [0, 1])
+        np.testing.assert_array_equal(right, [0, -1])
+        self.assertEqual(left_steps, 15)
+        self.assertEqual(right_steps, 15)
+
     def test_perfect_probabilities_have_zero_calibration_error(self):
         labels = np.array([0, 1, 0, 1])
         metrics = probability_metrics(labels, labels.astype(float))
         self.assertEqual(metrics["brier"], 0)
         self.assertEqual(metrics["ece"], 0)
+
+    def test_match_radius_changes_labels_only_when_points_are_farther_than_tolerance(self):
+        target = np.zeros((32, 32), dtype=bool)
+        target[16, 2:30] = True
+        result = reference_labels(target, [((10, 5), (10, 25))], radii=(4, 8, 12))
+        self.assertEqual(result[4][0][0], 0)
+        self.assertEqual(result[8][0][0], 1)
+        self.assertEqual(result[12][0][0], 1)
 
 
 if __name__ == "__main__":

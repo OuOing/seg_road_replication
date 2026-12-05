@@ -1,0 +1,34 @@
+{
+  "run": "seed_44_visual_no_route",
+  "condition": "visual_no_route",
+  "seed": 44,
+  "best_epoch": 3,
+  "validation_ap": 0.4784649115477979,
+  "calibration_risk": null,
+  "validation_sources": [
+    "valid_22829035_15",
+    "valid_22978990_15",
+    "valid_24179245_15",
+    "valid_18028945_15",
+    "valid_10228690_15",
+    "valid_24929245_15",
+    "valid_25229245_15"
+  ],
+  "calibration_sources": [
+    "valid_24328810_15",
+    "valid_22528900_15",
+    "valid_10978795_15",
+    "valid_21929020_15",
+    "valid_25229230_15",
+    "valid_10978735_15",
+    "valid_23128930_15"
+  ],
+  "calibration_coefficient": [
+    [
+      0.2792755365371704
+    ]
+  ],
+  "calibration_intercept": [
+    -0.40584060549736023
+  ]
+}

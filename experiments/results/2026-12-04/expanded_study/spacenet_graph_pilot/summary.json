@@ -1,0 +1,591 @@
+{
+  "source_sha256": "65d2c0bec0dafecebb8aa7a64a3a13bc9c6548e5eaf408cd3b88c6512196c1b3",
+  "protocol": "Fixed GT nodes, largest component, one-edge deletion, seed 42; not official APLS",
+  "images": [
+    {
+      "image": "AOI_5_Khartoum_img157",
+      "nodes": 4,
+      "edges": 3,
+      "full_graph_components": 2,
+      "pairs": 100,
+      "identity": {
+        "path_similarity": 1.0,
+        "disconnected_fraction": 0.0
+      },
+      "critical_bridge": {
+        "removed_edge": [
+          [
+            66.43,
+            538.55
+          ],
+          [
+            13.73,
+            522.33
+          ]
+        ],
+        "removed_length_fraction": 0.46560577056528907,
+        "path_similarity": 0.3,
+        "disconnected_fraction": 0.7
+      },
+      "random_edge": {
+        "removed_edge": [
+          [
+            115.22,
+            543.16
+          ],
+          [
+            66.43,
+            538.55
+          ]
+        ],
+        "removed_length_fraction": 0.4138237183488829,
+        "path_similarity": 0.6,
+        "disconnected_fraction": 0.4
+      },
+      "length_matched_edge": {
+        "removed_edge": [
+          [
+            115.22,
+            543.16
+          ],
+          [
+            66.43,
+            538.55
+          ]
+        ],
+        "removed_length_fraction": 0.4138237183488829,
+        "path_similarity": 0.6,
+        "disconnected_fraction": 0.4
+      }
+    },
+    {
+      "image": "AOI_5_Khartoum_img194",
+      "nodes": 138,
+      "edges": 147,
+      "full_graph_components": 2,
+      "pairs": 100,
+      "identity": {
+        "path_similarity": 1.0,
+        "disconnected_fraction": 0.0
+      },
+      "critical_bridge": {
+        "removed_edge": [
+          [
+            163.38,
+            997.62
+          ],
+          [
+            363.31,
+            660.72
+          ]
+        ],
+        "removed_length_fraction": 0.03711797302170168,
+        "path_similarity": 0.77,
+        "disconnected_fraction": 0.23
+      },
+      "random_edge": {
+        "removed_edge": [
+          [
+            1220.62,
+            292.35
+          ],
+          [
+            1238.23,
+            362.33
+          ]
+        ],
+        "removed_length_fraction": 0.0068371358805431985,
+        "path_similarity": 0.9798564390330816,
+        "disconnected_fraction": 0.0
+      },
+      "length_matched_edge": {
+        "removed_edge": [
+          [
+            494.22,
+            433.52
+          ],
+          [
+            650.4,
+            163.55
+          ]
+        ],
+        "removed_length_fraction": 0.029550867019796898,
+        "path_similarity": 0.9621765879806048,
+        "disconnected_fraction": 0.0
+      }
+    },
+    {
+      "image": "AOI_5_Khartoum_img220",
+      "nodes": 60,
+      "edges": 62,
+      "full_graph_components": 2,
+      "pairs": 100,
+      "identity": {
+        "path_similarity": 1.0,
+        "disconnected_fraction": 0.0
+      },
+      "critical_bridge": {
+        "removed_edge": [
+          [
+            632.41,
+            221.56
+          ],
+          [
+            534.19,
+            236.81
+          ]
+        ],
+        "removed_length_fraction": 0.02396368828827588,
+        "path_similarity": 0.49,
+        "disconnected_fraction": 0.51
+      },
+      "random_edge": {
+        "removed_edge": [
+          [
+            632.17,
+            17.1
+          ],
+          [
+            629.76,
+            0.0
+          ]
+        ],
+        "removed_length_fraction": 0.004163399669946465,
+        "path_similarity": 0.96,
+        "disconnected_fraction": 0.04
+      },
+      "length_matched_edge": {
+        "removed_edge": [
+          [
+            109.6,
+            255.12
+          ],
+          [
+            9.42,
+            254.16
+          ]
+        ],
+        "removed_length_fraction": 0.024153611181698686,
+        "path_similarity": 0.96,
+        "disconnected_fraction": 0.04
+      }
+    },
+    {
+      "image": "AOI_5_Khartoum_img304",
+      "nodes": 141,
+      "edges": 154,
+      "full_graph_components": 2,
+      "pairs": 100,
+      "identity": {
+        "path_similarity": 1.0,
+        "disconnected_fraction": 0.0
+      },
+      "critical_bridge": {
+        "removed_edge": [
+          [
+            957.73,
+            706.2
+          ],
+          [
+            1018.54,
+            728.53
+          ]
+        ],
+        "removed_length_fraction": 0.004972122931047685,
+        "path_similarity": 0.9,
+        "disconnected_fraction": 0.1
+      },
+      "random_edge": {
+        "removed_edge": [
+          [
+            300.05,
+            333.88
+          ],
+          [
+            314.36,
+            312.1
+          ]
+        ],
+        "removed_length_fraction": 0.0020002308169874044,
+        "path_similarity": 0.980895325604625,
+        "disconnected_fraction": 0.0
+      },
+      "length_matched_edge": {
+        "removed_edge": [
+          [
+            150.33,
+            1017.38
+          ],
+          [
+            213.85,
+            1022.35
+          ]
+        ],
+        "removed_length_fraction": 0.004890292404133809,
+        "path_similarity": 0.9967402634323128,
+        "disconnected_fraction": 0.0
+      }
+    },
+    {
+      "image": "AOI_5_Khartoum_img333",
+      "nodes": 7,
+      "edges": 6,
+      "full_graph_components": 5,
+      "pairs": 100,
+      "identity": {
+        "path_similarity": 1.0,
+        "disconnected_fraction": 0.0
+      },
+      "critical_bridge": {
+        "removed_edge": [
+          [
+            228.08,
+            301.39
+          ],
+          [
+            156.49,
+            323.85
+          ]
+        ],
+        "removed_length_fraction": 0.13036062471918244,
+        "path_similarity": 0.49,
+        "disconnected_fraction": 0.51
+      },
+      "random_edge": {
+        "removed_edge": [
+          [
+            0.0,
+            332.85
+          ],
+          [
+            75.07,
+            330.87
+          ]
+        ],
+        "removed_length_fraction": 0.13047456909467464,
+        "path_similarity": 0.69,
+        "disconnected_fraction": 0.31
+      },
+      "length_matched_edge": {
+        "removed_edge": [
+          [
+            0.0,
+            332.85
+          ],
+          [
+            75.07,
+            330.87
+          ]
+        ],
+        "removed_length_fraction": 0.13047456909467464,
+        "path_similarity": 0.69,
+        "disconnected_fraction": 0.31
+      }
+    },
+    {
+      "image": "AOI_5_Khartoum_img4",
+      "nodes": 66,
+      "edges": 85,
+      "full_graph_components": 2,
+      "pairs": 100,
+      "identity": {
+        "path_similarity": 1.0,
+        "disconnected_fraction": 0.0
+      },
+      "critical_bridge": {
+        "removed_edge": [
+          [
+            128.93,
+            170.12
+          ],
+          [
+            128.93,
+            168.07
+          ]
+        ],
+        "removed_length_fraction": 0.00015766634444145514,
+        "path_similarity": 0.93,
+        "disconnected_fraction": 0.07
+      },
+      "random_edge": {
+        "removed_edge": [
+          [
+            366.42,
+            330.52
+          ],
+          [
+            366.4,
+            327.79
+          ]
+        ],
+        "removed_length_fraction": 0.00020997105893567355,
+        "path_similarity": 0.9812039765954033,
+        "disconnected_fraction": 0.0
+      },
+      "length_matched_edge": {
+        "removed_edge": [
+          [
+            366.42,
+            330.52
+          ],
+          [
+            366.4,
+            327.79
+          ]
+        ],
+        "removed_length_fraction": 0.00020997105893567355,
+        "path_similarity": 0.9812039765954033,
+        "disconnected_fraction": 0.0
+      }
+    },
+    {
+      "image": "AOI_5_Khartoum_img410",
+      "nodes": 127,
+      "edges": 139,
+      "full_graph_components": 3,
+      "pairs": 100,
+      "identity": {
+        "path_similarity": 1.0,
+        "disconnected_fraction": 0.0
+      },
+      "critical_bridge": {
+        "removed_edge": [
+          [
+            556.2,
+            1057.4
+          ],
+          [
+            574.15,
+            1040.83
+          ]
+        ],
+        "removed_length_fraction": 0.0021547133636173913,
+        "path_similarity": 0.85,
+        "disconnected_fraction": 0.15
+      },
+      "random_edge": {
+        "removed_edge": [
+          [
+            574.15,
+            1040.83
+          ],
+          [
+            578.29,
+            1106.27
+          ]
+        ],
+        "removed_length_fraction": 0.005783591533239333,
+        "path_similarity": 0.9195932406503934,
+        "disconnected_fraction": 0.0
+      },
+      "length_matched_edge": {
+        "removed_edge": [
+          [
+            156.06,
+            827.92
+          ],
+          [
+            151.09,
+            803.62
+          ]
+        ],
+        "removed_length_fraction": 0.0021877208769946034,
+        "path_similarity": 0.9860943809231253,
+        "disconnected_fraction": 0.0
+      }
+    },
+    {
+      "image": "AOI_5_Khartoum_img468",
+      "nodes": 58,
+      "edges": 60,
+      "full_graph_components": 4,
+      "pairs": 100,
+      "identity": {
+        "path_similarity": 1.0,
+        "disconnected_fraction": 0.0
+      },
+      "critical_bridge": {
+        "removed_edge": [
+          [
+            227.13,
+            920.28
+          ],
+          [
+            302.03,
+            915.77
+          ]
+        ],
+        "removed_length_fraction": 0.009639076836928981,
+        "path_similarity": 0.49,
+        "disconnected_fraction": 0.51
+      },
+      "random_edge": {
+        "removed_edge": [
+          [
+            135.73,
+            915.31
+          ],
+          [
+            227.13,
+            920.28
+          ]
+        ],
+        "removed_length_fraction": 0.011758584623184468,
+        "path_similarity": 0.6,
+        "disconnected_fraction": 0.4
+      },
+      "length_matched_edge": {
+        "removed_edge": [
+          [
+            135.73,
+            915.31
+          ],
+          [
+            139.04,
+            842.95
+          ]
+        ],
+        "removed_length_fraction": 0.009305081881875163,
+        "path_similarity": 0.8862807530295328,
+        "disconnected_fraction": 0.0
+      }
+    },
+    {
+      "image": "AOI_5_Khartoum_img66",
+      "nodes": 47,
+      "edges": 49,
+      "full_graph_components": 1,
+      "pairs": 100,
+      "identity": {
+        "path_similarity": 1.0,
+        "disconnected_fraction": 0.0
+      },
+      "critical_bridge": {
+        "removed_edge": [
+          [
+            362.69,
+            489.51
+          ],
+          [
+            357.87,
+            453.54
+          ]
+        ],
+        "removed_length_fraction": 0.007347951478293696,
+        "path_similarity": 0.73,
+        "disconnected_fraction": 0.27
+      },
+      "random_edge": {
+        "removed_edge": [
+          [
+            163.16,
+            597.81
+          ],
+          [
+            161.04,
+            622.46
+          ]
+        ],
+        "removed_length_fraction": 0.005009316727794469,
+        "path_similarity": 0.8667423126929886,
+        "disconnected_fraction": 0.0
+      },
+      "length_matched_edge": {
+        "removed_edge": [
+          [
+            30.49,
+            884.07
+          ],
+          [
+            0.0,
+            889.45
+          ]
+        ],
+        "removed_length_fraction": 0.006268685879220279,
+        "path_similarity": 0.93,
+        "disconnected_fraction": 0.07
+      }
+    },
+    {
+      "image": "AOI_5_Khartoum_img74",
+      "nodes": 2,
+      "edges": 1,
+      "full_graph_components": 2,
+      "pairs": 100,
+      "identity": {
+        "path_similarity": 1.0,
+        "disconnected_fraction": 0.0
+      },
+      "critical_bridge": {
+        "removed_edge": [
+          [
+            0.0,
+            108.97
+          ],
+          [
+            39.76,
+            0.0
+          ]
+        ],
+        "removed_length_fraction": 1.0,
+        "path_similarity": 0.0,
+        "disconnected_fraction": 1.0
+      },
+      "random_edge": {
+        "removed_edge": [
+          [
+            0.0,
+            108.97
+          ],
+          [
+            39.76,
+            0.0
+          ]
+        ],
+        "removed_length_fraction": 1.0,
+        "path_similarity": 0.0,
+        "disconnected_fraction": 1.0
+      }
+    }
+  ],
+  "critical_bridge": {
+    "images": 10,
+    "path_similarity": 0.595,
+    "disconnected_fraction": 0.4050000000000001,
+    "removed_length_fraction": 0.16813195875487782
+  },
+  "random_edge": {
+    "images": 10,
+    "path_similarity": 0.7578291294576491,
+    "disconnected_fraction": 0.215,
+    "removed_length_fraction": 0.15800605177541885
+  },
+  "length_matched_edge": {
+    "images": 9,
+    "path_similarity": 0.8880551068845531,
+    "disconnected_fraction": 0.09111111111111111,
+    "removed_length_fraction": 0.06898494641624585
+  },
+  "descriptive_larger_graph_subgroup": {
+    "minimum_nodes": 20,
+    "count": 7,
+    "note": "Descriptive size subgroup added after observing sparse samples; all-image results retained",
+    "scores": {
+      "critical_bridge": {
+        "path_similarity": 0.7371428571428572,
+        "disconnected_fraction": 0.26285714285714284,
+        "removed_length_fraction": 0.012193313180615253
+      },
+      "random_edge": {
+        "path_similarity": 0.8983273277966416,
+        "disconnected_fraction": 0.06285714285714286,
+        "removed_length_fraction": 0.005108890044375859
+      },
+      "length_matched_edge": {
+        "path_similarity": 0.9574994231372828,
+        "disconnected_fraction": 0.015714285714285715,
+        "removed_length_fraction": 0.010938032900379301
+      }
+    }
+  }
+}

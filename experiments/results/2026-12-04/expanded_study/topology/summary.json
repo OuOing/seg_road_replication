@@ -1,0 +1,102 @@
+{
+  "initial": {
+    "checkpoint": "runs\\mass_roads\\segroad-s-tiles\\best.pt",
+    "threshold": 0.7,
+    "tiles": 441,
+    "protocol": "clDice plus local bidirectional skeleton path similarity; not official APLS/TOPO",
+    "pairs_per_direction_per_tile": 32,
+    "match_radius": 4,
+    "neighbor_count": 8,
+    "cldice": 0.7283903794744045,
+    "centerline_precision": 0.7361703248999337,
+    "centerline_recall": 0.7207731533951501,
+    "forward_path_similarity": 0.45705606612143596,
+    "reverse_path_similarity": 0.7133162164376744,
+    "bidirectional_path_similarity": 0.5571312797544214,
+    "totals": {
+      "predicted_skeleton_overlap": 530795,
+      "predicted_skeleton_pixels": 721022,
+      "target_skeleton_overlap": 536119,
+      "target_skeleton_pixels": 743811,
+      "forward_score_sum": 6071.532782357155,
+      "forward_pairs": 13284,
+      "reverse_score_sum": 9637.615400289418,
+      "reverse_pairs": 13511
+    }
+  },
+  "pcs_on": {
+    "checkpoint": "runs\\mass_roads\\autonomous\\pcs_on\\best.pt",
+    "threshold": 0.7,
+    "tiles": 441,
+    "protocol": "clDice plus local bidirectional skeleton path similarity; not official APLS/TOPO",
+    "pairs_per_direction_per_tile": 32,
+    "match_radius": 4,
+    "neighbor_count": 8,
+    "cldice": 0.7768222123102378,
+    "centerline_precision": 0.7929151871955543,
+    "centerline_recall": 0.7613694876789937,
+    "forward_path_similarity": 0.5249435947150444,
+    "reverse_path_similarity": 0.7775197015166628,
+    "bidirectional_path_similarity": 0.6267416337286407,
+    "totals": {
+      "predicted_skeleton_overlap": 552470,
+      "predicted_skeleton_pixels": 696758,
+      "target_skeleton_overlap": 566315,
+      "target_skeleton_pixels": 743811,
+      "forward_score_sum": 6973.3507121946495,
+      "forward_pairs": 13284,
+      "reverse_score_sum": 10307.578683006399,
+      "reverse_pairs": 13257
+    }
+  },
+  "pcs_off": {
+    "checkpoint": "runs\\mass_roads\\autonomous\\pcs_off\\best.pt",
+    "threshold": 0.7,
+    "tiles": 441,
+    "protocol": "clDice plus local bidirectional skeleton path similarity; not official APLS/TOPO",
+    "pairs_per_direction_per_tile": 32,
+    "match_radius": 4,
+    "neighbor_count": 8,
+    "cldice": 0.7734944887758493,
+    "centerline_precision": 0.7932908048161587,
+    "centerline_recall": 0.75466213863468,
+    "forward_path_similarity": 0.5278430487119413,
+    "reverse_path_similarity": 0.7645897378490619,
+    "bidirectional_path_similarity": 0.6245328692318245,
+    "totals": {
+      "predicted_skeleton_overlap": 546786,
+      "predicted_skeleton_pixels": 689263,
+      "target_skeleton_overlap": 561326,
+      "target_skeleton_pixels": 743811,
+      "forward_score_sum": 7011.867059089429,
+      "forward_pairs": 13284,
+      "reverse_score_sum": 10265.381820361505,
+      "reverse_pairs": 13426
+    }
+  },
+  "expanded_256": {
+    "checkpoint": "runs\\mass_roads\\expanded_256\\best.pt",
+    "threshold": 0.7,
+    "tiles": 441,
+    "protocol": "clDice plus local bidirectional skeleton path similarity; not official APLS/TOPO",
+    "pairs_per_direction_per_tile": 32,
+    "match_radius": 4,
+    "neighbor_count": 8,
+    "cldice": 0.8097982457083559,
+    "centerline_precision": 0.8382693418671622,
+    "centerline_recall": 0.7831976133722142,
+    "forward_path_similarity": 0.5982364118479399,
+    "reverse_path_similarity": 0.7877185192279087,
+    "bidirectional_path_similarity": 0.6800248549543737,
+    "totals": {
+      "predicted_skeleton_overlap": 570252,
+      "predicted_skeleton_pixels": 680273,
+      "target_skeleton_overlap": 582551,
+      "target_skeleton_pixels": 743811,
+      "forward_score_sum": 7946.972494988033,
+      "forward_pairs": 13284,
+      "reverse_score_sum": 10787.017402306981,
+      "reverse_pairs": 13694
+    }
+  }
+}

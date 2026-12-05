@@ -64,6 +64,7 @@ def main():
     parser.add_argument("--test-count", type=int, default=0)
     parser.add_argument("--reuse-dir", type=Path)
     parser.add_argument("--include-train-list", type=Path)
+    parser.add_argument("--exclude-train-list", type=Path)
     parser.add_argument("--seed", type=int, default=42)
     args = parser.parse_args()
     root = Path(args.output_dir)
@@ -82,12 +83,20 @@ def main():
         if len(names) < count:
             raise ValueError(f"Requested {count} {split} images, found {len(names)}")
         included = []
+        excluded = set()
+        if split == "train" and args.exclude_train_list:
+            excluded = {name.removeprefix("train_") + ".tiff"
+                        for name in args.exclude_train_list.read_text().split()}
         if split == "train" and args.include_train_list:
             included = sorted({name.removeprefix("train_") + ".tiff"
                                for name in args.include_train_list.read_text().split()})
             if not set(included) <= set(names) or len(included) > count:
                 raise ValueError("Included training sources must exist and fit within train-count")
-        remaining = sorted(set(names) - set(included))
+        if set(included) & excluded:
+            raise ValueError("Included and excluded training source IDs overlap")
+        remaining = sorted(set(names) - set(included) - excluded)
+        if count - len(included) > len(remaining):
+            raise ValueError("Too few source images remain after the declared exclusions")
         selected = sorted(included + random.Random(args.seed).sample(remaining, count - len(included)))
         with ThreadPoolExecutor(max_workers=4) as executor:
             tasks = [(root, split, name, args.reuse_dir) for name in selected]

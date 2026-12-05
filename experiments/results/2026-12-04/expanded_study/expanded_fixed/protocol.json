@@ -1,0 +1,26 @@
+{
+  "checkpoint": "runs\\mass_roads\\expanded_256\\best.pt",
+  "sha256": "0f3d1a95a9e2cce9a799e6cb97afe9ba3ff5375d7b124137d0b72fb4e75f25af",
+  "prediction_threshold": 0.7,
+  "match_radius": 8,
+  "seed": 42,
+  "splits": {
+    "valid": {
+      "tiles": 126,
+      "nonempty_tiles": 115,
+      "pairs": 5617,
+      "positive_fraction": 0.27790635570589284,
+      "both_endpoints_matched_fraction": 0.30122841374399145,
+      "predicted_disconnected_pairs": 5165
+    },
+    "test": {
+      "tiles": 441,
+      "nonempty_tiles": 366,
+      "pairs": 14468,
+      "positive_fraction": 0.28372961017417747,
+      "both_endpoints_matched_fraction": 0.32174453967376276,
+      "predicted_disconnected_pairs": 13046
+    }
+  },
+  "candidate_coordinates_from": "runs\\mass_roads\\predicted_endpoints_geometry"
+}

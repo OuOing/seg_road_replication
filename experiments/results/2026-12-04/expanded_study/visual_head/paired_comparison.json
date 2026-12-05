@@ -1,0 +1,31 @@
+{
+  "source_images": 49,
+  "repeats": 500,
+  "ap_difference_95_percentile_intervals": {
+    "seed_42_route_increment": [
+      0.015163226224576441,
+      0.039481112990095414
+    ],
+    "seed_42_visual_increment": [
+      -0.03295211140877377,
+      0.07130968475884117
+    ],
+    "seed_43_route_increment": [
+      0.017098902906676393,
+      0.04635043143912453
+    ],
+    "seed_43_visual_increment": [
+      -0.03166359495204064,
+      0.06937256606800545
+    ],
+    "seed_44_route_increment": [
+      0.01962330113543364,
+      0.04632251833668939
+    ],
+    "seed_44_visual_increment": [
+      -0.024080031695678312,
+      0.06801429950916027
+    ]
+  },
+  "note": "Intervals condition on each fitted head. Three head seeds do not measure segmentation-training variability."
+}

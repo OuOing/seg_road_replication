@@ -113,6 +113,8 @@ Seg-Road v1：已完成阶段性 baseline 收口
 
 ## 记录规则
 
+最新连接可靠性实验与论文缺口见 [10_connection_reliability_and_publication.md](10_connection_reliability_and_publication.md)。其中补充了 2026 年路径推理工作、路线可达与指定修复路径真实性的区别，以及当前证据能够支持的结论。
+
 * 单篇论文内容放入对应子目录。
 * 算法主线写入主题笔记，临时训练流水只写入 journey/closure。
 * Python、NumPy、PyTorch 语法只在首次出现时补充。

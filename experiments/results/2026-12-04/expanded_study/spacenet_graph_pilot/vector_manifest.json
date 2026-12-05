@@ -1,0 +1,24 @@
+{
+  "url": "https://spacenet-dataset.s3.amazonaws.com/spacenet/SN3_roads/tarballs/SN3_roads_sample.tar.gz",
+  "byte_range": [
+    0,
+    131071
+  ],
+  "archive_member": "SpaceNet_Roads_Sample/AOI_5_Khartoum_Roads_Sample/summaryData/AOI_5_Khartoum_Roads_Sample.csv",
+  "prefix_sha256": "debb9aee0e873d0f1a0f0cbff926b836b074258dd9e55f675419df7faf826d00",
+  "csv_sha256": "65d2c0bec0dafecebb8aa7a64a3a13bc9c6548e5eaf408cd3b88c6512196c1b3",
+  "rows": 401,
+  "images": [
+    "AOI_5_Khartoum_img157",
+    "AOI_5_Khartoum_img194",
+    "AOI_5_Khartoum_img220",
+    "AOI_5_Khartoum_img304",
+    "AOI_5_Khartoum_img333",
+    "AOI_5_Khartoum_img4",
+    "AOI_5_Khartoum_img410",
+    "AOI_5_Khartoum_img468",
+    "AOI_5_Khartoum_img66",
+    "AOI_5_Khartoum_img74"
+  ],
+  "note": "A bounded gzip prefix is used to read one complete named member; full archive is not downloaded"
+}

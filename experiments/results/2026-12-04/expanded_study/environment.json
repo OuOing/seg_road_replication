@@ -1,0 +1,19 @@
+{
+  "python": "3.12.16",
+  "system": "Windows",
+  "packages": {
+    "torch": "2.11.0+cu128",
+    "numpy": "2.5.5",
+    "pillow": "13.0.0",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "scikit-image": "0.26.0",
+    "networkx": "3.7",
+    "shapely": "2.2.0",
+    "matplotlib": "3.11.2",
+    "joblib": "1.6.0",
+    "setuptools": "78.1.0"
+  },
+  "cuda": "12.8",
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU"
+}
