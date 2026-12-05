@@ -66,7 +66,10 @@ def main():
     parser.add_argument("--include-train-list", type=Path)
     parser.add_argument("--exclude-train-list", type=Path)
     parser.add_argument("--seed", type=int, default=42)
+    parser.add_argument("--workers", type=int, default=4)
     args = parser.parse_args()
+    if not 1 <= args.workers <= 8:
+        raise ValueError("workers must be between one and eight")
     root = Path(args.output_dir)
     for directory in ("images", "masks", "splits"):
         (root / directory).mkdir(parents=True, exist_ok=True)
@@ -98,7 +101,7 @@ def main():
         if count - len(included) > len(remaining):
             raise ValueError("Too few source images remain after the declared exclusions")
         selected = sorted(included + random.Random(args.seed).sample(remaining, count - len(included)))
-        with ThreadPoolExecutor(max_workers=4) as executor:
+        with ThreadPoolExecutor(max_workers=args.workers) as executor:
             tasks = [(root, split, name, args.reuse_dir) for name in selected]
             for records in executor.map(download_pair, tasks):
                 manifest["files"].extend(records)

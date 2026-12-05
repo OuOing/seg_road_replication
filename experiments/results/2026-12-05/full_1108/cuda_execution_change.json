@@ -1,0 +1,31 @@
+{
+  "previous_mode": "1",
+  "selected_mode": "0",
+  "warmup_steps": 3,
+  "measured_steps": 40,
+  "training_tiles": 2,
+  "fp32": true,
+  "async": {
+    "iou": 0.2057692398527974,
+    "f1": 0.3413077776231098,
+    "precision": 0.3600496560934738,
+    "recall": 0.32442061364308544,
+    "accuracy": 0.9599109172820999,
+    "predicted_positive_ratio": 0.02884678840637193,
+    "target_positive_ratio": 0.03201484680175766,
+    "loss": 1.3095237016677856,
+    "elapsed_seconds": 3.0903218999956152
+  },
+  "blocking": {
+    "iou": 0.20302970163523718,
+    "f1": 0.3375306052567158,
+    "precision": 0.3590347243328325,
+    "recall": 0.31845695561508514,
+    "accuracy": 0.9599792957305863,
+    "predicted_positive_ratio": 0.028396558761596545,
+    "target_positive_ratio": 0.03201484680175766,
+    "loss": 1.3131369054317474,
+    "elapsed_seconds": 8.128441200002271
+  },
+  "note": "Two independent short runs while sharing GPU with main training. Not a publishable speed benchmark. Switch only after a complete epoch checkpoint."
+}

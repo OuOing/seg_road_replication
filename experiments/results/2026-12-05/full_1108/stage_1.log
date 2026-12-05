@@ -1,0 +1,15 @@
+Using device: cuda
+Training samples: 9972; validation samples: 126
+  train batch 250/4986 | loss 1.4821 | 36.2s
+  train batch 500/4986 | loss 1.4280 | 70.1s
+  train batch 750/4986 | loss 1.3843 | 103.7s
+  train batch 1000/4986 | loss 1.3580 | 137.9s
+  train batch 1250/4986 | loss 1.3352 | 171.6s
+  train batch 1500/4986 | loss 1.3114 | 205.2s
+  train batch 1750/4986 | loss 1.2904 | 239.1s
+  train batch 2000/4986 | loss 1.2676 | 273.1s
+  train batch 2250/4986 | loss 1.2515 | 307.1s
+  train batch 2500/4986 | loss 1.2345 | 343.9s
+  train batch 2750/4986 | loss 1.2182 | 381.8s
+  train batch 3000/4986 | loss 1.2057 | 414.9s
+  train batch 3250/4986 | loss 1.1937 | 448.3s

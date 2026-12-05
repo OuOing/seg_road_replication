@@ -1,0 +1,10 @@
+{
+  "files_verified": 2342,
+  "sources": {
+    "train": 1108,
+    "valid": 14,
+    "test": 49
+  },
+  "source_overlap": 0,
+  "includes_prior_connection_training_sources": true
+}

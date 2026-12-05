@@ -1,0 +1,54 @@
+{
+  "snapshot_unix": 1796471945.6957042,
+  "phase_at_snapshot": "stage_1",
+  "training_complete": false,
+  "source_manifest_sha256_lf": "5b6ef6539413bd5b9d5cd7171e8aed8dd0d50626224704727e5b54aa4c54d2e2",
+  "files": [
+    {
+      "path": "train_sources.txt",
+      "sha256": "0b23b4e0a45d58e22fb75c0c9f73bdc78ebc3ee5554deacc38800353ae205aec"
+    },
+    {
+      "path": "valid_sources.txt",
+      "sha256": "106e175e3b12e58cfc6404d1246a276346d15250088caa8eebe98da302caca73"
+    },
+    {
+      "path": "test_sources.txt",
+      "sha256": "e87bb2556ca781abe5694ec5eb081f1e08cadbbb0a56a313b2476380276a84fe"
+    },
+    {
+      "path": "initialization.json",
+      "sha256": "f29b8d6ae037e6677ee77d18bf34927d34b1c9e642195602d3667848b689bd62"
+    },
+    {
+      "path": "data_audit.json",
+      "sha256": "b3c29d06b9c4d4ccf7cc9220e97b6bbacbde7814e1df6f9dff249fed79759bd2"
+    },
+    {
+      "path": "source_statistics.json",
+      "sha256": "41718d9e89cdbb1cf76b6eb6d0387b488daed8b5341d3ccff835b6a77a276eb5"
+    },
+    {
+      "path": "source_statistics.csv",
+      "sha256": "4e9b2e2fc947be710362da3df0b159306a0c2450f3f83361a902669e6952371e"
+    },
+    {
+      "path": "status.json",
+      "sha256": "5d07dd91cca5c69ae8f653ccf029be9e21b12bd732dadb30bd2a49babd94b4b8"
+    },
+    {
+      "path": "cuda_execution_change.json",
+      "sha256": "fb085f36a6334833af5d026194a6ab7d43d386113c5da6a19e63c4c7d3952329"
+    },
+    {
+      "path": "stage_1_command.json",
+      "sha256": "f8ae93bc93c7408ecae37a1cf32416d853adbf9d8474208aa01390a9f67bb096"
+    },
+    {
+      "path": "stage_1.log",
+      "sha256": "de1040cabe3da23636a458490af93d346c3866a5556be6ed9be56a4b2f9fdb77"
+    }
+  ],
+  "hash_policy": "Text normalize CRLF to LF, as in export_research_results",
+  "note": "A historical snapshot; data completion does not imply training completion. Weights and images stay local."
+}

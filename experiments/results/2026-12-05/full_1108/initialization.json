@@ -1,0 +1,6 @@
+{
+  "from_scratch": true,
+  "initial_checkpoint": null,
+  "seed": 42,
+  "stage_1_maximum_epochs": 30
+}

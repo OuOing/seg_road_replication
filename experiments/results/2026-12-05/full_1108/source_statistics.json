@@ -1,0 +1,33 @@
+{
+  "decoded_source_pairs": 1171,
+  "splits": {
+    "train": {
+      "sources": 1108,
+      "positive_fraction": 0.047696206578419574,
+      "fully_white_images": 0,
+      "label_values": [
+        0,
+        255
+      ]
+    },
+    "valid": {
+      "sources": 14,
+      "positive_fraction": 0.06899946031746032,
+      "fully_white_images": 0,
+      "label_values": [
+        0,
+        255
+      ]
+    },
+    "test": {
+      "sources": 49,
+      "positive_fraction": 0.04698734693877551,
+      "fully_white_images": 0,
+      "label_values": [
+        0,
+        255
+      ]
+    }
+  },
+  "policy": "Decode and describe only; no sources are filtered and no parameters selected from these statistics"
+}
