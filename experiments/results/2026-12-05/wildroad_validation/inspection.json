@@ -1,0 +1,320 @@
+{
+  "data_manifest": {
+    "url": "https://huggingface.co/datasets/guanxiaofei/WildRoad/resolve/0aec5ce421b833e62e0df0079e297e31cc757d8e/val.tar.gz",
+    "revision": "0aec5ce421b833e62e0df0079e297e31cc757d8e",
+    "archive_sha256": "bee0a7bbc59447083c370683fe6ca503afa73934fb67582a61f909f83a56cc8e",
+    "archive_bytes": 624122533,
+    "split": "validation",
+    "sources": [
+      {
+        "source": "data154",
+        "width": 8192,
+        "height": 4867,
+        "nodes": 355,
+        "edges": 354,
+        "fits_row_column": true,
+        "fits_xy": false
+      },
+      {
+        "source": "data155",
+        "width": 8192,
+        "height": 4448,
+        "nodes": 567,
+        "edges": 574,
+        "fits_row_column": true,
+        "fits_xy": false
+      },
+      {
+        "source": "data156",
+        "width": 8192,
+        "height": 4867,
+        "nodes": 1246,
+        "edges": 1256,
+        "fits_row_column": true,
+        "fits_xy": false
+      },
+      {
+        "source": "data157",
+        "width": 8192,
+        "height": 4867,
+        "nodes": 921,
+        "edges": 913,
+        "fits_row_column": true,
+        "fits_xy": false
+      },
+      {
+        "source": "data158",
+        "width": 8192,
+        "height": 4448,
+        "nodes": 199,
+        "edges": 200,
+        "fits_row_column": false,
+        "fits_xy": false
+      },
+      {
+        "source": "data159",
+        "width": 8192,
+        "height": 4867,
+        "nodes": 1313,
+        "edges": 1305,
+        "fits_row_column": true,
+        "fits_xy": false
+      },
+      {
+        "source": "data160",
+        "width": 8192,
+        "height": 4867,
+        "nodes": 755,
+        "edges": 756,
+        "fits_row_column": true,
+        "fits_xy": false
+      },
+      {
+        "source": "data161",
+        "width": 8192,
+        "height": 4867,
+        "nodes": 376,
+        "edges": 376,
+        "fits_row_column": true,
+        "fits_xy": false
+      },
+      {
+        "source": "data162",
+        "width": 8192,
+        "height": 4160,
+        "nodes": 476,
+        "edges": 477,
+        "fits_row_column": true,
+        "fits_xy": false
+      },
+      {
+        "source": "data163",
+        "width": 8192,
+        "height": 4160,
+        "nodes": 768,
+        "edges": 759,
+        "fits_row_column": true,
+        "fits_xy": false
+      },
+      {
+        "source": "data164",
+        "width": 8192,
+        "height": 4867,
+        "nodes": 679,
+        "edges": 675,
+        "fits_row_column": true,
+        "fits_xy": false
+      },
+      {
+        "source": "data165",
+        "width": 8192,
+        "height": 4160,
+        "nodes": 886,
+        "edges": 877,
+        "fits_row_column": true,
+        "fits_xy": false
+      },
+      {
+        "source": "data166",
+        "width": 8192,
+        "height": 4867,
+        "nodes": 459,
+        "edges": 456,
+        "fits_row_column": true,
+        "fits_xy": false
+      },
+      {
+        "source": "data167",
+        "width": 8192,
+        "height": 4867,
+        "nodes": 1001,
+        "edges": 1012,
+        "fits_row_column": true,
+        "fits_xy": false
+      },
+      {
+        "source": "data168",
+        "width": 8192,
+        "height": 4867,
+        "nodes": 1541,
+        "edges": 1570,
+        "fits_row_column": true,
+        "fits_xy": false
+      },
+      {
+        "source": "data169",
+        "width": 8192,
+        "height": 4867,
+        "nodes": 456,
+        "edges": 448,
+        "fits_row_column": true,
+        "fits_xy": false
+      },
+      {
+        "source": "data170",
+        "width": 8192,
+        "height": 4160,
+        "nodes": 843,
+        "edges": 864,
+        "fits_row_column": true,
+        "fits_xy": false
+      },
+      {
+        "source": "data171",
+        "width": 8192,
+        "height": 4867,
+        "nodes": 864,
+        "edges": 876,
+        "fits_row_column": true,
+        "fits_xy": false
+      },
+      {
+        "source": "data172",
+        "width": 8192,
+        "height": 4160,
+        "nodes": 936,
+        "edges": 946,
+        "fits_row_column": true,
+        "fits_xy": false
+      },
+      {
+        "source": "data173",
+        "width": 8192,
+        "height": 4160,
+        "nodes": 807,
+        "edges": 817,
+        "fits_row_column": true,
+        "fits_xy": false
+      },
+      {
+        "source": "data174",
+        "width": 8192,
+        "height": 4448,
+        "nodes": 1077,
+        "edges": 1089,
+        "fits_row_column": true,
+        "fits_xy": false
+      },
+      {
+        "source": "data175",
+        "width": 8192,
+        "height": 4448,
+        "nodes": 718,
+        "edges": 710,
+        "fits_row_column": true,
+        "fits_xy": false
+      },
+      {
+        "source": "data176",
+        "width": 8192,
+        "height": 4448,
+        "nodes": 706,
+        "edges": 708,
+        "fits_row_column": true,
+        "fits_xy": false
+      },
+      {
+        "source": "data177",
+        "width": 3840,
+        "height": 2160,
+        "nodes": 457,
+        "edges": 457,
+        "fits_row_column": true,
+        "fits_xy": false
+      },
+      {
+        "source": "data178",
+        "width": 8192,
+        "height": 4086,
+        "nodes": 824,
+        "edges": 806,
+        "fits_row_column": true,
+        "fits_xy": false
+      },
+      {
+        "source": "data179",
+        "width": 8192,
+        "height": 4389,
+        "nodes": 929,
+        "edges": 916,
+        "fits_row_column": true,
+        "fits_xy": false
+      },
+      {
+        "source": "data180",
+        "width": 8192,
+        "height": 4389,
+        "nodes": 622,
+        "edges": 605,
+        "fits_row_column": true,
+        "fits_xy": false
+      },
+      {
+        "source": "data181",
+        "width": 8192,
+        "height": 4448,
+        "nodes": 529,
+        "edges": 527,
+        "fits_row_column": true,
+        "fits_xy": false
+      },
+      {
+        "source": "data182",
+        "width": 8192,
+        "height": 4448,
+        "nodes": 500,
+        "edges": 498,
+        "fits_row_column": true,
+        "fits_xy": false
+      },
+      {
+        "source": "data183",
+        "width": 8192,
+        "height": 4389,
+        "nodes": 551,
+        "edges": 550,
+        "fits_row_column": true,
+        "fits_xy": false
+      },
+      {
+        "source": "data184",
+        "width": 8192,
+        "height": 4389,
+        "nodes": 616,
+        "edges": 618,
+        "fits_row_column": true,
+        "fits_xy": false
+      },
+      {
+        "source": "data185",
+        "width": 8192,
+        "height": 4389,
+        "nodes": 483,
+        "edges": 484,
+        "fits_row_column": true,
+        "fits_xy": false
+      },
+      {
+        "source": "data186",
+        "width": 8192,
+        "height": 4448,
+        "nodes": 638,
+        "edges": 636,
+        "fits_row_column": true,
+        "fits_xy": false
+      }
+    ],
+    "scope": "Data preparation only; no test data, model predictions or graph benchmark scores",
+    "coordinate_order": "row, column",
+    "coordinate_reference_git_blob": "4593d7d335d50b476bf9ccb25aaf01df08ef3e20"
+  },
+  "coordinate_order": "row, column",
+  "coordinate_reference_url": "https://github.com/xiaofei-guan/MaGRoad/blob/main/wildroad/preprocess_data/script/crop_patch_from_pickle_parallel.py#L123",
+  "coordinate_reference_git_blob": "4593d7d335d50b476bf9ccb25aaf01df08ef3e20",
+  "sources": 33,
+  "nodes": 24098,
+  "edges": 24115,
+  "outside_image_nodes": 1,
+  "policy": "Retain original graph geometry, including out-of-image vertices; no clipping, model predictions or test data",
+  "attribution": "WildRoad, Guan et al., https://arxiv.org/abs/2512.10416; dataset card CC BY 4.0"
+}

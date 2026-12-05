@@ -1,0 +1,8 @@
+{
+  "scope": "Illustrations under stated idealized assumptions; not guarantees for current dependent candidate data",
+  "fixed_threshold_iid_pair_cp_upper_95": 0.20151993207935265,
+  "zero_errors_min_n_fixed_threshold": 29,
+  "zero_errors_min_n_bonferroni_50": 66,
+  "iid_source_hoeffding_union_margin_n7_m50": 0.7024322681624663,
+  "ideal_full_coverage_zero_error_hoeffding_min_sources_m50": 346
+}

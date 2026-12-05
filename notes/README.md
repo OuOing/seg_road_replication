@@ -115,6 +115,10 @@ Seg-Road v1：已完成阶段性 baseline 收口
 
 最新连接可靠性实验与论文缺口见 [10_connection_reliability_and_publication.md](10_connection_reliability_and_publication.md)。其中补充了 2026 年路径推理工作、路线可达与指定修复路径真实性的区别，以及当前证据能够支持的结论。
 
+经验误连比例、源图相关性与正式风险保证的区别见 [11_empirical_risk_is_not_a_guarantee.md](11_empirical_risk_is_not_a_guarantee.md)。该笔记给出假设明确的计算示例，不为现有候选补作统计保证。
+
+借鉴道路图模型前先读 [12_reachability_edge_and_path_labels.md](12_reachability_edge_and_path_labels.md)，区分全局可达、局部图边和指定路径标签，避免将不同任务的指标混为同一对照。
+
 * 单篇论文内容放入对应子目录。
 * 算法主线写入主题笔记，临时训练流水只写入 journey/closure。
 * Python、NumPy、PyTorch 语法只在首次出现时补充。
