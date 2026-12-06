@@ -1,0 +1,4 @@
+Resuming from epoch 12: runs\mass_roads\full_1108\stage_1\best.pt
+Overriding resumed learning rate: 2e-05
+Using device: cuda
+Training samples: 9972; validation samples: 126

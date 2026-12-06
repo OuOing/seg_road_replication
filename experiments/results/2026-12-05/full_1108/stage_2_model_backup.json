@@ -1,0 +1,18 @@
+{
+  "epoch": 12,
+  "source_checkpoint_sha256": "52a3ddc82205db9737a59c62adf2e24cbb71eaca57d8226216fd1326ad3247b6",
+  "model_only_sha256": "5025e25fe8af9397e79c277d9506b0b6844336d9b0c693b719bd842ce1d2f72e",
+  "bytes": 15979744,
+  "validation_metrics": {
+    "iou": 0.5471588562693601,
+    "f1": 0.7073078704220028,
+    "precision": 0.647847062098979,
+    "recall": 0.7787867130520186,
+    "accuracy": 0.9555137270972813,
+    "predicted_positive_ratio": 0.08296999855646986,
+    "target_positive_ratio": 0.06902001396058077,
+    "loss": 0.7194747801810976,
+    "elapsed_seconds": 3.98927459999868
+  },
+  "note": "Portable inference weights; full optimizer resume still uses best.pt or last.pt"
+}

@@ -57,7 +57,7 @@ def main():
         copy(source / "splits" / f"{split}.txt", f"{split}_sources.txt")
     for name in ("initialization.json", "data_audit.json", "source_statistics.json", "source_statistics.csv", "status.json",
                  "locked_model.json", "evaluation.json", "validation.csv", "test.csv", "cuda_execution_change.json",
-                 "execution_events.jsonl", "automatic_gpu_recoveries.jsonl"):
+                 "execution_events.jsonl", "automatic_gpu_recoveries.jsonl", "validation_tile_equivalence.json"):
         if (run / name).exists():
             copy(run / name, name)
     for stage in ("stage_1", "stage_2"):

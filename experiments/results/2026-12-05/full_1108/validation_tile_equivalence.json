@@ -1,0 +1,6 @@
+{
+  "validation_tiles": 126,
+  "image_mask_files_byte_identical": 252,
+  "training_validation_root": "data\\mass_roads_full_tiles",
+  "threshold_validation_root": "data\\mass_roads_tiles"
+}

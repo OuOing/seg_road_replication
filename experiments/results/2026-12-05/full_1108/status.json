@@ -1,6 +1,6 @@
 {
-  "phase": "stage_1",
-  "updated_unix": 1796531821.500511,
+  "phase": "stage_2",
+  "updated_unix": 1796543322.7633915,
   "command": [
     "C:\\Users\\21373\\Documents\\Codex\\2026-08-16\\https-github-com-ouoing-seg-road\\seg_road_replication\\.venv\\Scripts\\python.exe",
     "-u",
@@ -14,13 +14,13 @@
     "--val-list",
     "data\\mass_roads_full_tiles\\splits\\valid.txt",
     "--output-dir",
-    "runs\\mass_roads\\full_1108\\stage_1",
+    "runs\\mass_roads\\full_1108\\stage_2",
     "--learning-rate",
-    "0.0001",
+    "2e-05",
     "--model-size",
     "s",
     "--epochs",
-    "30",
+    "22",
     "--batch-size",
     "2",
     "--seg-pos-weight",
@@ -32,7 +32,7 @@
     "--pcs-alpha",
     "0.2",
     "--patience",
-    "6",
+    "4",
     "--num-workers",
     "0",
     "--log-interval",
@@ -42,8 +42,8 @@
     "--device",
     "cuda",
     "--resume",
-    "runs\\mass_roads\\full_1108\\stage_1\\last.pt",
+    "runs\\mass_roads\\full_1108\\stage_1\\best.pt",
     "--resume-learning-rate",
-    "0.0001"
+    "2e-05"
   ]
 }
