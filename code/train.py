@@ -47,6 +47,12 @@ def save_checkpoint(checkpoint, destination):
     temporary.replace(destination)
 
 
+def resumed_stale_epochs(checkpoint, best_checkpoint):
+    """Recover early-stop history, including checkpoints saved before this field existed."""
+    return int(checkpoint.get("epochs_without_improvement",
+                              max(0, checkpoint["epoch"] - best_checkpoint["epoch"])))
+
+
 def run_epoch(
     model,
     loader,
@@ -224,6 +230,7 @@ def main():
     output_dir.mkdir(parents=True, exist_ok=True)
     best_iou = -1.0
     start_epoch = 1
+    epochs_without_improvement = 0
 
     if args.resume:
         checkpoint = torch.load(args.resume, map_location=device)
@@ -241,6 +248,7 @@ def main():
                 if historical.get("metrics", {}).get("iou", -1.0) == recorded_best:
                     best_checkpoint = historical
             best_iou = best_checkpoint.get("metrics", {}).get("iou", -1.0)
+            epochs_without_improvement = resumed_stale_epochs(checkpoint, best_checkpoint)
             save_checkpoint(best_checkpoint, output_dir / "best.pt")
         print(f"Resuming from epoch {checkpoint['epoch']}: {args.resume}")
         if args.resume_learning_rate is not None:
@@ -250,7 +258,9 @@ def main():
 
     print(f"Using device: {device}")
     print(f"Training samples: {len(train_dataset)}; validation samples: {len(val_dataset)}")
-    epochs_without_improvement = 0
+    if args.patience and epochs_without_improvement >= args.patience:
+        print(f"Early stopping: resumed {epochs_without_improvement} epochs without improvement.", flush=True)
+        return
     for epoch in range(start_epoch, args.epochs + 1):
         train_metrics = run_epoch(
             model,
@@ -300,6 +310,7 @@ def main():
             "args": vars(args),
             "metrics": val_metrics,
             "best_iou": best_iou,
+            "epochs_without_improvement": epochs_without_improvement,
         }
         save_checkpoint(checkpoint, output_dir / "last.pt")
         if improved:

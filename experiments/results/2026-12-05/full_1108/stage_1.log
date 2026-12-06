@@ -197,3 +197,46 @@ Epoch 008 | train loss 0.8292, IoU 0.4860 | val loss 0.7432, IoU 0.5360, F1 0.69
   train batch 750/4986 | loss 0.8702 | 127.5s
   train batch 1000/4986 | loss 0.8664 | 170.4s
   train batch 1250/4986 | loss 0.8559 | 213.0s
+  train batch 1500/4986 | loss 0.8530 | 256.0s
+  train batch 1750/4986 | loss 0.8520 | 297.9s
+  train batch 2000/4986 | loss 0.8480 | 340.5s
+  train batch 2250/4986 | loss 0.8459 | 383.6s
+  train batch 2500/4986 | loss 0.8519 | 426.3s
+  train batch 2750/4986 | loss 0.8520 | 469.2s
+  train batch 3000/4986 | loss 0.8564 | 511.5s
+  train batch 3250/4986 | loss 0.8558 | 553.6s
+  train batch 3500/4986 | loss 0.8522 | 596.1s
+  train batch 3750/4986 | loss 0.8515 | 638.3s
+  train batch 4000/4986 | loss 0.8484 | 680.7s
+  train batch 4250/4986 | loss 0.8447 | 723.7s
+  train batch 4500/4986 | loss 0.8445 | 766.3s
+  train batch 4750/4986 | loss 0.8425 | 809.0s
+Epoch 009 | train loss 0.8421, IoU 0.4834 | val loss 0.7183, IoU 0.5349, F1 0.6970, P 0.6190, R 0.7975, pred+ 0.0889, thr 0.50 | time 849s/5s
+  train batch 250/4986 | loss 0.8193 | 44.5s
+  train batch 500/4986 | loss 0.8177 | 88.5s
+  train batch 750/4986 | loss 0.8280 | 131.4s
+  train batch 1000/4986 | loss 0.8235 | 173.2s
+Resuming from epoch 9: runs\mass_roads\full_1108\stage_1\last.pt
+Overriding resumed learning rate: 0.0001
+Using device: cuda
+Training samples: 9972; validation samples: 126
+  train batch 250/4986 | loss 0.7869 | 156.6s
+  train batch 500/4986 | loss 0.8212 | 309.6s
+  train batch 750/4986 | loss 0.8236 | 471.5s
+  train batch 1000/4986 | loss 0.8268 | 630.3s
+  train batch 1250/4986 | loss 0.8273 | 782.0s
+  train batch 1500/4986 | loss 0.8272 | 913.7s
+  train batch 1750/4986 | loss 0.8279 | 1038.4s
+  train batch 2000/4986 | loss 0.8269 | 1186.5s
+  train batch 2250/4986 | loss 0.8356 | 1401.4s
+  train batch 2500/4986 | loss 0.8342 | 1583.7s
+  train batch 2750/4986 | loss 0.8302 | 1712.4s
+  train batch 3000/4986 | loss 0.8442 | 1850.3s
+  train batch 3250/4986 | loss 0.8493 | 2128.4s
+  train batch 3500/4986 | loss 0.8489 | 2418.7s
+  train batch 3750/4986 | loss 0.8488 | 2708.8s
+  train batch 4000/4986 | loss 0.8478 | 2996.4s
+  train batch 4250/4986 | loss 0.8478 | 3286.9s
+  train batch 4500/4986 | loss 0.8456 | 3397.0s
+  train batch 4750/4986 | loss 0.8456 | 3513.9s
+Epoch 010 | train loss 0.8439, IoU 0.4762 | val loss 0.7239, IoU 0.5214, F1 0.6854, P 0.5932, R 0.8115, pred+ 0.0944, thr 0.50 | time 3622s/9s

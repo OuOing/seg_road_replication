@@ -1,6 +1,6 @@
 {
   "epoch": 6,
-  "source_checkpoint_sha256": "15bc41c7638f0e4bb02ea0dff41c306c79b6e6c84a153cbab31d288da807d93f",
+  "source_checkpoint_sha256": "f1a3c65847b018cfc687efa709d5d345da81d66165d1a8c4ee4998b42eb79061",
   "model_only_sha256": "6b6007f3788f22025a9cecc6d54606f3b4aabf9b957462d778fdb2fa829a4aa1",
   "bytes": 15979744,
   "validation_metrics": {

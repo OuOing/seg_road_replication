@@ -1,2 +1,5 @@
 {"started_unix": 1796472225.6761646, "from_scratch": true, "cuda_launch_blocking": "0", "runner_sha256": "051a976c789bd496f4e6dbe2da8a7e227fa277e1fa24372d304f5b84170ce067"}
 {"started_unix": 1796474270.1654108, "from_scratch": true, "cuda_launch_blocking": "1", "runner_sha256": "f2af3b0584124f2df731cb958dd0863e77d8ab0f293d65e62fda34aa6cfb31ff"}
+{"started_unix": 1796528042.9213674, "from_scratch": true, "cuda_launch_blocking": "1", "runner_sha256": "1418bf5c22467010d4eeadbbfcaec4c2681a33010ea46c4fd839f482e8ac7a53"}
+{"event": "checkpoint_boundary_restart", "completed_epoch": 10, "purpose": "preserve early stopping patience across resume", "unix": 1796531797.2813284}
+{"started_unix": 1796531801.4579396, "from_scratch": true, "cuda_launch_blocking": "1", "runner_sha256": "1418bf5c22467010d4eeadbbfcaec4c2681a33010ea46c4fd839f482e8ac7a53"}

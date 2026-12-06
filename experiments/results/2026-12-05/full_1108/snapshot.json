@@ -1,8 +1,8 @@
 {
-  "snapshot_unix": 1796477893.9595149,
+  "snapshot_unix": 1796531833.8569603,
   "phase_at_snapshot": "stage_1",
   "training_complete": false,
-  "completed_epoch_records": 8,
+  "completed_epoch_records": 10,
   "history_precision": "Epoch log metrics are rounded; raw logs retained. Later stage may resume an earlier best model.",
   "source_manifest_sha256_lf": "5b6ef6539413bd5b9d5cd7171e8aed8dd0d50626224704727e5b54aa4c54d2e2",
   "files": [
@@ -36,7 +36,7 @@
     },
     {
       "path": "status.json",
-      "sha256": "9abdd8f3f9d9e6f4b6208e22ab26409d54754dfa311d1e32297845f24c979145"
+      "sha256": "5af5b7f35cb7806d2dd9e4703e38c4ae008e2f366aef9e044d7c4b5b8b9f11fa"
     },
     {
       "path": "cuda_execution_change.json",
@@ -44,7 +44,7 @@
     },
     {
       "path": "execution_events.jsonl",
-      "sha256": "91be5d47e6153cb8a83838d13f7c3767abe14e3a0920908a169f6d2da388b12f"
+      "sha256": "269f8d7e19424d5c2b574a6360c7a3b39a80b3c5b96aa8bc1d5e922a5f943f19"
     },
     {
       "path": "stage_1_command.json",
@@ -52,23 +52,23 @@
     },
     {
       "path": "stage_1.log",
-      "sha256": "99e6205b868a3d4a4f9f879d84177d08258b4cfbd82c15c7387d7059ad2f565e"
+      "sha256": "514d142fd156f8f5fd80d8faf9d3551320d37f3c54f33e648141494791007ead"
     },
     {
       "path": "stage_1_model_backup.json",
-      "sha256": "3707e555dd47c28b1532ea2806eac5beee2a64eb4ca168a1bb0c4292b0e970ad"
+      "sha256": "9a0512f98ceddcfd3a27e1de7860908cec458ce8b865fc28ce9b245b57c09002"
     },
     {
       "path": "training_history.csv",
-      "sha256": "3c87e323e0cbe9dc12e1c392397b130f6bae7cdfd1ff2e72efe7c19db9ff7df0"
+      "sha256": "1c16c5be773a63f680e4a87fd05da3575bc44a9f04520bf81947890cd52483f6"
     },
     {
       "path": "training_curve.png",
-      "sha256": "01e0f284036d8c97091122913f6828496a0f2ee4642f50bc106820a61dcc8192"
+      "sha256": "2d4e2798f4945dd2a609e535a3b10b95511c57e1458f4be4f57beee584bc6dd7"
     },
     {
       "path": "run_summary.md",
-      "sha256": "152e85f202a1472173ee27161427dfb71c83c4b9b683143114c9b95e466d6d9e"
+      "sha256": "9306aac157d8cdf73c87d19fe1a3916e9b9ef651c531bf765a54983f7466c548"
     }
   ],
   "hash_policy": "Text normalize CRLF to LF, as in export_research_results",
