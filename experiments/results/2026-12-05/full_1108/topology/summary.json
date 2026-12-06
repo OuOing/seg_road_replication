@@ -1,0 +1,26 @@
+{
+  "checkpoint": "runs/mass_roads/full_1108/stage_2/best.pt",
+  "threshold": 0.7,
+  "tiles": 441,
+  "protocol": "clDice plus local bidirectional skeleton path similarity; not official APLS/TOPO",
+  "pairs_per_direction_per_tile": 32,
+  "match_radius": 4,
+  "neighbor_count": 8,
+  "cldice": 0.8499249645665824,
+  "centerline_precision": 0.883917780509995,
+  "centerline_recall": 0.8184498481469082,
+  "forward_path_similarity": 0.6468429929014775,
+  "reverse_path_similarity": 0.8519406289858593,
+  "bidirectional_path_similarity": 0.7353587511633543,
+  "totals": {
+    "predicted_skeleton_overlap": 591676,
+    "predicted_skeleton_pixels": 669379,
+    "target_skeleton_overlap": 608772,
+    "target_skeleton_pixels": 743811,
+    "forward_score_sum": 8592.662317703227,
+    "forward_pairs": 13284,
+    "reverse_score_sum": 11204.723152422022,
+    "reverse_pairs": 13152
+  },
+  "checkpoint_sha256": "852b8c9f73b162fab98247cd505d5a4df5cb682d55ea0a2d97a5c4ea1423c288"
+}

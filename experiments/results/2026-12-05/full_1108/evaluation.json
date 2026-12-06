@@ -1,0 +1,25 @@
+{
+  "checkpoint": "runs\\mass_roads\\full_1108\\stage_2\\best.pt",
+  "sha256": "852b8c9f73b162fab98247cd505d5a4df5cb682d55ea0a2d97a5c4ea1423c288",
+  "threshold": 0.7,
+  "validation": {
+    "threshold": 0.7,
+    "iou": 0.5618169173870354,
+    "f1": 0.719440123983253,
+    "precision": 0.7170537602735414,
+    "recall": 0.7218425250938276,
+    "accuracy": 0.9611421918112105,
+    "predicted_positive_ratio": 0.06948095654684379,
+    "target_positive_ratio": 0.06902001396058077
+  },
+  "test": {
+    "threshold": 0.7,
+    "iou": 0.5908598797330159,
+    "f1": 0.7428182047820301,
+    "precision": 0.7429608502681765,
+    "recall": 0.7426757140216933,
+    "accuracy": 0.9758327164076885,
+    "predicted_positive_ratio": 0.0469758169991629,
+    "target_positive_ratio": 0.04699385247262963
+  }
+}

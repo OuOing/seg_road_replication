@@ -1,18 +1,18 @@
 {
-  "epoch": 12,
-  "source_checkpoint_sha256": "52a3ddc82205db9737a59c62adf2e24cbb71eaca57d8226216fd1326ad3247b6",
-  "model_only_sha256": "5025e25fe8af9397e79c277d9506b0b6844336d9b0c693b719bd842ce1d2f72e",
+  "epoch": 17,
+  "source_checkpoint_sha256": "852b8c9f73b162fab98247cd505d5a4df5cb682d55ea0a2d97a5c4ea1423c288",
+  "model_only_sha256": "4197a0da0440e6a3709bd45a15b4cc4205c360e9baafd7ecdd67e0a6b8bc63ec",
   "bytes": 15979744,
   "validation_metrics": {
-    "iou": 0.5471588562693601,
-    "f1": 0.7073078704220028,
-    "precision": 0.647847062098979,
-    "recall": 0.7787867130520186,
-    "accuracy": 0.9555137270972813,
-    "predicted_positive_ratio": 0.08296999855646986,
+    "iou": 0.5523562358494821,
+    "f1": 0.7116358792191202,
+    "precision": 0.6507733748728016,
+    "recall": 0.7850571621951448,
+    "accuracy": 0.9560873546297559,
+    "predicted_positive_ratio": 0.08326194399879067,
     "target_positive_ratio": 0.06902001396058077,
-    "loss": 0.7194747801810976,
-    "elapsed_seconds": 3.98927459999868
+    "loss": 0.7111019274545094,
+    "elapsed_seconds": 3.974297900000238
   },
   "note": "Portable inference weights; full optimizer resume still uses best.pt or last.pt"
 }

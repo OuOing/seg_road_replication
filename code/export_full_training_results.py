@@ -68,6 +68,9 @@ def main():
             copy(run / stage / "stage_complete.json", f"{stage}_complete.json")
         if (run / stage / "best_model_only.json").exists():
             copy(run / stage / "best_model_only.json", f"{stage}_model_backup.json")
+    for name in ("summary.json", "per_tile.csv"):
+        if (run / "topology" / name).exists():
+            copy(run / "topology" / name, f"topology/{name}")
     history = read_history(run)
     if history:
         history_path = output / "training_history.csv"
@@ -118,6 +121,9 @@ def main():
         lines.extend(["", f"最终验证集选定阈值为 {evaluation['threshold']}，测试 IoU 为 {evaluation['test']['iou']:.4f}、F1 为 {evaluation['test']['f1']:.4f}。"])
     else:
         lines.extend(["", "本轮最终测试评价尚未完成，不以验证分数代替测试分数。"])
+    if (run / "topology/summary.json").exists():
+        topology = json.loads((run / "topology/summary.json").read_text())
+        lines.extend(["", f"同一锁定阈值下，clDice 为 {topology['cldice']:.4f}，双向局部骨架路径相似度为 {topology['bidirectional_path_similarity']:.4f}；后者不是官方 APLS/TOPO。"])
     if history:
         lines.extend(["", "![完整 epoch 记录的学习曲线](training_curve.png)"])
     lines.extend(["", "权重及完整优化器检查点保存在本地运行目录，不上传此结果目录。初始化与中断恢复限制见[完整训练计划](../../../2026-12-05_full_training_plan.md)。"])

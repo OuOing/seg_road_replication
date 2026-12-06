@@ -1,8 +1,8 @@
 {
-  "snapshot_unix": 1796543361.8985164,
-  "phase_at_snapshot": "stage_2",
-  "training_complete": false,
-  "completed_epoch_records": 18,
+  "snapshot_unix": 1796550060.6172655,
+  "phase_at_snapshot": "complete",
+  "training_complete": true,
+  "completed_epoch_records": 27,
   "history_precision": "Epoch log metrics are rounded; raw logs retained. Later stage may resume an earlier best model.",
   "source_manifest_sha256_lf": "5b6ef6539413bd5b9d5cd7171e8aed8dd0d50626224704727e5b54aa4c54d2e2",
   "files": [
@@ -36,7 +36,23 @@
     },
     {
       "path": "status.json",
-      "sha256": "0a2a1e6f28ffecffe8ba6afbbe900454a67759acf2944c8865d6037765e07150"
+      "sha256": "88430d2aad6b6f3fbee7405e644eca00ad3edf920a541b451e4eab385b50c384"
+    },
+    {
+      "path": "locked_model.json",
+      "sha256": "092b473900b5952bb518e341d1ad7076fb86fb5353bfb92158d75129dc40691a"
+    },
+    {
+      "path": "evaluation.json",
+      "sha256": "10a25760c3f87a4cb1a9f1145ff7ce9fddf9a3ceb8d43ebf5a1cdf385da0e4bc"
+    },
+    {
+      "path": "validation.csv",
+      "sha256": "4d0cd8aff942b07d0b2cbf83d0667626c67586ad68698af25024902ef61d514b"
+    },
+    {
+      "path": "test.csv",
+      "sha256": "b0f28383cad9c449db1c25aefddabdadc5fc86030459bc8ebe681c94aafedba3"
     },
     {
       "path": "cuda_execution_change.json",
@@ -72,23 +88,35 @@
     },
     {
       "path": "stage_2.log",
-      "sha256": "5d86515c3a8b2277be69606c7c94411ddbef3b8319b3e03f89a11c465f50b4b3"
+      "sha256": "5fbc580707411066df3deda33211dc5e5b490d314a13e9b19194a14bc80600b6"
+    },
+    {
+      "path": "stage_2_complete.json",
+      "sha256": "e9a22218b64737ff9ab3ca11c05a1add56aeb6caaabf2e981403a125cd18dac4"
     },
     {
       "path": "stage_2_model_backup.json",
-      "sha256": "a472cc691c828f914f501ad1bf01297f62c04e47a9e9dabb1bdc7f03edc9125d"
+      "sha256": "09ee5d0396c070b777cec6a30ae3ac463e987b1a5ddbe6560f0a42c1effedf03"
+    },
+    {
+      "path": "topology/summary.json",
+      "sha256": "463a9afa8a2b3ce3cf3d24ce46baf4739f86e49aa38416174d2bcfa84832cff3"
+    },
+    {
+      "path": "topology/per_tile.csv",
+      "sha256": "34d03a4d55c0e5a8c7eaa5af1f53f431cb48e8a15494accd5c8e68afa9c85235"
     },
     {
       "path": "training_history.csv",
-      "sha256": "0e177f3b495306c6cbd8a3fff001ee42de713b8d4aefe553c530b723f9814cd6"
+      "sha256": "ab55900abf9f9335d8b042bcaa807c9767cc1d0d4f958571ed1e7cfdff5189b5"
     },
     {
       "path": "training_curve.png",
-      "sha256": "97db65363c5bd6ccc42f733eabd6cac6c14427edf2a86bb7b6d945cf225c662f"
+      "sha256": "48f06c95378e011c77a86434b2b622224c3dd92af6c9a0ba4ab0eac8eac2f508"
     },
     {
       "path": "run_summary.md",
-      "sha256": "409f5cc56310e45c18aceef4377e5b3a508b152173ed021b6f925732065db023"
+      "sha256": "fc96372a8d91ad83dcea52d207360cceefe3a243eb0944611cdb9b429e3d429a"
     }
   ],
   "hash_policy": "Text normalize CRLF to LF, as in export_research_results",
