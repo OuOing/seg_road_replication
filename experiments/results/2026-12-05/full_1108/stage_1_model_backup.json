@@ -1,7 +1,18 @@
 {
-  "epoch": 4,
-  "source_checkpoint_sha256": "c99526c096cd241b89a0d9223215bebad8333846d69ebf8f8c3b6bd87ccc7505",
-  "model_only_sha256": "644b86b389c580a62011c3f60b9c2d6dac7746b9c4c92ea00186edf163d17a79",
+  "epoch": 6,
+  "source_checkpoint_sha256": "15bc41c7638f0e4bb02ea0dff41c306c79b6e6c84a153cbab31d288da807d93f",
+  "model_only_sha256": "6b6007f3788f22025a9cecc6d54606f3b4aabf9b957462d778fdb2fa829a4aa1",
   "bytes": 15979744,
+  "validation_metrics": {
+    "iou": 0.5409309321070658,
+    "f1": 0.7020832441062288,
+    "precision": 0.6455979099816687,
+    "recall": 0.7694005590985655,
+    "accuracy": 0.9549324701702755,
+    "predicted_positive_ratio": 0.08225559052966865,
+    "target_positive_ratio": 0.06902001396058077,
+    "loss": 0.7366156015131209,
+    "elapsed_seconds": 5.0519435000023805
+  },
   "note": "Portable inference weights; full optimizer resume still uses best.pt or last.pt"
 }

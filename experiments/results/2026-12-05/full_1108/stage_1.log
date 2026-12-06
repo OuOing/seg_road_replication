@@ -135,3 +135,65 @@ Epoch 005 | train loss 0.8510, IoU 0.4760 | val loss 0.7466, IoU 0.4930, F1 0.66
   train batch 250/4986 | loss 0.8371 | 41.6s
   train batch 500/4986 | loss 0.8316 | 82.9s
   train batch 750/4986 | loss 0.8327 | 124.5s
+  train batch 1000/4986 | loss 0.8390 | 166.1s
+  train batch 1250/4986 | loss 0.8339 | 206.8s
+  train batch 1500/4986 | loss 0.8434 | 248.3s
+  train batch 1750/4986 | loss 0.8429 | 290.0s
+  train batch 2000/4986 | loss 0.8392 | 331.4s
+  train batch 2250/4986 | loss 0.8390 | 373.0s
+  train batch 2500/4986 | loss 0.8413 | 415.4s
+  train batch 2750/4986 | loss 0.8418 | 456.7s
+  train batch 3000/4986 | loss 0.8395 | 498.3s
+  train batch 3250/4986 | loss 0.8404 | 539.4s
+  train batch 3500/4986 | loss 0.8416 | 580.9s
+  train batch 3750/4986 | loss 0.8392 | 622.2s
+  train batch 4000/4986 | loss 0.8396 | 663.9s
+  train batch 4250/4986 | loss 0.8396 | 705.9s
+  train batch 4500/4986 | loss 0.8407 | 747.7s
+  train batch 4750/4986 | loss 0.8409 | 789.2s
+Epoch 006 | train loss 0.8404, IoU 0.4811 | val loss 0.7366, IoU 0.5409, F1 0.7021, P 0.6456, R 0.7694, pred+ 0.0823, thr 0.50 | time 829s/5s
+  train batch 250/4986 | loss 0.8301 | 41.3s
+  train batch 500/4986 | loss 0.8014 | 82.9s
+  train batch 750/4986 | loss 0.8012 | 124.0s
+  train batch 1000/4986 | loss 0.8107 | 165.3s
+  train batch 1250/4986 | loss 0.8196 | 206.8s
+  train batch 1500/4986 | loss 0.8221 | 248.0s
+  train batch 1750/4986 | loss 0.8200 | 289.1s
+  train batch 2000/4986 | loss 0.8249 | 331.0s
+  train batch 2250/4986 | loss 0.8282 | 372.3s
+  train batch 2500/4986 | loss 0.8287 | 413.7s
+  train batch 2750/4986 | loss 0.8285 | 455.3s
+  train batch 3000/4986 | loss 0.8285 | 497.3s
+  train batch 3250/4986 | loss 0.8295 | 538.5s
+  train batch 3500/4986 | loss 0.8297 | 580.1s
+  train batch 3750/4986 | loss 0.8296 | 621.1s
+  train batch 4000/4986 | loss 0.8290 | 666.7s
+  train batch 4250/4986 | loss 0.8296 | 711.6s
+  train batch 4500/4986 | loss 0.8310 | 753.2s
+  train batch 4750/4986 | loss 0.8306 | 795.3s
+Epoch 007 | train loss 0.8315, IoU 0.4856 | val loss 0.7280, IoU 0.5381, F1 0.6997, P 0.6266, R 0.7922, pred+ 0.0873, thr 0.50 | time 837s/5s
+  train batch 250/4986 | loss 0.8247 | 42.9s
+  train batch 500/4986 | loss 0.8241 | 85.8s
+  train batch 750/4986 | loss 0.8282 | 128.6s
+  train batch 1000/4986 | loss 0.8267 | 171.5s
+  train batch 1250/4986 | loss 0.8299 | 214.3s
+  train batch 1500/4986 | loss 0.8359 | 257.9s
+  train batch 1750/4986 | loss 0.8309 | 300.2s
+  train batch 2000/4986 | loss 0.8261 | 342.9s
+  train batch 2250/4986 | loss 0.8271 | 385.1s
+  train batch 2500/4986 | loss 0.8264 | 427.5s
+  train batch 2750/4986 | loss 0.8284 | 470.6s
+  train batch 3000/4986 | loss 0.8251 | 513.1s
+  train batch 3250/4986 | loss 0.8252 | 556.8s
+  train batch 3500/4986 | loss 0.8246 | 600.4s
+  train batch 3750/4986 | loss 0.8238 | 643.1s
+  train batch 4000/4986 | loss 0.8263 | 685.9s
+  train batch 4250/4986 | loss 0.8259 | 728.9s
+  train batch 4500/4986 | loss 0.8241 | 771.6s
+  train batch 4750/4986 | loss 0.8280 | 814.7s
+Epoch 008 | train loss 0.8292, IoU 0.4860 | val loss 0.7432, IoU 0.5360, F1 0.6979, P 0.6416, R 0.7652, pred+ 0.0823, thr 0.50 | time 855s/5s
+  train batch 250/4986 | loss 0.8619 | 42.2s
+  train batch 500/4986 | loss 0.8670 | 84.9s
+  train batch 750/4986 | loss 0.8702 | 127.5s
+  train batch 1000/4986 | loss 0.8664 | 170.4s
+  train batch 1250/4986 | loss 0.8559 | 213.0s

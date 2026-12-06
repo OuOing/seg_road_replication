@@ -1,7 +1,9 @@
 {
-  "snapshot_unix": 1796475287.3579588,
+  "snapshot_unix": 1796477893.9595149,
   "phase_at_snapshot": "stage_1",
   "training_complete": false,
+  "completed_epoch_records": 8,
+  "history_precision": "Epoch log metrics are rounded; raw logs retained. Later stage may resume an earlier best model.",
   "source_manifest_sha256_lf": "5b6ef6539413bd5b9d5cd7171e8aed8dd0d50626224704727e5b54aa4c54d2e2",
   "files": [
     {
@@ -50,11 +52,23 @@
     },
     {
       "path": "stage_1.log",
-      "sha256": "9acaf1eb527d250a5fbcad2832d18d8b17b72f0a8d139b17ac6ed0c92460763b"
+      "sha256": "99e6205b868a3d4a4f9f879d84177d08258b4cfbd82c15c7387d7059ad2f565e"
     },
     {
       "path": "stage_1_model_backup.json",
-      "sha256": "ebca5b0eb6c8dcdebffd74aa6702cfc26625d5a8c7e2d567cfd47b59bffd3293"
+      "sha256": "3707e555dd47c28b1532ea2806eac5beee2a64eb4ca168a1bb0c4292b0e970ad"
+    },
+    {
+      "path": "training_history.csv",
+      "sha256": "3c87e323e0cbe9dc12e1c392397b130f6bae7cdfd1ff2e72efe7c19db9ff7df0"
+    },
+    {
+      "path": "training_curve.png",
+      "sha256": "01e0f284036d8c97091122913f6828496a0f2ee4642f50bc106820a61dcc8192"
+    },
+    {
+      "path": "run_summary.md",
+      "sha256": "152e85f202a1472173ee27161427dfb71c83c4b9b683143114c9b95e466d6d9e"
     }
   ],
   "hash_policy": "Text normalize CRLF to LF, as in export_research_results",

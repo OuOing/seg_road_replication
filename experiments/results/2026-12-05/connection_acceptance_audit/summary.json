@@ -1,0 +1,34 @@
+{
+  "run": "seed_44_visual_route",
+  "threshold": 0.59,
+  "threshold_reselected": false,
+  "scope": "Post-hoc audit of a previously reported nonprimary condition; no actual road repair",
+  "label_semantics": "Tile-mask reachability, not existence of the proposed edge/path",
+  "cohorts": {
+    "calibration": {
+      "declared_sources": 7,
+      "sources_with_accepts": 5,
+      "accepted": 36,
+      "false": 3,
+      "false_fraction": 0.08333333333333333,
+      "mean_model_probability": 0.6527647972106934,
+      "model_implied_false_count": 12.500468254089355,
+      "largest_source_share_of_accepts": 0.5555555555555556,
+      "false_with_unmatched_endpoints": 3,
+      "false_with_both_matched_different_tile_components": 0
+    },
+    "test": {
+      "declared_sources": 49,
+      "sources_with_accepts": 37,
+      "accepted": 208,
+      "false": 53,
+      "false_fraction": 0.2548076923076923,
+      "mean_model_probability": 0.6397879123687744,
+      "model_implied_false_count": 74.92411804199219,
+      "largest_source_share_of_accepts": 0.1778846153846154,
+      "false_with_unmatched_endpoints": 52,
+      "false_with_both_matched_different_tile_components": 1
+    }
+  },
+  "test_probability_replay_max_absolute_difference": 1.1920928955078125e-07
+}

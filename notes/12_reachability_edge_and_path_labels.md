@@ -10,6 +10,8 @@
 
 三者回答不同问题。不能将“可达”实验的高 AP 直接写成“能正确添加道路边”，也不能将局部边分类方法的论文指标当作本项目路线判别的同协议对照。
 
+PCS 标签还需另外区分。当前实现使用间距二的两个像素做 AND，没有检查它们之间的像素。例如同一行的道路标签为 `[0, 1, 0, 1, 0]`，两个道路点的相应 PCS 标签可以为一，但中间仍有背景缺口，它们并不因此在真实掩码中连通。所以 PCS 是局部道路端点共现监督，不能直接解释为任意图边或完整路径存在的概率。当前训练标签保持这一约定，后续沿路径使用 PCS 时必须注明其语义。
+
 ## 作者代码中的局部连接规则
 
 检查 [MaGRoad 的 GraphLabelGenerator](https://github.com/xiaofei-guan/MaGRoad/blob/main/wildroad/preprocess_data/dataset.py) 后，可以确认它并非简单判断两点是否属于同一全局连通分量。它先细分图、按节点采样规则选点，在邻域内查找候选，然后进行带停止条件的 BFS。搜索到本次查询的其他目标候选时记录该节点并停止继续沿该分支扩展，同时限制最大跳数。[停止条件的实现](https://github.com/xiaofei-guan/MaGRoad/blob/main/wildroad/preprocess_data/graph_utils.py#L597)

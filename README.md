@@ -8,7 +8,7 @@
 
 九组冻结视觉连接头已完成，完整统计与修复筛选失败见 [2026-12-05 结果报告](experiments/2026-12-05_visual_connection_results.md)。路线特征提供排序增益，视觉相对标量的增益区间包含零，尚未获得安全修复证据。
 
-后续已准备完整官方训练划分 1108 张源图和 9972 个训练裁块。因历史分割权重在本地缺失，本轮显式建立从头训练的全量基线，具体设置及调整见 [完整训练计划](experiments/2026-12-05_full_training_plan.md)。[运行快照](experiments/results/2026-12-05/full_1108/snapshot.json) 的 `training_complete` 字段区分数据准备完成和训练完成；快照是导出时的历史状态，不会随本地作业实时变化。
+后续已准备完整官方训练划分 1108 张源图和 9972 个训练裁块。因历史分割权重在本地缺失，本轮显式建立从头训练的全量基线，具体设置及调整见 [完整训练计划](experiments/2026-12-05_full_training_plan.md)。[运行摘要与学习曲线](experiments/results/2026-12-05/full_1108/run_summary.md)便于阅读，[机器快照](experiments/results/2026-12-05/full_1108/snapshot.json) 的 `training_complete` 字段区分数据准备完成和训练完成；它们是导出时的历史状态，不会随本地作业实时变化。
 
 训练期间已准备 WildRoad 的 33 对原始验证影像和矢量道路图，检查结果见 [矢量验证数据报告](experiments/2026-12-05_vector_validation_results.md)。该步骤只完成标注准备，尚未形成跨域模型评价。
 

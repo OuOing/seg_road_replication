@@ -72,7 +72,14 @@ def train(stage, checkpoint, learning_rate, extra_epochs, patience):
         if not (output / "best.pt").exists():
             raise FileNotFoundError(output / "best.pt")
         return output / "best.pt"
-    resume = output / "last.pt" if (output / "last.pt").exists() else checkpoint
+    if (output / "last.pt").exists():
+        resume = output / "last.pt"
+    elif (output / "best.pt").exists():
+        resume = output / "best.pt"
+    else:
+        if (output / "best_model_only.pt").exists():
+            raise FileNotFoundError("Portable model exists but full optimizer checkpoints are missing; refusing to silently restart this stage")
+        resume = checkpoint
     command = [sys.executable, "-u", "code/train.py",
                "--image-dir", str(TILES / "images"), "--mask-dir", str(TILES / "masks"),
                "--train-list", str(TILES / "splits/train.txt"),
