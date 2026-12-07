@@ -16,6 +16,12 @@
 
 后续[物理视野匹配与作者预处理核查](experiments/2026-12-07_preprocessing_and_scale_results.md)没有恢复这三个区域的中心线覆盖；同时发现作者训练加载器合并 train 与 val，使用发布权重前不能假定现有验证集独立。未据此开展倍率或阈值搜索。
 
+最新[指定路径与图评价实验](experiments/2026-12-07_path_and_graph_results.md)保存并复算了 1153 对候选的 2306 条路径，说明真实可达不代表指定路径正确。作者版 APLS/TOPO 已通过合成控制并完成三个完整 WildRoad 验证影像的冻结迁移评价；预测图仍接近失效。Massachusetts 密集骨架图试运行未通过扩大门槛，保留超时与跳过结果，不报告不完整的全量均值。
+
+[原生矢量交叉与捷径实验](experiments/2026-12-07_vector_shortcut_results.md)进一步发现：原本同分量的道路，在未共享节点的交叉处新增转向，也会缩短已有路线。已实现固定节点、嵌套加边的增量缩短损失原型，尚无实际模型修复或统计风险保证。新学习笔记见[几何、转向与路径损害](notes/13_geometry_turns_and_shortcut_loss.md)。
+
+可复用的 [road-reliability-research 技能](skills/road-reliability-research/SKILL.md)已整理并安装到本机，覆盖数据角色、GSD、路径真值、图指标控制、结果复算和停止条件。它是研究工作流，不是论文方法贡献。最新交接见[本轮收口与下一步](experiments/2026-12-07_research_handoff.md)。
+
 数据、权重和特征缓存位于本地 `data/`、`runs/`，不进入 Git。可核查的小型清单、参数、指标和源图编号保存在[全量结果目录](experiments/results/2026-12-05/full_1108)。历史续训依赖前阶段权重，全量新基线支持显式从头训练；单独克隆代码不会自动取得本地数据与权重。
 
 使用 Python 3.12 和 CUDA PyTorch 运行。已实际验证的包版本记录在结果目录的 `environment.json`，新机器需按自身 CUDA 和操作系统安装对应 PyTorch。主要研究依赖包括 numpy、pillow、scipy、scikit-image、scikit-learn、matplotlib、networkx、shapely 和 joblib。

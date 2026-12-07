@@ -1,0 +1,18 @@
+loading graphs C:\Users\21373\Documents\Codex\2026-08-16\https-github-com-ouoing-seg-road\seg_road_replication\runs\apls_controls\shifted_5000m\gt.json
+loading nodes 9
+loading edges 12
+loading graphs C:\Users\21373\Documents\Codex\2026-08-16\https-github-com-ouoing-seg-road\seg_road_replication\runs\apls_controls\shifted_5000m\prediction.json
+loading nodes 9
+loading edges 12
+densify graph  9 2409
+densify graph  9 2409
+ground truth map control points:  0
+ground truth map control points:  0
+snapped to proposal graph, matched nodes: 0
+Finding shortest paths
+[Warning] No valid control point matches; returning 0.0
+snapped to proposal graph, matched nodes: 0
+Finding shortest paths
+[Warning] No valid control point matches; returning 0.0
+0 0 apls: 0
+

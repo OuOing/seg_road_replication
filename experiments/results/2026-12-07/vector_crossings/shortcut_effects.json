@@ -1,0 +1,282 @@
+{
+  "scope": "All observed validation crossings; hypothetical node insertion, no model intervention or annotation correction",
+  "crossings": [
+    {
+      "source": "data167",
+      "first_edge": "768",
+      "second_edge": "791",
+      "intersection_type": "Point",
+      "same_vector_component": "True",
+      "intersection_wkt": "POINT (6943.669902912621 3711.747572815534)",
+      "two_line_raster_merged": "True",
+      "cross_endpoint_pairs": [
+        {
+          "first_endpoint": 751,
+          "second_endpoint": 774,
+          "before_m": 120.17427196398265,
+          "after_m": 38.69471817964307,
+          "shortening_m": 81.47955378433957,
+          "relative_shortening": 0.6780116280526314
+        },
+        {
+          "first_endpoint": 751,
+          "second_endpoint": 781,
+          "before_m": 97.69027765692081,
+          "after_m": 35.420350076673294,
+          "shortening_m": 62.26992758024752,
+          "relative_shortening": 0.6374219530722773
+        },
+        {
+          "first_endpoint": 788,
+          "second_endpoint": 774,
+          "before_m": 84.24183536416385,
+          "after_m": 22.996080830207333,
+          "shortening_m": 61.245754533956514,
+          "relative_shortening": 0.7270230315994543
+        },
+        {
+          "first_endpoint": 788,
+          "second_endpoint": 781,
+          "before_m": 61.75784105710202,
+          "after_m": 19.72171272723756,
+          "shortening_m": 42.03612832986446,
+          "relative_shortening": 0.680660586742295
+        }
+      ],
+      "nearest_original_endpoint_m": 9.60481310204603,
+      "maximum_shortening_m": 81.47955378433957,
+      "maximum_relative_shortening": 0.7270230315994543
+    },
+    {
+      "source": "data167",
+      "first_edge": "792",
+      "second_edge": "800",
+      "intersection_type": "Point",
+      "same_vector_component": "True",
+      "intersection_wkt": "POINT (874.0729475766568 3749.899934058688)",
+      "two_line_raster_merged": "True",
+      "cross_endpoint_pairs": [
+        {
+          "first_endpoint": 775,
+          "second_endpoint": 783,
+          "before_m": 503.39442301442074,
+          "after_m": 27.691438677192473,
+          "shortening_m": 475.70298433722826,
+          "relative_shortening": 0.9449905731744684
+        },
+        {
+          "first_endpoint": 775,
+          "second_endpoint": 792,
+          "before_m": 520.5679491520548,
+          "after_m": 19.897387002793085,
+          "shortening_m": 500.6705621492617,
+          "relative_shortening": 0.9617775411736285
+        },
+        {
+          "first_endpoint": 845,
+          "second_endpoint": 783,
+          "before_m": 436.9561057569828,
+          "after_m": 63.71445639227892,
+          "shortening_m": 373.2416493647039,
+          "relative_shortening": 0.854185682376723
+        },
+        {
+          "first_endpoint": 845,
+          "second_endpoint": 792,
+          "before_m": 454.12963189461686,
+          "after_m": 55.92040471787953,
+          "shortening_m": 398.20922717673733,
+          "relative_shortening": 0.8768624621904079
+        }
+      ],
+      "nearest_original_endpoint_m": 4.689737231617315,
+      "maximum_shortening_m": 500.6705621492617,
+      "maximum_relative_shortening": 0.9617775411736285
+    },
+    {
+      "source": "data174",
+      "first_edge": "131",
+      "second_edge": "180",
+      "intersection_type": "Point",
+      "same_vector_component": "True",
+      "intersection_wkt": "POINT (4110.942754919499 753.7924865831843)",
+      "two_line_raster_merged": "True",
+      "cross_endpoint_pairs": [
+        {
+          "first_endpoint": 124,
+          "second_endpoint": 174,
+          "before_m": 140.15855499875445,
+          "after_m": 86.76457017512604,
+          "shortening_m": 53.393984823628415,
+          "relative_shortening": 0.3809541616928265
+        },
+        {
+          "first_endpoint": 124,
+          "second_endpoint": 182,
+          "before_m": 124.15699257504099,
+          "after_m": 72.19427451560881,
+          "shortening_m": 51.96271805943218,
+          "relative_shortening": 0.41852429719595297
+        },
+        {
+          "first_endpoint": 191,
+          "second_endpoint": 174,
+          "before_m": 41.98518793823237,
+          "after_m": 41.980654968626716,
+          "shortening_m": 0.0045329696056555235,
+          "relative_shortening": 0.00010796592389494819
+        },
+        {
+          "first_endpoint": 191,
+          "second_endpoint": 182,
+          "before_m": 25.983625514518913,
+          "after_m": 25.983625514518913,
+          "shortening_m": 0.0,
+          "relative_shortening": 0.0
+        }
+      ],
+      "nearest_original_endpoint_m": 0.7156333820981208,
+      "maximum_shortening_m": 53.393984823628415,
+      "maximum_relative_shortening": 0.41852429719595297
+    },
+    {
+      "source": "data174",
+      "first_edge": "131",
+      "second_edge": "188",
+      "intersection_type": "Point",
+      "same_vector_component": "True",
+      "intersection_wkt": "POINT (4128.441176470588 766.4705882352941)",
+      "two_line_raster_merged": "True",
+      "cross_endpoint_pairs": [
+        {
+          "first_endpoint": 124,
+          "second_endpoint": 182,
+          "before_m": 124.15699257504099,
+          "after_m": 83.73185220127726,
+          "shortening_m": 40.425140373763725,
+          "relative_shortening": 0.3255969682845741
+        },
+        {
+          "first_endpoint": 124,
+          "second_endpoint": 189,
+          "before_m": 111.07685496108601,
+          "after_m": 85.2706919205659,
+          "shortening_m": 25.80616304052012,
+          "relative_shortening": 0.23232709505108773
+        },
+        {
+          "first_endpoint": 191,
+          "second_endpoint": 182,
+          "before_m": 25.983625514518913,
+          "after_m": 25.982812753911144,
+          "shortening_m": 0.0008127606077685812,
+          "relative_shortening": 3.1279722966903734e-05
+        },
+        {
+          "first_endpoint": 191,
+          "second_endpoint": 189,
+          "before_m": 12.90348790056394,
+          "after_m": 12.90348790056394,
+          "shortening_m": 0.0,
+          "relative_shortening": 0.0
+        }
+      ],
+      "nearest_original_endpoint_m": 5.770648947333165,
+      "maximum_shortening_m": 40.425140373763725,
+      "maximum_relative_shortening": 0.3255969682845741
+    },
+    {
+      "source": "data174",
+      "first_edge": "169",
+      "second_edge": "180",
+      "intersection_type": "Point",
+      "same_vector_component": "True",
+      "intersection_wkt": "POINT (4108.767441860465 752.51567239636)",
+      "two_line_raster_merged": "True",
+      "cross_endpoint_pairs": [
+        {
+          "first_endpoint": 163,
+          "second_endpoint": 174,
+          "before_m": 17.66946518715267,
+          "after_m": 17.66946518715267,
+          "shortening_m": 0.0,
+          "relative_shortening": 0.0
+        },
+        {
+          "first_endpoint": 163,
+          "second_endpoint": 182,
+          "before_m": 33.67102761086613,
+          "after_m": 33.55522809759764,
+          "shortening_m": 0.1157995132684917,
+          "relative_shortening": 0.0034391440203958012
+        },
+        {
+          "first_endpoint": 191,
+          "second_endpoint": 174,
+          "before_m": 41.98518793823237,
+          "after_m": 41.977250663763385,
+          "shortening_m": 0.007937274468986288,
+          "relative_shortening": 0.00018904939715080893
+        },
+        {
+          "first_endpoint": 191,
+          "second_endpoint": 182,
+          "before_m": 25.983625514518913,
+          "after_m": 25.983625514518913,
+          "shortening_m": 0.0,
+          "relative_shortening": 0.0
+        }
+      ],
+      "nearest_original_endpoint_m": 1.4723378974296912,
+      "maximum_shortening_m": 0.1157995132684917,
+      "maximum_relative_shortening": 0.0034391440203958012
+    },
+    {
+      "source": "data174",
+      "first_edge": "169",
+      "second_edge": "188",
+      "intersection_type": "Point",
+      "same_vector_component": "True",
+      "intersection_wkt": "POINT (4138.277777777777 773.7777777777778)",
+      "two_line_raster_merged": "True",
+      "cross_endpoint_pairs": [
+        {
+          "first_endpoint": 163,
+          "second_endpoint": 182,
+          "before_m": 33.67102761086613,
+          "after_m": 33.67102761086613,
+          "shortening_m": 0.0,
+          "relative_shortening": 0.0
+        },
+        {
+          "first_endpoint": 163,
+          "second_endpoint": 189,
+          "before_m": 46.75116522482111,
+          "after_m": 46.62792224773295,
+          "shortening_m": 0.1232429770881609,
+          "relative_shortening": 0.002636147708736214
+        },
+        {
+          "first_endpoint": 191,
+          "second_endpoint": 182,
+          "before_m": 25.983625514518913,
+          "after_m": 25.983131703869596,
+          "shortening_m": 0.0004938106493170835,
+          "relative_shortening": 1.9004686202861443e-05
+        },
+        {
+          "first_endpoint": 191,
+          "second_endpoint": 189,
+          "before_m": 12.90348790056394,
+          "after_m": 12.90348790056394,
+          "shortening_m": 0.0,
+          "relative_shortening": 0.0
+        }
+      ],
+      "nearest_original_endpoint_m": 3.6333715594319953,
+      "maximum_shortening_m": 0.1232429770881609,
+      "maximum_relative_shortening": 0.002636147708736214
+    }
+  ],
+  "cases_with_positive_shortening": 6
+}

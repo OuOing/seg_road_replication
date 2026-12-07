@@ -1,0 +1,69 @@
+{
+  "scope": "Post-hoc validation development analysis; geometry proxy is not edge truth or risk guarantee",
+  "model_sha256": "852b8c9f73b162fab98247cd505d5a4df5cb682d55ea0a2d97a5c4ea1423c288",
+  "replayed_paths": 2306,
+  "sources": 14,
+  "targets": {
+    "mask_reachable": {
+      "positive": 461,
+      "total": 1153,
+      "positive_fraction": 0.3998265394622723,
+      "average_precision": {
+        "endpoint_min": 0.4405666457993055,
+        "straight_mean": 0.5027196052215028,
+        "local_bottleneck": 0.5350177023795766,
+        "route_mean": 0.535398729873477
+      }
+    },
+    "geometry_proxy90": {
+      "positive": 314,
+      "total": 1153,
+      "positive_fraction": 0.2723330442324371,
+      "average_precision": {
+        "endpoint_min": 0.27401779528947245,
+        "straight_mean": 0.43595487109349784,
+        "local_bottleneck": 0.5271713185952649,
+        "route_mean": 0.5264776923621817
+      }
+    }
+  },
+  "paired_mean_support_difference_on_reachable": 0.2981267259223961,
+  "source_bootstrap": {
+    "bottleneck_minus_straight_AP_on_geometry_proxy": {
+      "valid_repeats": 500,
+      "interval_95_percentile": [
+        0.003910250623770096,
+        0.18239365203112348
+      ]
+    },
+    "route_mean_minus_straight_AP_on_geometry_proxy": {
+      "valid_repeats": 500,
+      "interval_95_percentile": [
+        -0.0030909089444564036,
+        0.19004683791979327
+      ]
+    },
+    "route_minus_straight_support_on_mask_reachable": {
+      "valid_repeats": 500,
+      "interval_95_percentile": [
+        0.2165707158025938,
+        0.38282033253937525
+      ]
+    }
+  },
+  "analysis_plan_sha256_lf": "fcb322ab5b63ac102d6e8e6c0c832f02149177ff1e31348cdc9c980f3d12ccc4",
+  "examples": [
+    {
+      "tile": "valid_10228690_15_y500_x0",
+      "pair_index": 0
+    },
+    {
+      "tile": "valid_10228690_15_y500_x0",
+      "pair_index": 1
+    },
+    {
+      "tile": "valid_10228690_15_y500_x0",
+      "pair_index": 2
+    }
+  ]
+}

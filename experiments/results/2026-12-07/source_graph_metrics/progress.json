@@ -1,0 +1,145 @@
+{
+  "processed_sources": 3,
+  "records": [
+    {
+      "source": "valid_10228690_15",
+      "gt_nodes": 14006,
+      "gt_edges": 14121,
+      "prediction_nodes": 11980,
+      "prediction_edges": 12008,
+      "mosaic_float32_sha256": "5fab48dc875fce112d5dfb44ee70d8beae3b99e9987e43b17973e95cd0026beb",
+      "gt_graph_sha256": "3a6275cb4675312769ce6213f6ca49c026097859ca7c80afa47dab34b154d159",
+      "prediction_graph_sha256": "cfd14c5143d57ebaebfaf9951ffd2b7cda6cdfb5ae73a58c07ca496321eaad28",
+      "identity_apls": {
+        "returncode": 0,
+        "error": null,
+        "seconds": 7.125,
+        "value": {
+          "directional": [
+            0.999993,
+            0.999995
+          ],
+          "mean": 0.999994
+        }
+      },
+      "prediction_apls": {
+        "returncode": 0,
+        "error": null,
+        "seconds": 3.54700000000048,
+        "value": {
+          "directional": [
+            0.196184,
+            0.446154
+          ],
+          "mean": 0.321169
+        }
+      },
+      "identity_topo": {
+        "returncode": 0,
+        "error": null,
+        "seconds": 3.82799999999952,
+        "value": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "prediction_topo": {
+        "returncode": 0,
+        "error": null,
+        "seconds": 3.186999999999898,
+        "value": {
+          "precision": 0.8007303339798235,
+          "recall": 0.5585897276082468,
+          "f1": 0.6580933391403064
+        }
+      }
+    },
+    {
+      "source": "valid_10978735_15",
+      "gt_nodes": 33136,
+      "gt_edges": 34458,
+      "prediction_nodes": 28198,
+      "prediction_edges": 28410,
+      "mosaic_float32_sha256": "f5c4cd89a9f2241d80201fdc80a4e30d163fb061dea95a1c50ea96647eed20f1",
+      "gt_graph_sha256": "54d40ffad130ab56ce4fbb041574ddbcb55f3c884f0bfcd511cb78239d6c2e73",
+      "prediction_graph_sha256": "1e411738e1d9dd36febade88866afdaf625f52973702608f1fc9567ef66ff0d9",
+      "identity_apls": {
+        "returncode": null,
+        "error": "60-second metric timeout",
+        "seconds": 60.0619999999999,
+        "value": null
+      },
+      "prediction_apls": {
+        "skipped": "Identity check not applicable or failed"
+      },
+      "identity_topo": {
+        "returncode": 0,
+        "error": null,
+        "seconds": 14.640999999999622,
+        "value": {
+          "precision": 0.9999858192234606,
+          "recall": 0.9998801660505056,
+          "f1": 0.9999329898461479
+        }
+      },
+      "prediction_topo": {
+        "skipped": "Identity check not applicable or failed"
+      }
+    },
+    {
+      "source": "valid_10978795_15",
+      "gt_nodes": 21301,
+      "gt_edges": 21489,
+      "prediction_nodes": 18895,
+      "prediction_edges": 19027,
+      "mosaic_float32_sha256": "db5713c79ef1a83f77a8f95f8e2a60c6820859b5516688a192cad20269138e1a",
+      "gt_graph_sha256": "cf4ec03af4162f5e77ee53bb94ff695a8d04651224fec6eb06756e0adea7e2f2",
+      "prediction_graph_sha256": "c16e4a22102785a6dbb643da57cfdd4d54bfc6ea47c59eaf6e559173ff7664b6",
+      "identity_apls": {
+        "returncode": 0,
+        "error": null,
+        "seconds": 17.79700000000048,
+        "value": {
+          "directional": [
+            0.999992,
+            0.999992
+          ],
+          "mean": 0.999992
+        }
+      },
+      "prediction_apls": {
+        "returncode": 0,
+        "error": null,
+        "seconds": 12.57799999999952,
+        "value": {
+          "directional": [
+            0.449089,
+            0.619562
+          ],
+          "mean": 0.534326
+        }
+      },
+      "identity_topo": {
+        "returncode": 0,
+        "error": null,
+        "seconds": 7.09400000000096,
+        "value": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "prediction_topo": {
+        "returncode": 0,
+        "error": null,
+        "seconds": 6.436999999999898,
+        "value": {
+          "precision": 0.6930401603347707,
+          "recall": 0.5349773496474702,
+          "f1": 0.603836321813547
+        }
+      }
+    }
+  ]
+}

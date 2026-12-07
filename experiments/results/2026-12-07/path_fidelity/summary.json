@@ -1,0 +1,66 @@
+{
+  "complete": true,
+  "checkpoint_sha256": "852b8c9f73b162fab98247cd505d5a4df5cb682d55ea0a2d97a5c4ea1423c288",
+  "split": "validation_development_only",
+  "tiles": 126,
+  "sources_with_candidates": 14,
+  "candidate_pairs": 1153,
+  "plan_sha256_lf": "c2ac33b97067ab392bb0220dfd8d43a3d08e87340050970e517a4f5995f0b7e3",
+  "paths_cache_sha256": "ad496e5d5c14c1f3b0689e7f77cf1d5f5ed9e477979278e18c5210170a995025",
+  "scope": "Mask-geometry proxy, not vector-edge truth, calibrated risk or actual repair",
+  "methods": {
+    "straight": {
+      "all": {
+        "paths": 1153,
+        "defined_interiors": 1153,
+        "interior_support_below_90_percent": 1006,
+        "mean_interior_support": 0.308207689315179,
+        "supported_interior_points": 24265,
+        "interior_points": 83036
+      },
+      "mask_reachable": {
+        "paths": 461,
+        "defined_interiors": 461,
+        "interior_support_below_90_percent": 319,
+        "mean_interior_support": 0.5318519756427701,
+        "supported_interior_points": 15590,
+        "interior_points": 32900
+      },
+      "mask_reachable_predicted_disconnected": {
+        "paths": 381,
+        "defined_interiors": 381,
+        "interior_support_below_90_percent": 262,
+        "mean_interior_support": 0.5392759074930736,
+        "supported_interior_points": 12794,
+        "interior_points": 26709
+      }
+    },
+    "local_widest_shortest": {
+      "all": {
+        "paths": 1153,
+        "defined_interiors": 1153,
+        "interior_support_below_90_percent": 757,
+        "mean_interior_support": 0.5439355217943128,
+        "supported_interior_points": 58891,
+        "interior_points": 104807
+      },
+      "mask_reachable": {
+        "paths": 461,
+        "defined_interiors": 461,
+        "interior_support_below_90_percent": 148,
+        "mean_interior_support": 0.8299787015651662,
+        "supported_interior_points": 33249,
+        "interior_points": 40534
+      },
+      "mask_reachable_predicted_disconnected": {
+        "paths": 381,
+        "defined_interiors": 381,
+        "interior_support_below_90_percent": 127,
+        "mean_interior_support": 0.8215518644437434,
+        "supported_interior_points": 26340,
+        "interior_points": 32439
+      }
+    }
+  },
+  "wall_seconds": 18.609999999998763
+}

@@ -1,0 +1,58 @@
+{
+  "author_commit": "765c8786d756e0b63d5385e3ddcc44f05e1dfa5f",
+  "source_sha256": {
+    "graph.py": "e85a669ff6f75612099a8ba421f9f5019323f91dcea885f29afc858c3f3b3740",
+    "main.py": "20e23d57d99ce6c2442a16c4fd6e3f4aa992bd0a9aec69249508bb725ed7f8f3",
+    "main_backup.py": "8cbdb2fb2a20f9f93661f43e239906a0df6c20cc344cd9b89c25f026aae6db5b",
+    "showTOPO.py": "012f77e4e7e11c0f4e386a490cb1ed927a9668131d8b1b1edfc3bd88955dad8d",
+    "topo.py": "9c1c82262e63ca376f529951bfeabfb0418d52567494b7b68a54604f9e41db5d",
+    "topo_backup.py": "9d2c81345640d3d711bdb7075a02c9eb6119b10d6d35275cfb03b5a99763152e"
+  },
+  "input_coordinate_unit": "meters; synthetic grid only",
+  "matching_threshold": 6e-05,
+  "sampling_interval": 8e-05,
+  "propagation_radius": 0.0011,
+  "scope": "Untouched author TOPO implementation control test; no model or benchmark results; APLS not run",
+  "conditions": [
+    {
+      "condition": "identical",
+      "returncode": 0,
+      "error": null,
+      "seconds": 1.3440000000009604,
+      "precision": 1.0,
+      "recall": 1.0,
+      "graph_nodes": 9,
+      "graph_undirected_edges": 12
+    },
+    {
+      "condition": "removed_edge",
+      "returncode": 0,
+      "error": null,
+      "seconds": 1.0939999999991414,
+      "precision": 1.0,
+      "recall": 0.8657366071428572,
+      "graph_nodes": 9,
+      "graph_undirected_edges": 11
+    },
+    {
+      "condition": "added_diagonal",
+      "returncode": 0,
+      "error": null,
+      "seconds": 1.125,
+      "precision": 0.9919270833333336,
+      "recall": 1.0,
+      "graph_nodes": 9,
+      "graph_undirected_edges": 13
+    },
+    {
+      "condition": "shifted_5000m",
+      "returncode": 0,
+      "error": null,
+      "seconds": 0.8119999999998981,
+      "precision": 0.0,
+      "recall": 0.0,
+      "graph_nodes": 9,
+      "graph_undirected_edges": 12
+    }
+  ]
+}

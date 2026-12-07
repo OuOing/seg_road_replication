@@ -1,0 +1,281 @@
+load gt/prop graphs
+80
+Skipped tunnels  0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+80 80
+Overall Coverage 1.0
+0 56 56
+0 Precesion 1.0 Recall 1.0 Avg Precesion 1.0 Avg Recall 1.0 1.0 0.0010044574737548828 0.004003763198852539
+1 46 46
+1 Precesion 1.0 Recall 1.0 Avg Precesion 1.0 Avg Recall 1.0 1.0 0.0 0.0035042762756347656
+2 46 46
+2 Precesion 1.0 Recall 1.0 Avg Precesion 1.0 Avg Recall 1.0 1.0 0.0 0.003509044647216797
+3 47 47
+3 Precesion 1.0 Recall 1.0 Avg Precesion 1.0 Avg Recall 1.0 1.0 0.0009996891021728516 0.0029990673065185547
+4 55 55
+4 Precesion 1.0 Recall 1.0 Avg Precesion 1.0 Avg Recall 1.0 1.0 0.0 0.004509449005126953
+5 55 55
+5 Precesion 1.0 Recall 1.0 Avg Precesion 1.0 Avg Recall 1.0 1.0 0.0 0.004001140594482422
+6 47 47
+6 Precesion 1.0 Recall 1.0 Avg Precesion 1.0 Avg Recall 1.0 1.0 0.0 0.004027605056762695
+7 46 46
+7 Precesion 1.0 Recall 1.0 Avg Precesion 1.0 Avg Recall 1.0 1.0 0.0009996891021728516 0.0020046234130859375
+8 46 46
+8 Precesion 1.0 Recall 1.0 Avg Precesion 1.0 Avg Recall 1.0 1.0 0.0 0.0030007362365722656
+9 56 56
+9 Precesion 1.0 Recall 1.0 Avg Precesion 1.0 Avg Recall 1.0 1.0 0.0 0.003507375717163086
+10 56 56
+10 Precesion 1.0 Recall 1.0 Avg Precesion 1.0 Avg Recall 1.0 1.0 0.0 0.003507852554321289
+11 46 46
+11 Precesion 1.0 Recall 1.0 Avg Precesion 1.0 Avg Recall 1.0 1.0 0.0 0.0025048255920410156
+12 46 46
+12 Precesion 1.0 Recall 1.0 Avg Precesion 1.0 Avg Recall 1.0 1.0 0.0 0.003000974655151367
+13 47 47
+13 Precesion 1.0 Recall 1.0 Avg Precesion 1.0 Avg Recall 1.0 1.0 0.0009987354278564453 0.003002166748046875
+14 55 55
+14 Precesion 1.0 Recall 1.0 Avg Precesion 1.0 Avg Recall 1.0 1.0 0.0 0.0040132999420166016
+15 55 55
+15 Precesion 1.0 Recall 1.0 Avg Precesion 1.0 Avg Recall 1.0 1.0 0.001004934310913086 0.002999544143676758
+16 47 47
+16 Precesion 1.0 Recall 1.0 Avg Precesion 1.0 Avg Recall 1.0 1.0 0.0 0.002504587173461914
+17 46 46
+17 Precesion 1.0 Recall 1.0 Avg Precesion 1.0 Avg Recall 1.0 1.0 0.0 0.0030052661895751953
+18 46 46
+18 Precesion 1.0 Recall 1.0 Avg Precesion 1.0 Avg Recall 1.0 1.0 0.0009984970092773438 0.003000497817993164
+19 56 56
+19 Precesion 1.0 Recall 1.0 Avg Precesion 1.0 Avg Recall 1.0 1.0 0.0 0.0035178661346435547
+20 58 58
+20 Precesion 1.0 Recall 1.0 Avg Precesion 1.0 Avg Recall 1.0 1.0 0.0 0.003001689910888672
+21 46 46
+21 Precesion 1.0 Recall 1.0 Avg Precesion 1.0 Avg Recall 1.0 1.0 0.0 0.0035047531127929688
+22 46 46
+22 Precesion 1.0 Recall 1.0 Avg Precesion 1.0 Avg Recall 1.0 1.0 0.0 0.0030057430267333984
+23 46 46
+23 Precesion 1.0 Recall 1.0 Avg Precesion 1.0 Avg Recall 1.0 1.0 0.0 0.003510713577270508
+24 64 64
+24 Precesion 1.0 Recall 1.0 Avg Precesion 1.0 Avg Recall 1.0 1.0 0.0010001659393310547 0.003508329391479492
+25 58 58
+25 Precesion 1.0 Recall 1.0 Avg Precesion 1.0 Avg Recall 1.0 1.0 0.0 0.003998756408691406
+26 46 46
+26 Precesion 1.0 Recall 1.0 Avg Precesion 1.0 Avg Recall 1.0 1.0 0.0 0.003503084182739258
+27 46 46
+27 Precesion 1.0 Recall 1.0 Avg Precesion 1.0 Avg Recall 1.0 1.0 0.0 0.0035207271575927734
+28 46 46
+28 Precesion 1.0 Recall 1.0 Avg Precesion 1.0 Avg Recall 1.0 1.0 0.0 0.0030002593994140625
+29 64 64
+29 Precesion 1.0 Recall 1.0 Avg Precesion 1.0 Avg Recall 1.0 1.0 0.0 0.004516124725341797
+30 56 56
+30 Precesion 1.0 Recall 1.0 Avg Precesion 1.0 Avg Recall 1.0 1.0 0.0009984970092773438 0.0030002593994140625
+31 46 46
+31 Precesion 1.0 Recall 1.0 Avg Precesion 1.0 Avg Recall 1.0 1.0 0.0 0.004023551940917969
+32 46 46
+32 Precesion 1.0 Recall 1.0 Avg Precesion 1.0 Avg Recall 1.0 1.0 0.0 0.003005504608154297
+33 47 47
+33 Precesion 1.0 Recall 1.0 Avg Precesion 1.0 Avg Recall 1.0 1.0 0.0 0.003001689910888672
+34 55 55
+34 Precesion 1.0 Recall 1.0 Avg Precesion 1.0 Avg Recall 1.0 1.0 0.0 0.003507852554321289
+35 55 55
+35 Precesion 1.0 Recall 1.0 Avg Precesion 1.0 Avg Recall 1.0 1.0 0.0 0.003509044647216797
+36 47 47
+36 Precesion 1.0 Recall 1.0 Avg Precesion 1.0 Avg Recall 1.0 1.0 0.0 0.003509044647216797
+37 46 46
+37 Precesion 1.0 Recall 1.0 Avg Precesion 1.0 Avg Recall 1.0 1.0 0.0 0.0029990673065185547
+38 46 46
+38 Precesion 1.0 Recall 1.0 Avg Precesion 1.0 Avg Recall 1.0 1.0 0.001001596450805664 0.0019986629486083984
+39 56 56
+39 Precesion 1.0 Recall 1.0 Avg Precesion 1.0 Avg Recall 1.0 1.0 0.0015041828155517578 0.00351715087890625
+40 64 64
+40 Precesion 1.0 Recall 1.0 Avg Precesion 1.0 Avg Recall 1.0 1.0 0.0 0.0039997100830078125
+41 46 46
+41 Precesion 1.0 Recall 1.0 Avg Precesion 1.0 Avg Recall 1.0 1.0 0.0 0.0025081634521484375
+42 46 46
+42 Precesion 1.0 Recall 1.0 Avg Precesion 1.0 Avg Recall 1.0 1.0 0.0 0.003000020980834961
+43 46 46
+43 Precesion 1.0 Recall 1.0 Avg Precesion 1.0 Avg Recall 1.0 1.0 0.0010013580322265625 0.0025022029876708984
+44 58 58
+44 Precesion 1.0 Recall 1.0 Avg Precesion 1.0 Avg Recall 1.0 1.0 0.0 0.004513740539550781
+45 64 64
+45 Precesion 1.0 Recall 1.0 Avg Precesion 1.0 Avg Recall 1.0 1.0 0.0 0.0039997100830078125
+46 46 46
+46 Precesion 1.0 Recall 1.0 Avg Precesion 1.0 Avg Recall 1.0 1.0 0.0009999275207519531 0.002505064010620117
+47 46 46
+47 Precesion 1.0 Recall 1.0 Avg Precesion 1.0 Avg Recall 1.0 1.0 0.0009999275207519531 0.0025064945220947266
+48 46 46
+48 Precesion 1.0 Recall 1.0 Avg Precesion 1.0 Avg Recall 1.0 1.0 0.0010037422180175781 0.0030007362365722656
+49 58 58
+49 Precesion 1.0 Recall 1.0 Avg Precesion 1.0 Avg Recall 1.0 1.0 0.0010001659393310547 0.0034999847412109375
+50 64 64
+50 Precesion 1.0 Recall 1.0 Avg Precesion 1.0 Avg Recall 1.0 1.0 0.001001596450805664 0.003998994827270508
+51 46 46
+51 Precesion 1.0 Recall 1.0 Avg Precesion 1.0 Avg Recall 1.0 1.0 0.0015034675598144531 0.002522706985473633
+52 46 46
+52 Precesion 1.0 Recall 1.0 Avg Precesion 1.0 Avg Recall 1.0 1.0 0.0 0.003000497817993164
+53 46 46
+53 Precesion 1.0 Recall 1.0 Avg Precesion 1.0 Avg Recall 1.0 1.0 0.0 0.002505779266357422
+54 58 58
+54 Precesion 1.0 Recall 1.0 Avg Precesion 1.0 Avg Recall 1.0 1.0 0.0 0.004004001617431641
+55 64 64
+55 Precesion 1.0 Recall 1.0 Avg Precesion 1.0 Avg Recall 1.0 1.0 0.0010008811950683594 0.0037279129028320312
+56 46 46
+56 Precesion 1.0 Recall 1.0 Avg Precesion 1.0 Avg Recall 1.0 1.0 0.0010044574737548828 0.003005504608154297
+57 46 46
+57 Precesion 1.0 Recall 1.0 Avg Precesion 1.0 Avg Recall 1.0 1.0 0.0 0.0029981136322021484
+58 46 46
+58 Precesion 1.0 Recall 1.0 Avg Precesion 1.0 Avg Recall 1.0 1.0 0.0 0.01201176643371582
+59 58 58
+59 Precesion 1.0 Recall 1.0 Avg Precesion 1.0 Avg Recall 1.0 1.0 0.0 0.004006862640380859
+60 58 58
+60 Precesion 1.0 Recall 1.0 Avg Precesion 1.0 Avg Recall 1.0 1.0 0.0 0.004506349563598633
+61 46 46
+61 Precesion 1.0 Recall 1.0 Avg Precesion 1.0 Avg Recall 1.0 1.0 0.0010051727294921875 0.0025081634521484375
+62 46 46
+62 Precesion 1.0 Recall 1.0 Avg Precesion 1.0 Avg Recall 1.0 1.0 0.0 0.0030007362365722656
+63 46 46
+63 Precesion 1.0 Recall 1.0 Avg Precesion 1.0 Avg Recall 1.0 1.0 0.0 0.003509998321533203
+64 64 64
+64 Precesion 1.0 Recall 1.0 Avg Precesion 1.0 Avg Recall 1.0 1.0 0.0010051727294921875 0.003998756408691406
+65 56 56
+65 Precesion 1.0 Recall 1.0 Avg Precesion 1.0 Avg Recall 1.0 1.0 0.0010008811950683594 0.003020048141479492
+66 46 46
+66 Precesion 1.0 Recall 1.0 Avg Precesion 1.0 Avg Recall 1.0 1.0 0.001001119613647461 0.0020036697387695312
+67 46 46
+67 Precesion 1.0 Recall 1.0 Avg Precesion 1.0 Avg Recall 1.0 1.0 0.0 0.003000497817993164
+68 47 47
+68 Precesion 1.0 Recall 1.0 Avg Precesion 1.0 Avg Recall 1.0 1.0 0.0 0.003506183624267578
+69 55 55
+69 Precesion 1.0 Recall 1.0 Avg Precesion 1.0 Avg Recall 1.0 1.0 0.0 0.003503561019897461
+70 55 55
+70 Precesion 1.0 Recall 1.0 Avg Precesion 1.0 Avg Recall 1.0 1.0 0.0 0.003000020980834961
+71 47 47
+71 Precesion 1.0 Recall 1.0 Avg Precesion 1.0 Avg Recall 1.0 1.0 0.0010006427764892578 0.002511262893676758
+72 46 46
+72 Precesion 1.0 Recall 1.0 Avg Precesion 1.0 Avg Recall 1.0 1.0 0.0 0.0028214454650878906
+73 46 46
+73 Precesion 1.0 Recall 1.0 Avg Precesion 1.0 Avg Recall 1.0 1.0 0.0 0.0030040740966796875
+74 56 56
+74 Precesion 1.0 Recall 1.0 Avg Precesion 1.0 Avg Recall 1.0 1.0 0.0 0.003507852554321289
+75 58 58
+75 Precesion 1.0 Recall 1.0 Avg Precesion 1.0 Avg Recall 1.0 1.0 0.0010006427764892578 0.004000663757324219
+76 46 46
+76 Precesion 1.0 Recall 1.0 Avg Precesion 1.0 Avg Recall 1.0 1.0 0.0 0.002506732940673828
+77 46 46
+77 Precesion 1.0 Recall 1.0 Avg Precesion 1.0 Avg Recall 1.0 1.0 0.0 0.002999544143676758
+78 46 46
+78 Precesion 1.0 Recall 1.0 Avg Precesion 1.0 Avg Recall 1.0 1.0 0.0 0.003503084182739258
+79 64 64
+79 Precesion 1.0 Recall 1.0 Avg Precesion 1.0 Avg Recall 1.0 1.0 0.0 0.004011392593383789
+1.0
+1.0
+1.0
+1.0
+1.0
+1.0
+1.0
+1.0
+1.0
+1.0
+1.0
+1.0
+1.0
+1.0
+1.0
+1.0
+1.0
+1.0
+1.0
+1.0
+80  now is  80
+(1.0, 1.0) 1.0
+precision=1.0 overall-recall=1.0
+

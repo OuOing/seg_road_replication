@@ -1,0 +1,16 @@
+loading graphs C:\Users\21373\Documents\Codex\2026-08-16\https-github-com-ouoing-seg-road\seg_road_replication\runs\apls_controls\removed_edge\gt.json
+loading nodes 9
+loading edges 12
+loading graphs C:\Users\21373\Documents\Codex\2026-08-16\https-github-com-ouoing-seg-road\seg_road_replication\runs\apls_controls\removed_edge\prediction.json
+loading nodes 9
+loading edges 11
+densify graph  9 2409
+densify graph  9 2209
+ground truth map control points:  22
+ground truth map control points:  29
+snapped to proposal graph, matched nodes: 22
+Finding shortest paths
+snapped to proposal graph, matched nodes: 22
+Finding shortest paths
+0.4897959183673469 1 apls: 0.7448979591836735
+

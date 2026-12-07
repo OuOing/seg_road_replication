@@ -1,0 +1,350 @@
+{
+  "date": "2026-12-07",
+  "unit_tests": {
+    "command": "python -m unittest discover -s code -p test_*.py",
+    "passed": 104,
+    "failures": 0,
+    "errors": 0,
+    "runner_reported_seconds": 2.437
+  },
+  "skill_official_validator": "passed for repository and installed copies",
+  "skill_sha256": "2f7e49c2eaad9121a690d7f8c4791ef690094892b981c124392342e77bb5aa52",
+  "new_relative_markdown_links": "all resolve",
+  "saved_path_cache_hash": "verified",
+  "path_plan_hash": "verified after LF normalization",
+  "figures_visually_inspected": [
+    "path_fidelity/counterexamples.jpg",
+    "vector_crossings/controlled_shortcuts.jpg"
+  ],
+  "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+  "packages": {
+    "torch": "2.11.0+cu128",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "scikit-image": "0.26.0",
+    "scikit-learn": "1.9.1",
+    "networkx": "3.7",
+    "shapely": "2.2.0",
+    "matplotlib": "3.11.2",
+    "pillow": "13.0.0"
+  },
+  "hash_scope": "New and modified files at this audit; manifest excludes itself; text LF normalized for Git portability",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256_lf_for_text": "af3fe60c28fccd48820475408755390d38cf3078b9f2123f3537d51886212c35",
+      "canonical_bytes": 5225
+    },
+    {
+      "path": "code/analyze_path_fidelity.py",
+      "sha256_lf_for_text": "1b2ef26357733d28b584b0059fb1c398a96f8e278cb55290291490c2ea1af817",
+      "canonical_bytes": 8643
+    },
+    {
+      "path": "code/analyze_vector_shortcuts.py",
+      "sha256_lf_for_text": "2140f39abb8bfe01aff001698a4e19a3ef813a89d17520d9a3ea982715eb64bd",
+      "canonical_bytes": 3337
+    },
+    {
+      "path": "code/incremental_shortcut_loss.py",
+      "sha256_lf_for_text": "7ca647619ad7dda0946bc6502656d3a7d3867196e1a8b815029c4c0baef82f33",
+      "canonical_bytes": 3534
+    },
+    {
+      "path": "code/path_fidelity.py",
+      "sha256_lf_for_text": "45508a9d900494ce6a66c33ff4b88e2cc91213db299a042f45974df0f30a5a0b",
+      "canonical_bytes": 4038
+    },
+    {
+      "path": "code/run_apls_controls.py",
+      "sha256_lf_for_text": "7c642f1a3e783904712426cd6fcc9cd2ee278f4c5ed63a9d6ad8a88bb1662705",
+      "canonical_bytes": 3660
+    },
+    {
+      "path": "code/run_incremental_shortcuts.py",
+      "sha256_lf_for_text": "cee3196a59a5e6d1a5073eb4be8d780e39fc5a6f8c860d4299db85eb0cf99cab",
+      "canonical_bytes": 6957
+    },
+    {
+      "path": "code/run_native_vector_transfer.py",
+      "sha256_lf_for_text": "e4b9c367bdd685e8e30a2098662401c1821cee744fc95739f67493c82c2de5a1",
+      "canonical_bytes": 7825
+    },
+    {
+      "path": "code/run_path_fidelity.py",
+      "sha256_lf_for_text": "dcdc1107ab934997f452689bf25ccb9eb7be5c96ee9f3fef15be861c572277c8",
+      "canonical_bytes": 6824
+    },
+    {
+      "path": "code/run_source_graph_metrics.py",
+      "sha256_lf_for_text": "b4cbd0ef32fd6ab031363df0e13e99300dcd3e4194af7c7a46ffbaae13b82cd9",
+      "canonical_bytes": 8394
+    },
+    {
+      "path": "code/run_topo_controls.py",
+      "sha256_lf_for_text": "2eefe2081762999f2f9fb00d82562133fdc39758d2a97bd8472cdf730c594098",
+      "canonical_bytes": 4102
+    },
+    {
+      "path": "code/test_incremental_shortcut_loss.py",
+      "sha256_lf_for_text": "b0b0d2b24b3d1eba5ef41880c12d2e12253fa6fd14d4f9a37a81e308535819aa",
+      "canonical_bytes": 2937
+    },
+    {
+      "path": "code/test_native_vector_transfer.py",
+      "sha256_lf_for_text": "f45d66a7d9a9e87281661804ea93e25998144d1b16810b8cce8e6f5a9d6acc88",
+      "canonical_bytes": 683
+    },
+    {
+      "path": "code/test_path_fidelity.py",
+      "sha256_lf_for_text": "257974c2cbce7525569d9b777defcc5a6b6c01449247bdf738bc97ea511da14d",
+      "canonical_bytes": 2572
+    },
+    {
+      "path": "code/test_source_graph_metrics.py",
+      "sha256_lf_for_text": "05e23bd33a49ead09efec1eb3d2bd82e6a49e74066c6cac0ca11264263531736",
+      "canonical_bytes": 958
+    },
+    {
+      "path": "code/test_vector_crossing_audit.py",
+      "sha256_lf_for_text": "7b18c5d95689adde85410368a9c33fd744956dd23bab398bb13c4054da71d6a9",
+      "canonical_bytes": 900
+    },
+    {
+      "path": "code/test_vector_shortcuts.py",
+      "sha256_lf_for_text": "02e840d26f460d7124e65e7de5c9dd2236c860140da8fb6a4abf2487c4d8bf64",
+      "canonical_bytes": 916
+    },
+    {
+      "path": "code/vector_crossing_audit.py",
+      "sha256_lf_for_text": "b9f90278d49cf3299cbd0aa60e739bde95a6e3ac564875e630ba92326d68e096",
+      "canonical_bytes": 4330
+    },
+    {
+      "path": "experiments/2026-12-07_apls_control_plan.md",
+      "sha256_lf_for_text": "a6420eb7750981420a7ad49e351f2c0de8f1887521fcf5810a2622949fdf8c25",
+      "canonical_bytes": 1017
+    },
+    {
+      "path": "experiments/2026-12-07_crossing_shortcut_plan.md",
+      "sha256_lf_for_text": "1c39c11b8d9e962743b4dfbc65f933e8110c633cd1eea9c4e3786232714cb78e",
+      "canonical_bytes": 1082
+    },
+    {
+      "path": "experiments/2026-12-07_incremental_shortcut_plan.md",
+      "sha256_lf_for_text": "2d562e4143151f5804c6473644384054ac7dd29aefa98e621ab34f5957be56e2",
+      "canonical_bytes": 2185
+    },
+    {
+      "path": "experiments/2026-12-07_native_vector_transfer_plan.md",
+      "sha256_lf_for_text": "ab3ec238f1e9cb3d091d18e8296617c589776989a7b169a6d2f3862eeb88f605",
+      "canonical_bytes": 1993
+    },
+    {
+      "path": "experiments/2026-12-07_path_analysis_plan.md",
+      "sha256_lf_for_text": "fcb322ab5b63ac102d6e8e6c0c832f02149177ff1e31348cdc9c980f3d12ccc4",
+      "canonical_bytes": 1615
+    },
+    {
+      "path": "experiments/2026-12-07_path_and_graph_results.md",
+      "sha256_lf_for_text": "a9b97715fc9bb9f042b1ace6468a11c3cf1fef838f9bb919240c7495d54ad3ef",
+      "canonical_bytes": 8890
+    },
+    {
+      "path": "experiments/2026-12-07_path_fidelity_plan.md",
+      "sha256_lf_for_text": "c2ac33b97067ab392bb0220dfd8d43a3d08e87340050970e517a4f5995f0b7e3",
+      "canonical_bytes": 2577
+    },
+    {
+      "path": "experiments/2026-12-07_remaining_budget_strategy.md",
+      "sha256_lf_for_text": "d16da919bad331f8079b574ed14c90b4bf8f587121321391ed1a9c3af21ddbb1",
+      "canonical_bytes": 2633
+    },
+    {
+      "path": "experiments/2026-12-07_research_handoff.md",
+      "sha256_lf_for_text": "ada429c5a223eebf0e3be80531e9569213f7c20a6d727fd95acedd38565f4aba",
+      "canonical_bytes": 5633
+    },
+    {
+      "path": "experiments/2026-12-07_source_graph_metric_plan.md",
+      "sha256_lf_for_text": "def1a6ea8890a6a1e11f1a693e4b2448fe25c3710421dc3ec731ca1d8820bd60",
+      "canonical_bytes": 2301
+    },
+    {
+      "path": "experiments/2026-12-07_topo_control_plan.md",
+      "sha256_lf_for_text": "0aad030f20e24d9e73b6c4514d31c14fc3b8e761c855108778902f0faf07a622",
+      "canonical_bytes": 1158
+    },
+    {
+      "path": "experiments/2026-12-07_vector_crossing_plan.md",
+      "sha256_lf_for_text": "145da17983b44dd6e33da2846f84ded8f2ebef5a6a9649e0f78dba9c6de5c121",
+      "canonical_bytes": 1174
+    },
+    {
+      "path": "experiments/2026-12-07_vector_shortcut_results.md",
+      "sha256_lf_for_text": "40635ce833a25bc93c7bdb1d4555e78ccc9df28d3ad9255fb0a24e48399489dd",
+      "canonical_bytes": 6121
+    },
+    {
+      "path": "experiments/results/2026-12-07/apls_controls/added_diagonal.log",
+      "sha256_lf_for_text": "136c7a0c58764200dcf85922d063772cfd26483c302198403a8f44836bbeefbf",
+      "canonical_bytes": 681
+    },
+    {
+      "path": "experiments/results/2026-12-07/apls_controls/empty_prediction.log",
+      "sha256_lf_for_text": "4d6ca49d658adf855adc5aafbffc826396998ea05b363995d558820030359f9d",
+      "canonical_bytes": 756
+    },
+    {
+      "path": "experiments/results/2026-12-07/apls_controls/identical.log",
+      "sha256_lf_for_text": "97ea032498559714a6d279d01c86c9d96ade61c3c1de06833bf00d7fb6d10dd0",
+      "canonical_bytes": 637
+    },
+    {
+      "path": "experiments/results/2026-12-07/apls_controls/permuted_ids.log",
+      "sha256_lf_for_text": "e0221a2616b4b44c7d8ed7b94350890e618a175d4cf37bcbeb10cf9892ae044d",
+      "canonical_bytes": 643
+    },
+    {
+      "path": "experiments/results/2026-12-07/apls_controls/removed_edge.log",
+      "sha256_lf_for_text": "108be3bb75438769d45e5c2c0cd0e1e6dbb9f1e911eb3825d6ade78561d43349",
+      "canonical_bytes": 677
+    },
+    {
+      "path": "experiments/results/2026-12-07/apls_controls/shifted_5000m.log",
+      "sha256_lf_for_text": "eb5a21b03776076dd72b5c019c5814e3d7a72cb9c3a6e353212e246fdd61291c",
+      "canonical_bytes": 753
+    },
+    {
+      "path": "experiments/results/2026-12-07/apls_controls/summary.json",
+      "sha256_lf_for_text": "07b3a2e15280e6652c49ec7c7d2faa4d49708a4441c41db461da2e775af76e88",
+      "canonical_bytes": 1976
+    },
+    {
+      "path": "experiments/results/2026-12-07/native_vector_transfer/progress.json",
+      "sha256_lf_for_text": "f86175137ae56dbd971f600d0a5b6da5affe2cb5460b1f06d3c3f2e93d314164",
+      "canonical_bytes": 4949
+    },
+    {
+      "path": "experiments/results/2026-12-07/native_vector_transfer/summary.json",
+      "sha256_lf_for_text": "c67c7590a82ab23843a51a7c11c3ab45591d4762449b21755006b3c582be42a4",
+      "canonical_bytes": 5417
+    },
+    {
+      "path": "experiments/results/2026-12-07/path_fidelity/analysis.json",
+      "sha256_lf_for_text": "5db23ae442c647a8e6c561dcf58ba7f06f8afb96cf191a93617090d36b9d4108",
+      "canonical_bytes": 1955
+    },
+    {
+      "path": "experiments/results/2026-12-07/path_fidelity/counterexamples.jpg",
+      "sha256_lf_for_text": "8992a5235a3fff0b9615ca8242ec6532bb3d618873bcfa8a71a4042b2b5a3bf5",
+      "canonical_bytes": 374754
+    },
+    {
+      "path": "experiments/results/2026-12-07/path_fidelity/per_candidate_features.csv",
+      "sha256_lf_for_text": "c91b5a2308c04e741784abd7d35f0c31d82814d988fb948af9c9a9d50cfb1501",
+      "canonical_bytes": 177073
+    },
+    {
+      "path": "experiments/results/2026-12-07/path_fidelity/per_path.csv",
+      "sha256_lf_for_text": "2f816e86cf02adf907cd27d0ef168122bff6971416745e062d7ce566337330e4",
+      "canonical_bytes": 519169
+    },
+    {
+      "path": "experiments/results/2026-12-07/path_fidelity/per_source.json",
+      "sha256_lf_for_text": "d2b2bf2acc1c3811cf54b0e8131582679a62550226c0b0941d24bbd23f9924a3",
+      "canonical_bytes": 25807
+    },
+    {
+      "path": "experiments/results/2026-12-07/path_fidelity/summary.json",
+      "sha256_lf_for_text": "6e9455f931460c4b6bb22b0ef51f24c2aec1f6ed7facd22f862191e2717b8732",
+      "canonical_bytes": 2275
+    },
+    {
+      "path": "experiments/results/2026-12-07/source_graph_metrics/progress.json",
+      "sha256_lf_for_text": "480f41d43f414dda17ec30bb0ee834b9ca5b95b9d9c5f8fff875fa3893c469af",
+      "canonical_bytes": 4055
+    },
+    {
+      "path": "experiments/results/2026-12-07/source_graph_metrics/summary.json",
+      "sha256_lf_for_text": "6f070f48f41f0f60d02b6332cbf4c32a66339fa52f4f10b1b4be95201a1ce2cf",
+      "canonical_bytes": 4802
+    },
+    {
+      "path": "experiments/results/2026-12-07/topo_controls/added_diagonal.log",
+      "sha256_lf_for_text": "245abacf48ce56bb2809f8691ed32343d3598cad49bc55754c75f45de3477026",
+      "canonical_bytes": 10300
+    },
+    {
+      "path": "experiments/results/2026-12-07/topo_controls/identical.log",
+      "sha256_lf_for_text": "01ff53acdfc7fb156299d958297eba7c4381f0fd90c3559d24676c269a86bc95",
+      "canonical_bytes": 8954
+    },
+    {
+      "path": "experiments/results/2026-12-07/topo_controls/removed_edge.log",
+      "sha256_lf_for_text": "8ec6c0fa3feba64de8663426aac2f9c91f694c032a9528e240b35605cf6fd89f",
+      "canonical_bytes": 9016
+    },
+    {
+      "path": "experiments/results/2026-12-07/topo_controls/shifted_5000m.log",
+      "sha256_lf_for_text": "17fe2510979a8d4926d4b9967e726062eec277e16cfc8cf441426d9dd1849245",
+      "canonical_bytes": 124
+    },
+    {
+      "path": "experiments/results/2026-12-07/topo_controls/summary.json",
+      "sha256_lf_for_text": "3949f864e4a09facc022f79f24ecf5eea806c98ff4c7a3444493ecafe143a01d",
+      "canonical_bytes": 1838
+    },
+    {
+      "path": "experiments/results/2026-12-07/vector_crossings/controlled_shortcuts.jpg",
+      "sha256_lf_for_text": "709d3bbe0826e5de16550f64c3a6a3de8815e0d2f7ef8a234fabca75ed4f7f63",
+      "canonical_bytes": 129608
+    },
+    {
+      "path": "experiments/results/2026-12-07/vector_crossings/incremental_loss.json",
+      "sha256_lf_for_text": "ac725bc897891d926dfdbece8a55ea0b1250b84538984777babcfbb91ff1d099",
+      "canonical_bytes": 10392
+    },
+    {
+      "path": "experiments/results/2026-12-07/vector_crossings/per_crossing.csv",
+      "sha256_lf_for_text": "9a3116958db28d01272c59d86f78adf7deeaf162e7741f740813a372e240fdf2",
+      "canonical_bytes": 564
+    },
+    {
+      "path": "experiments/results/2026-12-07/vector_crossings/shortcut_effects.json",
+      "sha256_lf_for_text": "9687e4a5c01e8a2e5298bd860ca6f673ed1146c4ff0e72129caa683b17b0e316",
+      "canonical_bytes": 9374
+    },
+    {
+      "path": "experiments/results/2026-12-07/vector_crossings/summary.json",
+      "sha256_lf_for_text": "b79ecbecb5dc13b882f6003a0e2f610bc11f7b1a5df26d1da7057f4a8a26d383",
+      "canonical_bytes": 9959
+    },
+    {
+      "path": "manuscripts/road_graph_reliability_draft.md",
+      "sha256_lf_for_text": "183f776aa9feb18d3741da683f000802a111c05d8401e287c95db107b91a65ad",
+      "canonical_bytes": 17443
+    },
+    {
+      "path": "notes/13_geometry_turns_and_shortcut_loss.md",
+      "sha256_lf_for_text": "6021222c79ee4bb63a28ee9564f0d409d58d38f833759f581dabd31153691671",
+      "canonical_bytes": 3896
+    },
+    {
+      "path": "notes/README.md",
+      "sha256_lf_for_text": "4c0a25860a34ecd4d1ce4b2425c8c996402826c772b2f19cd0eeea44ebff27bf",
+      "canonical_bytes": 8142
+    },
+    {
+      "path": "skills/road-reliability-research/SKILL.md",
+      "sha256_lf_for_text": "2f7e49c2eaad9121a690d7f8c4791ef690094892b981c124392342e77bb5aa52",
+      "canonical_bytes": 5844
+    },
+    {
+      "path": "skills/road-reliability-research/agents/openai.yaml",
+      "sha256_lf_for_text": "a97117ca3c12ecf11e4911ca88c7a2b1d59965741122fd02d311c2a5ef9f0971",
+      "canonical_bytes": 266
+    }
+  ],
+  "git_whitespace_check": "passed for code/docs/data; raw author stdout logs excluded because their trailing blank lines are preserved"
+}

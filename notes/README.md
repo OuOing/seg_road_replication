@@ -121,6 +121,8 @@ Seg-Road v1：已完成阶段性 baseline 收口
 
 借鉴道路图模型前先读 [12_reachability_edge_and_path_labels.md](12_reachability_edge_and_path_labels.md)，区分全局可达、局部图边和指定路径标签，避免将不同任务的指标混为同一对照。
 
+最新 [13_geometry_turns_and_shortcut_loss.md](13_geometry_turns_and_shortcut_loss.md)通过实际路径与原生矢量交叉解释：道路几何支持、转向真实性和路径损害是三个问题。包含最大瓶颈搜索、固定节点加边和增量损失的入门讲解，以及距离可投稿实验仍缺的证据。
+
 * 单篇论文内容放入对应子目录。
 * 算法主线写入主题笔记，临时训练流水只写入 journey/closure。
 * Python、NumPy、PyTorch 语法只在首次出现时补充。

@@ -1,0 +1,377 @@
+{
+  "sources": 33,
+  "nodes": 24098,
+  "edges": 24115,
+  "unnoded_intersecting_edge_pairs": 6,
+  "different_vector_component_pairs": 0,
+  "point_crossings_raster_merged": 6,
+  "scope": "Annotation geometry audit only; not bridge truth, annotation-error diagnosis or model false-shortcut rate",
+  "per_source": [
+    {
+      "source": "data154",
+      "nodes": 355,
+      "edges": 354,
+      "unnoded_intersecting_edge_pairs": 0,
+      "different_component_pairs": 0
+    },
+    {
+      "source": "data155",
+      "nodes": 567,
+      "edges": 574,
+      "unnoded_intersecting_edge_pairs": 0,
+      "different_component_pairs": 0
+    },
+    {
+      "source": "data156",
+      "nodes": 1246,
+      "edges": 1256,
+      "unnoded_intersecting_edge_pairs": 0,
+      "different_component_pairs": 0
+    },
+    {
+      "source": "data157",
+      "nodes": 921,
+      "edges": 913,
+      "unnoded_intersecting_edge_pairs": 0,
+      "different_component_pairs": 0
+    },
+    {
+      "source": "data158",
+      "nodes": 199,
+      "edges": 200,
+      "unnoded_intersecting_edge_pairs": 0,
+      "different_component_pairs": 0
+    },
+    {
+      "source": "data159",
+      "nodes": 1313,
+      "edges": 1305,
+      "unnoded_intersecting_edge_pairs": 0,
+      "different_component_pairs": 0
+    },
+    {
+      "source": "data160",
+      "nodes": 755,
+      "edges": 756,
+      "unnoded_intersecting_edge_pairs": 0,
+      "different_component_pairs": 0
+    },
+    {
+      "source": "data161",
+      "nodes": 376,
+      "edges": 376,
+      "unnoded_intersecting_edge_pairs": 0,
+      "different_component_pairs": 0
+    },
+    {
+      "source": "data162",
+      "nodes": 476,
+      "edges": 477,
+      "unnoded_intersecting_edge_pairs": 0,
+      "different_component_pairs": 0
+    },
+    {
+      "source": "data163",
+      "nodes": 768,
+      "edges": 759,
+      "unnoded_intersecting_edge_pairs": 0,
+      "different_component_pairs": 0
+    },
+    {
+      "source": "data164",
+      "nodes": 679,
+      "edges": 675,
+      "unnoded_intersecting_edge_pairs": 0,
+      "different_component_pairs": 0
+    },
+    {
+      "source": "data165",
+      "nodes": 886,
+      "edges": 877,
+      "unnoded_intersecting_edge_pairs": 0,
+      "different_component_pairs": 0
+    },
+    {
+      "source": "data166",
+      "nodes": 459,
+      "edges": 456,
+      "unnoded_intersecting_edge_pairs": 0,
+      "different_component_pairs": 0
+    },
+    {
+      "source": "data167",
+      "nodes": 1001,
+      "edges": 1012,
+      "unnoded_intersecting_edge_pairs": 2,
+      "different_component_pairs": 0
+    },
+    {
+      "source": "data168",
+      "nodes": 1541,
+      "edges": 1570,
+      "unnoded_intersecting_edge_pairs": 0,
+      "different_component_pairs": 0
+    },
+    {
+      "source": "data169",
+      "nodes": 456,
+      "edges": 448,
+      "unnoded_intersecting_edge_pairs": 0,
+      "different_component_pairs": 0
+    },
+    {
+      "source": "data170",
+      "nodes": 843,
+      "edges": 864,
+      "unnoded_intersecting_edge_pairs": 0,
+      "different_component_pairs": 0
+    },
+    {
+      "source": "data171",
+      "nodes": 864,
+      "edges": 876,
+      "unnoded_intersecting_edge_pairs": 0,
+      "different_component_pairs": 0
+    },
+    {
+      "source": "data172",
+      "nodes": 936,
+      "edges": 946,
+      "unnoded_intersecting_edge_pairs": 0,
+      "different_component_pairs": 0
+    },
+    {
+      "source": "data173",
+      "nodes": 807,
+      "edges": 817,
+      "unnoded_intersecting_edge_pairs": 0,
+      "different_component_pairs": 0
+    },
+    {
+      "source": "data174",
+      "nodes": 1077,
+      "edges": 1089,
+      "unnoded_intersecting_edge_pairs": 4,
+      "different_component_pairs": 0
+    },
+    {
+      "source": "data175",
+      "nodes": 718,
+      "edges": 710,
+      "unnoded_intersecting_edge_pairs": 0,
+      "different_component_pairs": 0
+    },
+    {
+      "source": "data176",
+      "nodes": 706,
+      "edges": 708,
+      "unnoded_intersecting_edge_pairs": 0,
+      "different_component_pairs": 0
+    },
+    {
+      "source": "data177",
+      "nodes": 457,
+      "edges": 457,
+      "unnoded_intersecting_edge_pairs": 0,
+      "different_component_pairs": 0
+    },
+    {
+      "source": "data178",
+      "nodes": 824,
+      "edges": 806,
+      "unnoded_intersecting_edge_pairs": 0,
+      "different_component_pairs": 0
+    },
+    {
+      "source": "data179",
+      "nodes": 929,
+      "edges": 916,
+      "unnoded_intersecting_edge_pairs": 0,
+      "different_component_pairs": 0
+    },
+    {
+      "source": "data180",
+      "nodes": 622,
+      "edges": 605,
+      "unnoded_intersecting_edge_pairs": 0,
+      "different_component_pairs": 0
+    },
+    {
+      "source": "data181",
+      "nodes": 529,
+      "edges": 527,
+      "unnoded_intersecting_edge_pairs": 0,
+      "different_component_pairs": 0
+    },
+    {
+      "source": "data182",
+      "nodes": 500,
+      "edges": 498,
+      "unnoded_intersecting_edge_pairs": 0,
+      "different_component_pairs": 0
+    },
+    {
+      "source": "data183",
+      "nodes": 551,
+      "edges": 550,
+      "unnoded_intersecting_edge_pairs": 0,
+      "different_component_pairs": 0
+    },
+    {
+      "source": "data184",
+      "nodes": 616,
+      "edges": 618,
+      "unnoded_intersecting_edge_pairs": 0,
+      "different_component_pairs": 0
+    },
+    {
+      "source": "data185",
+      "nodes": 483,
+      "edges": 484,
+      "unnoded_intersecting_edge_pairs": 0,
+      "different_component_pairs": 0
+    },
+    {
+      "source": "data186",
+      "nodes": 638,
+      "edges": 636,
+      "unnoded_intersecting_edge_pairs": 0,
+      "different_component_pairs": 0
+    }
+  ],
+  "input_hashes": [
+    {
+      "source": "data154",
+      "graph_sha256": "7cda2b7effe2c688bf7877155ae6c0567b94deda02dec6a78f80752d869b884b"
+    },
+    {
+      "source": "data155",
+      "graph_sha256": "dd05be4618bb87627a0f18e5710464dfeaf137350931ef3381e546b82b2bf364"
+    },
+    {
+      "source": "data156",
+      "graph_sha256": "057e42db8c8af20e782517086aad788c955dfbbfcb4bc58e62b37e8e5daf861c"
+    },
+    {
+      "source": "data157",
+      "graph_sha256": "379cd8c66c3ea75837f018ee5c3e66b5fb5cd4018cd86586f065947664938070"
+    },
+    {
+      "source": "data158",
+      "graph_sha256": "791d9ab56e4b60f448409f830da5c782224de610e3e37eb39826861aa7647821"
+    },
+    {
+      "source": "data159",
+      "graph_sha256": "54eb5a601fba354f303fded3a2d8dc7d47acc74e9e698dfab022b221f3676150"
+    },
+    {
+      "source": "data160",
+      "graph_sha256": "d48955e03337e05a1fc12fab2e256085045df8184aa415197fd91cec512dc741"
+    },
+    {
+      "source": "data161",
+      "graph_sha256": "2260162a440bbad27dbfc8ebac4158d3af8f50cc4d5109aba8a29b396c56640c"
+    },
+    {
+      "source": "data162",
+      "graph_sha256": "ca2ef59d74c4529c044e0084f22784c63188fe1def2ba85f04c75cc72a5b2039"
+    },
+    {
+      "source": "data163",
+      "graph_sha256": "0a12aaef93e432aa185a7c18a5a63d2e312325a2b0a6c2b8bff3ac9bf1fc7a48"
+    },
+    {
+      "source": "data164",
+      "graph_sha256": "dab214c3eb75859a5ad92f04a62a467468961400422c1a3dae7dfd3b2ee6f522"
+    },
+    {
+      "source": "data165",
+      "graph_sha256": "eb7e5301813bd76419084a552c3017ebe5a883257f9c1f56c5498aece817ec08"
+    },
+    {
+      "source": "data166",
+      "graph_sha256": "cba59e81fa5a65d229c2153c25a324cd06ff1610767680fbbdd0cc6f8764e093"
+    },
+    {
+      "source": "data167",
+      "graph_sha256": "3ae657df089590e8e94143a3aaca9d084f436f4dd7309201f94e1c05ccf56271"
+    },
+    {
+      "source": "data168",
+      "graph_sha256": "9b539499a55cc2aee830ecd1b7c11e13d377cc06dcb8f285f0e37460a23696e7"
+    },
+    {
+      "source": "data169",
+      "graph_sha256": "b11d182dce8a79071d0fbdaed759070692afffb17a1fe23eff61067b4752d3c6"
+    },
+    {
+      "source": "data170",
+      "graph_sha256": "c4be3836cedc6de4d37d160950adfce1aae59336955f88313ba13d75bda47be9"
+    },
+    {
+      "source": "data171",
+      "graph_sha256": "0f9f6003e843fa5e2590fb38c7ceaa19183e540ed27a8467209a816823ef2ea0"
+    },
+    {
+      "source": "data172",
+      "graph_sha256": "6e7d30aadf0633b9e837975892d782b358c66d53b38f32d52c4175d10c7fde61"
+    },
+    {
+      "source": "data173",
+      "graph_sha256": "6efdcf524bc1d69b44a5b01d83172eac584fc2ef6344860880c286dde191324a"
+    },
+    {
+      "source": "data174",
+      "graph_sha256": "b8bd1164ce58d471b72216ff313a88c21f7d48bddd2057c58b2f1d92a3f769ce"
+    },
+    {
+      "source": "data175",
+      "graph_sha256": "7cda723fcde46536057d394bf7cba7d0af1d0fff67b4075c7ad255cd473426fe"
+    },
+    {
+      "source": "data176",
+      "graph_sha256": "5baad9ec6a3fcf3b75c60fbc8e4230186245bfd78e7c2397ec7859f38f1e0164"
+    },
+    {
+      "source": "data177",
+      "graph_sha256": "c2e179f4f63975843dfea5060e78032fb7ff0d818e1dcc061cd058312cd2df62"
+    },
+    {
+      "source": "data178",
+      "graph_sha256": "83f2fa6a944ca8ecde43fd445fe80c62b76540ac9e62440de7744b7381bbc735"
+    },
+    {
+      "source": "data179",
+      "graph_sha256": "17645d2b1f1b6a317dc8db7e67828788886eab7029bff1fe5e502ea40619e7b2"
+    },
+    {
+      "source": "data180",
+      "graph_sha256": "cfa13a3277150634010895e6f0e69c7d9e7fd05d8af612d363dc1b3268c70887"
+    },
+    {
+      "source": "data181",
+      "graph_sha256": "4a23e1713cbc3a2fbdc119657c5d6bbfa08c4d0c3632a065299f73e643db4265"
+    },
+    {
+      "source": "data182",
+      "graph_sha256": "645c5f989e8507fc2b295d8763e9b2ee332d106bc121d6377e7f0c9c63f1e5fb"
+    },
+    {
+      "source": "data183",
+      "graph_sha256": "e4b896bb826190d4f01bac7158abea5e02fe4eac7b2c1ec2083644ac84508369"
+    },
+    {
+      "source": "data184",
+      "graph_sha256": "d642676e38e3aac862c856c1890eb794bbec2a12647d0be78a1869f9deece5aa"
+    },
+    {
+      "source": "data185",
+      "graph_sha256": "e4f8820afc29375545b7c0012124904862247f8b26c754d6a03d4d488d7960f9"
+    },
+    {
+      "source": "data186",
+      "graph_sha256": "c61cdc91519cf1477fd86a6085e10da87b1e57b88f992ab88ca6d7150cc01090"
+    }
+  ],
+  "wall_seconds": 0.28100000000085856
+}

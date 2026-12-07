@@ -1,0 +1,4 @@
+interface:
+  display_name: "Road Reliability Research"
+  short_description: "Road graph experiments with traceable evidence gates"
+  default_prompt: "Use $road-reliability-research to choose, execute and verify the next bounded road-network reliability experiment."

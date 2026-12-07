@@ -1,0 +1,82 @@
+{
+  "author_commit": "765c8786d756e0b63d5385e3ddcc44f05e1dfa5f",
+  "source_sha256": "d7a1e0e1c9e682aead1f7e972853a3ba164d10e59984195b1d29033bcacda977",
+  "binary_sha256": "5a725ebe26094987b8932771f58887f29e5dcc7d25ff53cefcdb287f01e54711",
+  "toolchain": "go1.23.5 windows/amd64",
+  "parameters": "Unchanged author defaults; no small-tile flag",
+  "conditions": [
+    {
+      "condition": "identical",
+      "returncode": 0,
+      "error": null,
+      "seconds": 0.8279999999995198,
+      "directional_scores_and_author_mean": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "finite_scores": true
+    },
+    {
+      "condition": "permuted_ids",
+      "returncode": 0,
+      "error": null,
+      "seconds": 0.125,
+      "directional_scores_and_author_mean": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "finite_scores": true
+    },
+    {
+      "condition": "removed_edge",
+      "returncode": 0,
+      "error": null,
+      "seconds": 0.10900000000037835,
+      "directional_scores_and_author_mean": [
+        0.489796,
+        1.0,
+        0.744898
+      ],
+      "finite_scores": true
+    },
+    {
+      "condition": "added_diagonal",
+      "returncode": 0,
+      "error": null,
+      "seconds": 0.1569999999992433,
+      "directional_scores_and_author_mean": [
+        1.0,
+        0.31887,
+        0.659435
+      ],
+      "finite_scores": true
+    },
+    {
+      "condition": "shifted_5000m",
+      "returncode": 0,
+      "error": null,
+      "seconds": 0.06199999999989814,
+      "directional_scores_and_author_mean": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "finite_scores": true
+    },
+    {
+      "condition": "empty_prediction",
+      "returncode": 0,
+      "error": null,
+      "seconds": 0.046999999998661224,
+      "directional_scores_and_author_mean": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "finite_scores": true
+    }
+  ],
+  "scope": "Synthetic control test of a particular author implementation; no model benchmark"
+}
