@@ -23,7 +23,7 @@ def file_hash(file):
         return hashlib.file_digest(stream,'sha256').hexdigest()
 
 
-def infer_native(model,image,deadline):
+def infer_native(model,image,deadline,return_grid=False):
     width,height = image.size
     grid_h,grid_w = model_grid_shape(height,width)
     rgb = np.asarray(image.convert('RGB').resize((grid_w,grid_h),Image.Resampling.BILINEAR))
@@ -39,6 +39,8 @@ def infer_native(model,image,deadline):
                 tensor = torch.from_numpy(patch.transpose(2,0,1).copy()).unsqueeze(0).to('cuda')
                 logits,_ = model(tensor)
                 probability[row:row+h,column:column+w]=torch.sigmoid(logits)[0,0,128:128+h,128:128+w].cpu().numpy()
+    if return_grid:
+        return probability
     return np.asarray(Image.fromarray(probability).resize((width,height),Image.Resampling.BILINEAR))
 
 

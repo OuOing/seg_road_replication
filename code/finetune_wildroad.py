@@ -75,7 +75,7 @@ def main():
                 'initial_checkpoint_sha256':MODEL_SHA,'preparation_sha256':hashlib.sha256(data_file.read_bytes()).hexdigest(),
                 'plan_sha256_lf':hashlib.sha256(Path('experiments/2026-12-07_wildroad_finetune_plan.md').read_bytes().replace(b'\r\n',b'\n')).hexdigest(),
                 'train_patches':len(fit),'selection_patches':len(select),'source_role_counts':data['role_counts'],
-                'target':data['target'],'torch_version':torch.__version__,'cuda_launch_blocking':os.environ.get('CUDA_LAUNCH_BLOCKING')}
+                'target':data['target'],'torch_version':str(torch.__version__),'cuda_launch_blocking':os.environ.get('CUDA_LAUNCH_BLOCKING')}
     protocol['recovered_subset_only']=data.get('recovered_subset_only',False)
     if protocol['recovered_subset_only']:
         amendment=Path('experiments/2026-12-07_wildroad_archive_recovery_amendment.md')
