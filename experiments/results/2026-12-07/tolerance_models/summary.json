@@ -1,0 +1,594 @@
+{
+  "scope": "Exploratory source-held fitting cohort; scores are not calibrated probability intervals",
+  "sources": [
+    "data110",
+    "data128",
+    "data132",
+    "data153",
+    "data30",
+    "data42",
+    "data43",
+    "data54",
+    "data57",
+    "data63",
+    "data74",
+    "data81",
+    "data84",
+    "data95"
+  ],
+  "candidate_count": 2636,
+  "state_counts": [
+    1846,
+    367,
+    423
+  ],
+  "features": [
+    "endpoint_min",
+    "endpoint_distance_m",
+    "straight_mean",
+    "local_bottleneck",
+    "route_mean",
+    "route_length_ratio"
+  ],
+  "primary_model": "ternary_route",
+  "results": {
+    "strict_binary": {
+      "strict": {
+        "positive": 423,
+        "total": 2636,
+        "AP": 0.42292159025914244,
+        "brier": 0.10930558200399378
+      },
+      "lenient_same_score": {
+        "positive": 790,
+        "total": 2636,
+        "AP": 0.5418164355668137,
+        "brier": 0.19723141713892633
+      },
+      "strict_predicted_disconnected": {
+        "positive": 384,
+        "total": 2549,
+        "AP": 0.40091108441551637,
+        "brier": 0.1040958099146464
+      }
+    },
+    "stable_only": {
+      "strict": {
+        "positive": 423,
+        "total": 2636,
+        "AP": 0.4218083393840639,
+        "brier": 0.11261073388989247
+      },
+      "lenient_same_score": {
+        "positive": 790,
+        "total": 2636,
+        "AP": 0.5440411624588505,
+        "brier": 0.1881535709244827
+      },
+      "strict_predicted_disconnected": {
+        "positive": 384,
+        "total": 2549,
+        "AP": 0.39928944277393114,
+        "brier": 0.10618674966670094
+      }
+    },
+    "ternary_straight": {
+      "strict": {
+        "positive": 423,
+        "total": 2636,
+        "AP": 0.3955762783520446,
+        "brier": 0.11479062242969383
+      },
+      "lenient_same_score": {
+        "positive": 790,
+        "total": 2636,
+        "AP": 0.5024672534528838,
+        "brier": 0.20689268385454762
+      },
+      "strict_predicted_disconnected": {
+        "positive": 384,
+        "total": 2549,
+        "AP": 0.3707839146154344,
+        "brier": 0.1100682069629548
+      },
+      "lenient_own_score": {
+        "positive": 790,
+        "total": 2636,
+        "AP": 0.49357933664807185,
+        "brier": 0.18811337512385032
+      },
+      "tolerance_sensitive_AP": 0.1407734741726352
+    },
+    "ternary_route": {
+      "strict": {
+        "positive": 423,
+        "total": 2636,
+        "AP": 0.41919452072028374,
+        "brier": 0.10944266547761759
+      },
+      "lenient_same_score": {
+        "positive": 790,
+        "total": 2636,
+        "AP": 0.5393830744861037,
+        "brier": 0.19742339394665842
+      },
+      "strict_predicted_disconnected": {
+        "positive": 384,
+        "total": 2549,
+        "AP": 0.39868303805233196,
+        "brier": 0.1042617066293954
+      },
+      "lenient_own_score": {
+        "positive": 790,
+        "total": 2636,
+        "AP": 0.5438411103533192,
+        "brier": 0.1740679366619387
+      },
+      "tolerance_sensitive_AP": 0.20779718933239621
+    }
+  },
+  "folds": [
+    {
+      "held_source": "data110",
+      "fit_sources": [
+        "data128",
+        "data132",
+        "data153",
+        "data30",
+        "data42",
+        "data43",
+        "data54",
+        "data57",
+        "data63",
+        "data74",
+        "data81",
+        "data84",
+        "data95"
+      ]
+    },
+    {
+      "held_source": "data128",
+      "fit_sources": [
+        "data110",
+        "data132",
+        "data153",
+        "data30",
+        "data42",
+        "data43",
+        "data54",
+        "data57",
+        "data63",
+        "data74",
+        "data81",
+        "data84",
+        "data95"
+      ]
+    },
+    {
+      "held_source": "data132",
+      "fit_sources": [
+        "data110",
+        "data128",
+        "data153",
+        "data30",
+        "data42",
+        "data43",
+        "data54",
+        "data57",
+        "data63",
+        "data74",
+        "data81",
+        "data84",
+        "data95"
+      ]
+    },
+    {
+      "held_source": "data153",
+      "fit_sources": [
+        "data110",
+        "data128",
+        "data132",
+        "data30",
+        "data42",
+        "data43",
+        "data54",
+        "data57",
+        "data63",
+        "data74",
+        "data81",
+        "data84",
+        "data95"
+      ]
+    },
+    {
+      "held_source": "data30",
+      "fit_sources": [
+        "data110",
+        "data128",
+        "data132",
+        "data153",
+        "data42",
+        "data43",
+        "data54",
+        "data57",
+        "data63",
+        "data74",
+        "data81",
+        "data84",
+        "data95"
+      ]
+    },
+    {
+      "held_source": "data42",
+      "fit_sources": [
+        "data110",
+        "data128",
+        "data132",
+        "data153",
+        "data30",
+        "data43",
+        "data54",
+        "data57",
+        "data63",
+        "data74",
+        "data81",
+        "data84",
+        "data95"
+      ]
+    },
+    {
+      "held_source": "data43",
+      "fit_sources": [
+        "data110",
+        "data128",
+        "data132",
+        "data153",
+        "data30",
+        "data42",
+        "data54",
+        "data57",
+        "data63",
+        "data74",
+        "data81",
+        "data84",
+        "data95"
+      ]
+    },
+    {
+      "held_source": "data54",
+      "fit_sources": [
+        "data110",
+        "data128",
+        "data132",
+        "data153",
+        "data30",
+        "data42",
+        "data43",
+        "data57",
+        "data63",
+        "data74",
+        "data81",
+        "data84",
+        "data95"
+      ]
+    },
+    {
+      "held_source": "data57",
+      "fit_sources": [
+        "data110",
+        "data128",
+        "data132",
+        "data153",
+        "data30",
+        "data42",
+        "data43",
+        "data54",
+        "data63",
+        "data74",
+        "data81",
+        "data84",
+        "data95"
+      ]
+    },
+    {
+      "held_source": "data63",
+      "fit_sources": [
+        "data110",
+        "data128",
+        "data132",
+        "data153",
+        "data30",
+        "data42",
+        "data43",
+        "data54",
+        "data57",
+        "data74",
+        "data81",
+        "data84",
+        "data95"
+      ]
+    },
+    {
+      "held_source": "data74",
+      "fit_sources": [
+        "data110",
+        "data128",
+        "data132",
+        "data153",
+        "data30",
+        "data42",
+        "data43",
+        "data54",
+        "data57",
+        "data63",
+        "data81",
+        "data84",
+        "data95"
+      ]
+    },
+    {
+      "held_source": "data81",
+      "fit_sources": [
+        "data110",
+        "data128",
+        "data132",
+        "data153",
+        "data30",
+        "data42",
+        "data43",
+        "data54",
+        "data57",
+        "data63",
+        "data74",
+        "data84",
+        "data95"
+      ]
+    },
+    {
+      "held_source": "data84",
+      "fit_sources": [
+        "data110",
+        "data128",
+        "data132",
+        "data153",
+        "data30",
+        "data42",
+        "data43",
+        "data54",
+        "data57",
+        "data63",
+        "data74",
+        "data81",
+        "data95"
+      ]
+    },
+    {
+      "held_source": "data95",
+      "fit_sources": [
+        "data110",
+        "data128",
+        "data132",
+        "data153",
+        "data30",
+        "data42",
+        "data43",
+        "data54",
+        "data57",
+        "data63",
+        "data74",
+        "data81",
+        "data84"
+      ]
+    }
+  ],
+  "models": {
+    "strict_binary": {
+      "path": "runs/tolerance_models/strict_binary.joblib",
+      "sha256": "095d15be281bd74fb1a93d4fd261d498de478a25f0fc3d2692c90134b896456b",
+      "columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "ternary": false,
+      "classes": [
+        false,
+        true
+      ],
+      "mean": [
+        0.7396307608878667,
+        89.21262861768408,
+        0.28334197199872335,
+        0.19919946095186272,
+        0.42542205846053016,
+        1.2405822766076444
+      ],
+      "scale": [
+        0.04622553623187563,
+        36.900384440300186,
+        0.24865573422368856,
+        0.2293843632247437,
+        0.2575014286109226,
+        0.2818332877878607
+      ],
+      "coefficient": [
+        [
+          0.01035564825164557,
+          -0.10765170630625258,
+          0.2782276838462171,
+          0.745979015492829,
+          -0.015978494796942997,
+          -1.185682459429866
+        ]
+      ],
+      "intercept": [
+        -2.469554850963118
+      ]
+    },
+    "stable_only": {
+      "path": "runs/tolerance_models/stable_only.joblib",
+      "sha256": "c4966286bc950c29db3bc326b691bb116a5fae47c573cfce802ab8fb8fecdb04",
+      "columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "ternary": false,
+      "classes": [
+        0,
+        1
+      ],
+      "mean": [
+        0.7389285701810131,
+        88.77286120725498,
+        0.2795563959756701,
+        0.18793118517356616,
+        0.409156432154487,
+        1.2467733943230628
+      ],
+      "scale": [
+        0.044832727538468065,
+        37.14393416320493,
+        0.24811931606667917,
+        0.22699591945643788,
+        0.25782268045149764,
+        0.28726572178160786
+      ],
+      "coefficient": [
+        [
+          0.013725758181361656,
+          -0.07455668658742702,
+          0.27478792579573463,
+          0.8483796009239783,
+          0.03493030093323718,
+          -1.1213510968772524
+        ]
+      ],
+      "intercept": [
+        -2.2658651336879068
+      ]
+    },
+    "ternary_straight": {
+      "path": "runs/tolerance_models/ternary_straight.joblib",
+      "sha256": "235236524e41da2efb4342a33c50c96b5730af10e96d5cb54c8c41c543e409e1",
+      "columns": [
+        0,
+        1,
+        2
+      ],
+      "ternary": true,
+      "classes": [
+        0,
+        1,
+        2
+      ],
+      "mean": [
+        0.7396307608878667,
+        89.21262861768408,
+        0.28334197199872335
+      ],
+      "scale": [
+        0.04622553623187563,
+        36.900384440300186,
+        0.24865573422368856
+      ],
+      "coefficient": [
+        [
+          -0.05345296821390378,
+          -0.02440009227085906,
+          -0.5075989390920361
+        ],
+        [
+          0.061803199058600065,
+          0.14280314608797526,
+          -0.07353200432200815
+        ],
+        [
+          -0.008350230844697486,
+          -0.1184030538171163,
+          0.5811309434140427
+        ]
+      ],
+      "intercept": [
+        1.1353673496478536,
+        -0.4429243030120127,
+        -0.6924430466358426
+      ]
+    },
+    "ternary_route": {
+      "path": "runs/tolerance_models/ternary_route.joblib",
+      "sha256": "073c4ece1db1d95b3587e7e0b1102761a926e76c2238959713de72a29f8b5d7c",
+      "columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "ternary": true,
+      "classes": [
+        0,
+        1,
+        2
+      ],
+      "mean": [
+        0.7396307608878667,
+        89.21262861768408,
+        0.28334197199872335,
+        0.19919946095186272,
+        0.42542205846053016,
+        1.2405822766076444
+      ],
+      "scale": [
+        0.04622553623187563,
+        36.900384440300186,
+        0.24865573422368856,
+        0.2293843632247437,
+        0.2575014286109226,
+        0.2818332877878607
+      ],
+      "coefficient": [
+        [
+          -0.03687925066689105,
+          -0.04383956177511335,
+          -0.05953123204317917,
+          -0.33313206067984,
+          -0.24901673355391574,
+          0.4370744338364968
+        ],
+        [
+          0.03638097581575274,
+          0.14129992390134058,
+          -0.12915759552199915,
+          -0.1549411485372783,
+          0.3957119087859577,
+          0.3423966545926924
+        ],
+        [
+          0.0004982748511411633,
+          -0.09746036212623037,
+          0.18868882756517544,
+          0.488073209217116,
+          -0.14669517523203773,
+          -0.7794710884291899
+        ]
+      ],
+      "intercept": [
+        1.3090724228854245,
+        -0.34966611383216717,
+        -0.9594063090532637
+      ]
+    }
+  },
+  "calibration_accessed": false,
+  "fit_data_sha256": "6c11a16980ea2dd4d513d794b619302524c7b576fd44bb8aef63da7d7456c50d",
+  "plan_sha256_lf": "11d69daedfa009f0f6422d02f5bd5cb45bc9413d42ee9dab64ea145eb77e450e",
+  "wall_seconds": 4.0
+}
