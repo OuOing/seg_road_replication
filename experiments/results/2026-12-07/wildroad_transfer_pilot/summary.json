@@ -1,0 +1,72 @@
+{
+  "checkpoint_sha256": "852b8c9f73b162fab98247cd505d5a4df5cb682d55ea0a2d97a5c4ea1423c288",
+  "threshold": 0.7,
+  "sources": [
+    {
+      "source": "data154",
+      "top_row": 1921,
+      "left_column": 3584,
+      "image_sha256": "b68c5ec56270e77d8847992bcbf3d5c37afed0b1cf322f56297169a8ff0659a9",
+      "graph_sha256": "7cda2b7effe2c688bf7877155ae6c0567b94deda02dec6a78f80752d869b884b",
+      "centerline_pixels": 896,
+      "covered_centerline_pixels": 0,
+      "predicted_skeleton_pixels": 407,
+      "supported_skeleton_pixels": 0,
+      "predicted_road_pixels": 1887,
+      "evaluation_pixels": 1032256,
+      "centerline_coverage_at_4px": 0.0,
+      "skeleton_support_at_4px": 0.0,
+      "predicted_positive_fraction": 0.0018280349060698121
+    },
+    {
+      "source": "data155",
+      "top_row": 1712,
+      "left_column": 3584,
+      "image_sha256": "9a09c76f45f6b35240fbd845f32da625d836f9deb1994670d0a4e0380d82f3b0",
+      "graph_sha256": "dd05be4618bb87627a0f18e5710464dfeaf137350931ef3381e546b82b2bf364",
+      "centerline_pixels": 193,
+      "covered_centerline_pixels": 193,
+      "predicted_skeleton_pixels": 607,
+      "supported_skeleton_pixels": 189,
+      "predicted_road_pixels": 3649,
+      "evaluation_pixels": 1032256,
+      "centerline_coverage_at_4px": 1.0,
+      "skeleton_support_at_4px": 0.3113673805601318,
+      "predicted_positive_fraction": 0.00353497581995164
+    },
+    {
+      "source": "data156",
+      "top_row": 1921,
+      "left_column": 3584,
+      "image_sha256": "eb9626f3f66dae183d7e6770ddee043ea8817f6ee09f21f1f71913f0b645b45a",
+      "graph_sha256": "057e42db8c8af20e782517086aad788c955dfbbfcb4bc58e62b37e8e5daf861c",
+      "centerline_pixels": 2254,
+      "covered_centerline_pixels": 0,
+      "predicted_skeleton_pixels": 0,
+      "supported_skeleton_pixels": 0,
+      "predicted_road_pixels": 0,
+      "evaluation_pixels": 1032256,
+      "centerline_coverage_at_4px": 0.0,
+      "skeleton_support_at_4px": null,
+      "predicted_positive_fraction": 0.0
+    }
+  ],
+  "dataset_revision": "0aec5ce421b833e62e0df0079e297e31cc757d8e",
+  "plan_sha256": "252522960867f949e85f460db49c934920000b4a392212c696282826fe29164e",
+  "protocol": "Three predeclared validation center crops; 16 native 512 windows with 256 cores each; radius 4; no training or threshold selection",
+  "scope": "Centerline alignment diagnostic, not IoU, APLS/TOPO, edge/path truth, precision or calibration evaluation",
+  "pooled_counts": {
+    "centerline_pixels": 3343,
+    "covered_centerline_pixels": 193,
+    "predicted_skeleton_pixels": 1014,
+    "supported_skeleton_pixels": 189,
+    "predicted_road_pixels": 5536,
+    "evaluation_pixels": 3096768
+  },
+  "pooled_ratios": {
+    "centerline_coverage_at_4px": 0.057732575530960215,
+    "skeleton_support_at_4px": 0.1863905325443787,
+    "predicted_positive_fraction": 0.0017876702420071507
+  },
+  "wall_seconds": 2.687000000000012
+}

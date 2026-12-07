@@ -10,7 +10,9 @@
 
 全量训练按既定早停完成第一阶段 18 轮及低学习率阶段 9 轮，最终模型来自第二阶段的第 5 轮（检查点编号 epoch 17）。因历史分割权重在本地缺失，本轮显式从头训练，具体设置及调整见 [完整训练计划](experiments/2026-12-05_full_training_plan.md)。[运行摘要与学习曲线](experiments/results/2026-12-05/full_1108/run_summary.md)便于阅读，[机器快照](experiments/results/2026-12-05/full_1108/snapshot.json) 的 `training_complete` 为真；它们是导出时的历史状态。
 
-训练期间已准备 WildRoad 的 33 对原始验证影像和矢量道路图，检查结果见 [矢量验证数据报告](experiments/2026-12-05_vector_validation_results.md)。该步骤只完成标注准备，尚未形成跨域模型评价。
+训练期间已准备 WildRoad 的 33 对原始验证影像和矢量道路图，检查结果见 [矢量验证数据报告](experiments/2026-12-05_vector_validation_results.md)。该准备步骤本身不构成跨域模型评价。
+
+2026-12-07 已完成[三个固定验证区域的冻结迁移诊断](experiments/2026-12-07_wildroad_pilot_results.md)：中心线覆盖不稳定，固定阈值下合并覆盖约 5.77%。这只是小规模定位诊断，不能代表整个数据集或置信度效果；目前不直接将该模型用于 WildRoad 风险校准，也没有调整阈值或启动新训练。
 
 数据、权重和特征缓存位于本地 `data/`、`runs/`，不进入 Git。可核查的小型清单、参数、指标和源图编号保存在[全量结果目录](experiments/results/2026-12-05/full_1108)。历史续训依赖前阶段权重，全量新基线支持显式从头训练；单独克隆代码不会自动取得本地数据与权重。
 

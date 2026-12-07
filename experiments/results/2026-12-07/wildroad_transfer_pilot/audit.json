@@ -1,0 +1,30 @@
+{
+  "cpu_cache_replay": "exact count and ratio agreement for all three regions",
+  "tests_passed": 80,
+  "script_sha256_lf": "4ff0c6a1f475870c3768bc010e335f6d9a204e1a61fe8b06e8c1c22e7299ca38",
+  "local_cache_hashes": [
+    {
+      "source": "data154",
+      "probability_sha256": "5932e0bf02a98715a77f8f6a05708c35cddb96fed0a52a7064977d364bf06b3f"
+    },
+    {
+      "source": "data155",
+      "probability_sha256": "909d880f1028d4902ed0042f2b407c5e3957bf395093118e969c7f04a016ad1e"
+    },
+    {
+      "source": "data156",
+      "probability_sha256": "41a1e7f6546a7638bee267ec6d273eed79d90b3233c2923461dcb13a77543491"
+    }
+  ],
+  "wall_seconds_scope": "summary wall_seconds ends before plotting; not a benchmark",
+  "artifacts": [
+    {
+      "path": "pilot_preview.jpg",
+      "sha256": "5ae45bb32d0004c2a3ed085d75c1c1a1bbf2e466a1956d0466b245dc6c6f2481"
+    },
+    {
+      "path": "summary.json",
+      "sha256": "9ba4b97c20ed9ac1ed3d4d6d7e8a9f04cfc4228914dacfc2a3d370c08022b89a"
+    }
+  ]
+}
