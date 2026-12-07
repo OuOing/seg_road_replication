@@ -1,0 +1,33 @@
+{
+  "full_policy_sha256": "979045860ffee7287d81dd8ce483f4a749c1fb47e718dd4d00d04f24e5ebf158",
+  "model_manifest_sha256": "39564d553a5497851edee61b024b1159a27266d6a747d88240c4a4a0366ec884",
+  "cohort_csv_sha256": "7c7b57161bc961f5b0abe861f5375b41d7901cb8e247836416a6d788280eecd2",
+  "sources": [
+    "data109",
+    "data115",
+    "data138",
+    "data149",
+    "data15",
+    "data21",
+    "data22",
+    "data23",
+    "data78",
+    "data89",
+    "data96"
+  ],
+  "primary_model": "ternary_route",
+  "thresholds": {
+    "strict_binary": 0.7,
+    "stable_only": 0.8,
+    "ternary_straight": 0.7,
+    "ternary_route": 0.7
+  },
+  "calibration_accepted": {
+    "strict_binary": 0,
+    "stable_only": 0,
+    "ternary_straight": 0,
+    "ternary_route": 0
+  },
+  "all_repair_gates_failed": true,
+  "risk_guarantee_claimed": false
+}

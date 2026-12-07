@@ -1,0 +1,26 @@
+{
+  "strict_binary": {
+    "max_strict_false_score": 0.6842480512415307,
+    "max_strict_true_score": 0.6578530435604392,
+    "true_above_all_strict_false_scores": 0,
+    "highest_score_state": 0
+  },
+  "stable_only": {
+    "max_strict_false_score": 0.7766119683095033,
+    "max_strict_true_score": 0.7677795956310298,
+    "true_above_all_strict_false_scores": 0,
+    "highest_score_state": 1
+  },
+  "ternary_straight": {
+    "max_strict_false_score": 0.6585086337315978,
+    "max_strict_true_score": 0.5855899270709755,
+    "true_above_all_strict_false_scores": 0,
+    "highest_score_state": 0
+  },
+  "ternary_route": {
+    "max_strict_false_score": 0.6847212777394037,
+    "max_strict_true_score": 0.6422196332020521,
+    "true_above_all_strict_false_scores": 0,
+    "highest_score_state": 0
+  }
+}
