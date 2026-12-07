@@ -1,0 +1,10 @@
+{
+  "protocol_commit": "13d3601e145a536ab3658ecf15e935ae798a3588",
+  "tree": "5ccc5948c6f1c7d1840fd322eaf8aa94da85a23d",
+  "tests_passed_before_training": 109,
+  "recovery_amendment_commit": "473de449934dc2ca6840354cf96235f8a9bfb412",
+  "tests_passed_before_recovery_training": 110,
+  "corridor_protocol_commit": "709763444f8787472541a0c3b1cdbf06155ddcb9",
+  "tests_passed_before_corridor_audit": 117,
+  "local_sync": "Exact remote commit reconstructed from GitHub Git API and SHA verified after direct Git transport failed"
+}

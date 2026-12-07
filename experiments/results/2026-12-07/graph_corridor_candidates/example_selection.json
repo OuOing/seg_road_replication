@@ -1,0 +1,29 @@
+{
+  "rule": "First eligible per source, first three sources; support>=0.9, endpoints matched, global reachable, corridor infeasible",
+  "examples": [
+    {
+      "source": "data110",
+      "row_index": 50,
+      "tile_top": "0",
+      "tile_left": "1536",
+      "pair_index": "2",
+      "support": 0.9711538461538461
+    },
+    {
+      "source": "data128",
+      "row_index": 231,
+      "tile_top": "0",
+      "tile_left": "1024",
+      "pair_index": "5",
+      "support": 0.963855421686747
+    },
+    {
+      "source": "data132",
+      "row_index": 473,
+      "tile_top": "0",
+      "tile_left": "1536",
+      "pair_index": "5",
+      "support": 1.0
+    }
+  ]
+}

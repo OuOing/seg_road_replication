@@ -1,0 +1,97 @@
+{
+  "records": [
+    {
+      "source": "data154",
+      "original_positive_pixels": 347943,
+      "closed_positive_pixels": 350192,
+      "added_pixels": 2249,
+      "closed_mask_sha256": "ef6ef9663f20ac5b927c7ba1f0f6c36ed858303a1cdd510bac61ad15a0075c92",
+      "prediction_nodes": 25848,
+      "prediction_edges": 25706,
+      "apls": {
+        "returncode": 0,
+        "error": null,
+        "seconds": 1.4529999999977008,
+        "value": {
+          "directional": [
+            0.052253,
+            0.004885
+          ],
+          "mean": 0.028569
+        }
+      },
+      "topo": {
+        "returncode": 0,
+        "error": null,
+        "seconds": 7.296999999998661,
+        "value": {
+          "precision": 0.9461040795171566,
+          "recall": 0.3136100534587167,
+          "f1": 0.4710715601069915
+        }
+      }
+    },
+    {
+      "source": "data155",
+      "original_positive_pixels": 313997,
+      "closed_positive_pixels": 316541,
+      "added_pixels": 2544,
+      "closed_mask_sha256": "c10a7954e86dc8ed40eae0f402e70151d0dd35256fbd846a311a69c0f2071b19",
+      "prediction_nodes": 25042,
+      "prediction_edges": 24917,
+      "apls": {
+        "returncode": 0,
+        "error": null,
+        "seconds": 2.3439999999973224,
+        "value": {
+          "directional": [
+            0.02078,
+            0.006069
+          ],
+          "mean": 0.013425
+        }
+      },
+      "topo": {
+        "returncode": 0,
+        "error": null,
+        "seconds": 6.75,
+        "value": {
+          "precision": 0.9306898229229541,
+          "recall": 0.15274028130166112,
+          "f1": 0.2624143907457348
+        }
+      }
+    },
+    {
+      "source": "data156",
+      "original_positive_pixels": 835572,
+      "closed_positive_pixels": 840573,
+      "added_pixels": 5001,
+      "closed_mask_sha256": "b5b820192ed72bc35e83b2818fdf93255c90b76a6cbb4a6d7c9ceafa8387d8f5",
+      "prediction_nodes": 61480,
+      "prediction_edges": 61310,
+      "apls": {
+        "returncode": 0,
+        "error": null,
+        "seconds": 19.312999999998283,
+        "value": {
+          "directional": [
+            0.030131,
+            0.007262
+          ],
+          "mean": 0.018697
+        }
+      },
+      "topo": {
+        "returncode": 0,
+        "error": null,
+        "seconds": 16.71900000000096,
+        "value": {
+          "precision": 0.9494431970179296,
+          "recall": 0.27502810445742665,
+          "f1": 0.42650826107760054
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "revision": "0aec5ce421b833e62e0df0079e297e31cc757d8e",
+  "archive_bytes": 2120406123,
+  "archive_sha256": "1924960242e72640b6e27f796c73a872b22e1b36f228423a36641bbc1718c433",
+  "transport_url": "https://hf-mirror.com/datasets/guanxiaofei/WildRoad/resolve/0aec5ce421b833e62e0df0079e297e31cc757d8e/train.tar.gz?download=true",
+  "primary_url": "https://huggingface.co/datasets/guanxiaofei/WildRoad/resolve/0aec5ce421b833e62e0df0079e297e31cc757d8e/train.tar.gz?download=true",
+  "checksum_provenance": "Pinned mirror LFS metadata; archive served by publisher cas-bridge.xethub.hf.co; primary host unavailable",
+  "seconds": 721.2350000000006,
+  "new_transfer_bytes": 2120406123,
+  "complete": true,
+  "checksum_primary_page_verified": true,
+  "checksum_primary_page": "https://huggingface.co/datasets/guanxiaofei/WildRoad/blob/main/train.tar.gz"
+}

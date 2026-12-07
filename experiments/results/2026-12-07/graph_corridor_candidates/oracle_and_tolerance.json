@@ -1,0 +1,116 @@
+{
+  "scope": "Post-hoc implementation and tolerance diagnostics; primary four-meter labels unchanged",
+  "positive_controls": 420,
+  "oracle_failures": 0,
+  "candidate_count": 2636,
+  "radius_sensitivity": {
+    "4.0": {
+      "corridor_feasible": 423,
+      "graph_supported_proxy": 423,
+      "base4_negative_becomes_positive": 0
+    },
+    "5.0": {
+      "corridor_feasible": 537,
+      "graph_supported_proxy": 537,
+      "base4_negative_becomes_positive": 114
+    },
+    "6.0": {
+      "corridor_feasible": 666,
+      "graph_supported_proxy": 665,
+      "base4_negative_becomes_positive": 242
+    },
+    "8.0": {
+      "corridor_feasible": 790,
+      "graph_supported_proxy": 790,
+      "base4_negative_becomes_positive": 367
+    }
+  },
+  "per_source": [
+    {
+      "source": "data110",
+      "positive_controls": 30,
+      "failures": 0,
+      "unnoded_intersecting_edge_pairs": 1
+    },
+    {
+      "source": "data128",
+      "positive_controls": 30,
+      "failures": 0,
+      "unnoded_intersecting_edge_pairs": 0
+    },
+    {
+      "source": "data132",
+      "positive_controls": 30,
+      "failures": 0,
+      "unnoded_intersecting_edge_pairs": 0
+    },
+    {
+      "source": "data153",
+      "positive_controls": 30,
+      "failures": 0,
+      "unnoded_intersecting_edge_pairs": 0
+    },
+    {
+      "source": "data30",
+      "positive_controls": 30,
+      "failures": 0,
+      "unnoded_intersecting_edge_pairs": 0
+    },
+    {
+      "source": "data42",
+      "positive_controls": 30,
+      "failures": 0,
+      "unnoded_intersecting_edge_pairs": 0
+    },
+    {
+      "source": "data43",
+      "positive_controls": 30,
+      "failures": 0,
+      "unnoded_intersecting_edge_pairs": 10
+    },
+    {
+      "source": "data54",
+      "positive_controls": 30,
+      "failures": 0,
+      "unnoded_intersecting_edge_pairs": 2
+    },
+    {
+      "source": "data57",
+      "positive_controls": 30,
+      "failures": 0,
+      "unnoded_intersecting_edge_pairs": 0
+    },
+    {
+      "source": "data63",
+      "positive_controls": 30,
+      "failures": 0,
+      "unnoded_intersecting_edge_pairs": 0
+    },
+    {
+      "source": "data74",
+      "positive_controls": 30,
+      "failures": 0,
+      "unnoded_intersecting_edge_pairs": 3
+    },
+    {
+      "source": "data81",
+      "positive_controls": 30,
+      "failures": 0,
+      "unnoded_intersecting_edge_pairs": 0
+    },
+    {
+      "source": "data84",
+      "positive_controls": 30,
+      "failures": 0,
+      "unnoded_intersecting_edge_pairs": 4
+    },
+    {
+      "source": "data95",
+      "positive_controls": 30,
+      "failures": 0,
+      "unnoded_intersecting_edge_pairs": 0
+    }
+  ],
+  "unnoded_intersecting_edge_pairs": 20,
+  "seconds": 14.18800000000192
+}

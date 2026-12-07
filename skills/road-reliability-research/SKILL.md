@@ -12,6 +12,7 @@ Use this skill to turn an open-ended research request into measured experiments 
 - Identify the missing evidence for the proposed paper claim. A stronger segmentation score alone does not validate calibrated connection probabilities or safe graph repair.
 - Write the next bounded protocol before inference or fitting: model/data identity, source-level split roles, candidate/path definition, thresholds, metrics, resource limits, and decision gates. Describe follow-up exploration honestly when earlier results have already been viewed.
 - Resolve dependencies with a time limit and a fallback that advances the same claim. Do not repeat package/download attempts or parameter searches merely because budget remains. Use existing independent resources concurrently where practical; do not infer authorization to spawn agents.
+- A matching archive hash proves file identity, not stream completeness or matched-data coverage. Check decompression, complete members and image/graph pairing. If recovery is justified, make it explicit, retain the original failure and missing-member inventory, and label the recovered subset and its possible selection bias.
 - Treat account usage, elapsed time, GPU time, download size and disk space as different budgets. Report only budgets actually observable or specified.
 
 ## Keep the target semantics explicit
@@ -37,6 +38,7 @@ Use this skill to turn an open-ended research request into measured experiments 
 - Save model/data/config hashes, raw counts, source IDs and probability/path caches when feasible. Replay reported metrics from saved predictions without refitting. Include denominators: a better fraction can result from deleting useful predictions.
 - Use meaningful tests for new scientific behavior, then run the relevant evaluation. Do not repeat unchanged suites or inference without a concrete reason.
 - Handle empty or unsupported quantities explicitly. Do not turn missing denominators into favorable numbers.
+- Test graph-corridor labels on actual GT routes and inspect tolerance sensitivity. A geometry or endpoint tolerance failure is not automatically an illegal turn, bridge, or annotation error. Keep primary definitions fixed and identify post-hoc sensitivity analyses separately.
 
 ## Decide and deliver
 

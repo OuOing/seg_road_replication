@@ -123,6 +123,8 @@ Seg-Road v1：已完成阶段性 baseline 收口
 
 最新 [13_geometry_turns_and_shortcut_loss.md](13_geometry_turns_and_shortcut_loss.md)通过实际路径与原生矢量交叉解释：道路几何支持、转向真实性和路径损害是三个问题。包含最大瓶颈搜索、固定节点加边和增量损失的入门讲解，以及距离可投稿实验仍缺的证据。
 
+[14_domain_adaptation_and_label_tolerance.md](14_domain_adaptation_and_label_tolerance.md)记录实际域内微调后的新问题：归档哈希不等于数据完整、局部图指标不等于长距离可通，以及几何容差为何会改变连接标签。
+
 * 单篇论文内容放入对应子目录。
 * 算法主线写入主题笔记，临时训练流水只写入 journey/closure。
 * Python、NumPy、PyTorch 语法只在首次出现时补充。

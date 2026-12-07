@@ -1,0 +1,301 @@
+{
+  "records": [
+    {
+      "source": "data154",
+      "probability_sha256": "e134fd08d250e139de773a2ea66c7ac1c81c89e1649bee0938d7be2d0472fb9d",
+      "initialization_threshold_point7": {
+        "source": "data154",
+        "width": 8192,
+        "height": 4867,
+        "model_grid_hw": [
+          1495,
+          2517
+        ],
+        "windows": 60,
+        "actual_input_gsd_yx": [
+          0.9766555183946488,
+          0.9764004767580453
+        ],
+        "gt_nodes": 355,
+        "gt_edges": 354,
+        "prediction_nodes": 0,
+        "prediction_edges": 0,
+        "image_sha256": "b68c5ec56270e77d8847992bcbf3d5c37afed0b1cf322f56297169a8ff0659a9",
+        "original_graph_sha256": "7cda2b7effe2c688bf7877155ae6c0567b94deda02dec6a78f80752d869b884b",
+        "probability_sha256": "496d3ea3cdba6869afbe5a36e7082be8687fb36cbef9c394df87ab61b9e03538",
+        "identity_apls": {
+          "returncode": 0,
+          "error": null,
+          "seconds": 0.5149999999994179,
+          "value": {
+            "directional": [
+              1.0,
+              1.0
+            ],
+            "mean": 1.0
+          }
+        },
+        "prediction_apls": {
+          "returncode": 0,
+          "error": null,
+          "seconds": 0.06300000000010186,
+          "value": {
+            "directional": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0
+          }
+        },
+        "identity_topo": {
+          "returncode": 0,
+          "error": null,
+          "seconds": 0.9840000000003783,
+          "value": {
+            "precision": 0.9998455359901143,
+            "recall": 0.9982890899867751,
+            "f1": 0.9990667067920129
+          }
+        },
+        "prediction_topo": {
+          "returncode": 0,
+          "error": null,
+          "seconds": 0.6090000000003783,
+          "value": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        }
+      },
+      "adapted_conditions": [
+        {
+          "threshold": 0.7,
+          "positive_pixels": 347943,
+          "prediction_nodes": 25713,
+          "prediction_edges": 25544,
+          "apls": {
+            "returncode": 0,
+            "error": null,
+            "seconds": 1.5309999999990396,
+            "value": {
+              "directional": [
+                0.049199,
+                0.004919
+              ],
+              "mean": 0.027059
+            }
+          },
+          "topo": {
+            "returncode": 0,
+            "error": null,
+            "seconds": 7.09400000000096,
+            "value": {
+              "precision": 0.9415366812159489,
+              "recall": 0.29834856829030276,
+              "f1": 0.4531163201521177
+            }
+          }
+        }
+      ]
+    },
+    {
+      "source": "data155",
+      "probability_sha256": "33485ad462c7e870c9eea202db6e8069bd3aed5421c2699399987fc4d2e13fb1",
+      "initialization_threshold_point7": {
+        "source": "data155",
+        "width": 8192,
+        "height": 4448,
+        "model_grid_hw": [
+          1366,
+          2517
+        ],
+        "windows": 60,
+        "actual_input_gsd_yx": [
+          0.9768667642752561,
+          0.9764004767580453
+        ],
+        "gt_nodes": 567,
+        "gt_edges": 574,
+        "prediction_nodes": 2330,
+        "prediction_edges": 2314,
+        "image_sha256": "9a09c76f45f6b35240fbd845f32da625d836f9deb1994670d0a4e0380d82f3b0",
+        "original_graph_sha256": "dd05be4618bb87627a0f18e5710464dfeaf137350931ef3381e546b82b2bf364",
+        "probability_sha256": "25d5dc1519c2b261eb6287bb3f7f05c99619e10ba81e09bc9ede96eedb7d47d7",
+        "identity_apls": {
+          "returncode": 0,
+          "error": null,
+          "seconds": 1.3289999999997235,
+          "value": {
+            "directional": [
+              0.999954,
+              0.999906
+            ],
+            "mean": 0.99993
+          }
+        },
+        "prediction_apls": {
+          "returncode": 0,
+          "error": null,
+          "seconds": 0.25,
+          "value": {
+            "directional": [
+              7.7e-05,
+              0.003376
+            ],
+            "mean": 0.001726
+          }
+        },
+        "identity_topo": {
+          "returncode": 0,
+          "error": null,
+          "seconds": 1.375,
+          "value": {
+            "precision": 0.9994411898228787,
+            "recall": 0.9988729931432766,
+            "f1": 0.9991570107031209
+          }
+        },
+        "prediction_topo": {
+          "returncode": 0,
+          "error": null,
+          "seconds": 0.875,
+          "value": {
+            "precision": 1.0,
+            "recall": 0.010841696265216005,
+            "f1": 0.0214508291560847
+          }
+        }
+      },
+      "adapted_conditions": [
+        {
+          "threshold": 0.7,
+          "positive_pixels": 313997,
+          "prediction_nodes": 24869,
+          "prediction_edges": 24707,
+          "apls": {
+            "returncode": 0,
+            "error": null,
+            "seconds": 2.2659999999996217,
+            "value": {
+              "directional": [
+                0.01503,
+                0.004222
+              ],
+              "mean": 0.009626
+            }
+          },
+          "topo": {
+            "returncode": 0,
+            "error": null,
+            "seconds": 6.578000000001339,
+            "value": {
+              "precision": 0.9340722842671038,
+              "recall": 0.13692630323201274,
+              "f1": 0.23884077220836064
+            }
+          }
+        }
+      ]
+    },
+    {
+      "source": "data156",
+      "probability_sha256": "81aae1343fb29afacfe748f9c554ff91be5934216ee28d684926ded646df7463",
+      "initialization_threshold_point7": {
+        "source": "data156",
+        "width": 8192,
+        "height": 4867,
+        "model_grid_hw": [
+          1495,
+          2517
+        ],
+        "windows": 60,
+        "actual_input_gsd_yx": [
+          0.9766555183946488,
+          0.9764004767580453
+        ],
+        "gt_nodes": 1246,
+        "gt_edges": 1256,
+        "prediction_nodes": 0,
+        "prediction_edges": 0,
+        "image_sha256": "eb9626f3f66dae183d7e6770ddee043ea8817f6ee09f21f1f71913f0b645b45a",
+        "original_graph_sha256": "057e42db8c8af20e782517086aad788c955dfbbfcb4bc58e62b37e8e5daf861c",
+        "probability_sha256": "f593999b6c9bd856035645460b794c3d3fbb22105789839b77f3624e05768970",
+        "identity_apls": {
+          "returncode": 0,
+          "error": null,
+          "seconds": 7.063000000000102,
+          "value": {
+            "directional": [
+              0.999996,
+              0.999996
+            ],
+            "mean": 0.999996
+          }
+        },
+        "prediction_apls": {
+          "returncode": 0,
+          "error": null,
+          "seconds": 0.21899999999914144,
+          "value": {
+            "directional": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0
+          }
+        },
+        "identity_topo": {
+          "returncode": 0,
+          "error": null,
+          "seconds": 2.264999999999418,
+          "value": {
+            "precision": 0.9996064328179256,
+            "recall": 0.998580317466296,
+            "f1": 0.9990931116750663
+          }
+        },
+        "prediction_topo": {
+          "returncode": 0,
+          "error": null,
+          "seconds": 0.625,
+          "value": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        }
+      },
+      "adapted_conditions": [
+        {
+          "threshold": 0.7,
+          "positive_pixels": 835572,
+          "prediction_nodes": 61317,
+          "prediction_edges": 61107,
+          "apls": {
+            "returncode": 0,
+            "error": null,
+            "seconds": 18.343999999997322,
+            "value": {
+              "directional": [
+                0.026965,
+                0.006638
+              ],
+              "mean": 0.016801
+            }
+          },
+          "topo": {
+            "returncode": 0,
+            "error": null,
+            "seconds": 17.25,
+            "value": {
+              "precision": 0.9503211708883491,
+              "recall": 0.2609790179833506,
+              "f1": 0.4095002844476544
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

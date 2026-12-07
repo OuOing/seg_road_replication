@@ -1,0 +1,205 @@
+{
+  "complete": true,
+  "processed_sources": 14,
+  "planned_sources": 14,
+  "scope": "Connection-fit development sources; graph-corridor proxy, not exact route truth, calibration or repair",
+  "radius_m": 4.0,
+  "geometry_support_cutoff": 0.9,
+  "model_sha256": "7a18250db6de040509a6c37009ab8a569e58b01bf014d7182fb09d399588c2cb",
+  "candidate_count": 2636,
+  "targets": {
+    "global_reachable": {
+      "positive": 872,
+      "total": 2636,
+      "average_precision": {
+        "endpoint_min": 0.33932406677295457,
+        "straight_mean": 0.47384742011022424,
+        "local_bottleneck": 0.5104540145258817,
+        "route_mean": 0.49725616353755747
+      }
+    },
+    "corridor_feasible": {
+      "positive": 423,
+      "total": 2636,
+      "average_precision": {
+        "endpoint_min": 0.16924578151144726,
+        "straight_mean": 0.4269232696163423,
+        "local_bottleneck": 0.4220768368092847,
+        "route_mean": 0.38605591280119755
+      }
+    },
+    "graph_supported_proxy": {
+      "positive": 423,
+      "total": 2636,
+      "average_precision": {
+        "endpoint_min": 0.16924578151144726,
+        "straight_mean": 0.4269232696163423,
+        "local_bottleneck": 0.4220768368092847,
+        "route_mean": 0.38605591280119755
+      }
+    }
+  },
+  "source_records": [
+    {
+      "source": "data110",
+      "candidates": 194,
+      "fully_processed": true,
+      "global_reachable": 85,
+      "corridor_feasible": 67,
+      "graph_supported_proxy": 67,
+      "image_sha256": "a14715f9e3811171d2149c6d6b4241dab29a9a7ed3472e8fa786f504acf3fd9e",
+      "graph_sha256": "7fe21423b9a00be45064aac76768afd0903332c38fd80c74ea2ca4a0990b9b26",
+      "probability_sha256": "72bf967c722ec162565be7a25dc18dcfe7ea50503cbbb9299dc71a35b0e04284"
+    },
+    {
+      "source": "data128",
+      "candidates": 240,
+      "fully_processed": true,
+      "global_reachable": 69,
+      "corridor_feasible": 48,
+      "graph_supported_proxy": 48,
+      "image_sha256": "633a06895de1fc925397bc510d48e7bd0141d09e6cc062ce7d977f584bf9448a",
+      "graph_sha256": "d221c085ec29b388321860d0aba3ea05a7049840974c77c35d0f9240a453c49e",
+      "probability_sha256": "fadd837c8005362c57d4b48992e3ac4a35b9897b9eb10114127f364e75eef2ee"
+    },
+    {
+      "source": "data132",
+      "candidates": 181,
+      "fully_processed": true,
+      "global_reachable": 64,
+      "corridor_feasible": 24,
+      "graph_supported_proxy": 24,
+      "image_sha256": "7b0bcbb4c68a0d8f77a46aaf71af6484ba079cf3626fdf2fb8b50fbeef367806",
+      "graph_sha256": "797374f6217d327d6a04c320e28e951f4cbbfafc3a715a8ef0046ffc4a158fc5",
+      "probability_sha256": "ccf391a6eb4731cf91b7a97aeecebf60fbcf12cf83dfabf383aeec78a5fb3087"
+    },
+    {
+      "source": "data153",
+      "candidates": 178,
+      "fully_processed": true,
+      "global_reachable": 81,
+      "corridor_feasible": 48,
+      "graph_supported_proxy": 48,
+      "image_sha256": "07fa1bf5288a44b17d0656583c400dc43771779348cf9268e033ea896dcbb2c5",
+      "graph_sha256": "31494404fad4b6ca634ebe91fdb41b5888556c9ab194e1b6df5d037b14669a44",
+      "probability_sha256": "8a42eee31c161358be9596c2b4f20a5ce0e277f0704cb6041998f0fea30f7b0d"
+    },
+    {
+      "source": "data30",
+      "candidates": 138,
+      "fully_processed": true,
+      "global_reachable": 25,
+      "corridor_feasible": 23,
+      "graph_supported_proxy": 23,
+      "image_sha256": "2121081bd88b6d3b85d8e46e1e7e3884e6ad470d3a7a10d1173c5e84ad332886",
+      "graph_sha256": "edfd0ee84df08654b81e7bc48e0cad6f564bddc5c873c6d71bb0a009b88d6925",
+      "probability_sha256": "f43037bfa70284396fb63c9ed48a8223ba9bb44b369506b8e129dfffc892a27a"
+    },
+    {
+      "source": "data42",
+      "candidates": 233,
+      "fully_processed": true,
+      "global_reachable": 59,
+      "corridor_feasible": 23,
+      "graph_supported_proxy": 23,
+      "image_sha256": "c3b41ff0bb1ef617cf3ba71fc0a33709675542774ad09ae5c7d89cf1029011e3",
+      "graph_sha256": "918b16caa64819a83ec091aa8bc227407e35a35583ce25986611fa4d43c32565",
+      "probability_sha256": "58792b773908745fd168ba88a4be1284cd3b5008be6ae2a186a09211c5acb490"
+    },
+    {
+      "source": "data43",
+      "candidates": 240,
+      "fully_processed": true,
+      "global_reachable": 27,
+      "corridor_feasible": 18,
+      "graph_supported_proxy": 18,
+      "image_sha256": "614848b7ad2407766133845f1bf930badaa034d11f030ea7c2a9f7b2bf54553c",
+      "graph_sha256": "682a49e1e37494d7d6cfa630c4cc7641b9ef2c2c1ad4b4f615c14aa73c62a355",
+      "probability_sha256": "167a0f42444b050f44a2fa029989429b58d329cb62a4e8e5cab50bd996836a3b"
+    },
+    {
+      "source": "data54",
+      "candidates": 194,
+      "fully_processed": true,
+      "global_reachable": 157,
+      "corridor_feasible": 49,
+      "graph_supported_proxy": 49,
+      "image_sha256": "b789a91ccca1a221b9e5ede2294171c98788a62fc1f482157230904cf66ff1fa",
+      "graph_sha256": "49bf4232235b4bbc6b05a1e464851516cae18a099322e59af721605cd04450a7",
+      "probability_sha256": "67e99ca49b591c99f35166e230529b9c168eb8565c9c2e72792c7e288c3325dc"
+    },
+    {
+      "source": "data57",
+      "candidates": 174,
+      "fully_processed": true,
+      "global_reachable": 34,
+      "corridor_feasible": 15,
+      "graph_supported_proxy": 15,
+      "image_sha256": "a432ad78713cf6543937df91a101ce0b559428631ea668a9a2d7cab9ecefdeb3",
+      "graph_sha256": "a936fa87de8011e642a5d2e5230d732fdfe5be9d4b6f27d7606083e10a9be3af",
+      "probability_sha256": "1863fc82971a3e92468a1bc656732f14103640551f4685de43c59a962e7f12d7"
+    },
+    {
+      "source": "data63",
+      "candidates": 187,
+      "fully_processed": true,
+      "global_reachable": 81,
+      "corridor_feasible": 38,
+      "graph_supported_proxy": 38,
+      "image_sha256": "27cc2fcf13f27514ce2df5a6e26ee5b5e2bf5cb296fceac82a2df00812e1aaa3",
+      "graph_sha256": "c23a3cc81dc59cdbbbd021e0686585591157c7e92dfce1a78fea133809e98ff8",
+      "probability_sha256": "81e1c02c1bf8c0f2d5eac019176d012f5ce80e8963fc3fa55b7d9cac6f177c9b"
+    },
+    {
+      "source": "data74",
+      "candidates": 187,
+      "fully_processed": true,
+      "global_reachable": 54,
+      "corridor_feasible": 16,
+      "graph_supported_proxy": 16,
+      "image_sha256": "071d9f6c1bd4250aa4570ed92274ec5ab56a94d70ad9b797d6152e536dcd80f0",
+      "graph_sha256": "80de284c9e9120da3ca94b72f349e897c8a8073ea6d2e473789ae0f527587bfa",
+      "probability_sha256": "c6554c6a423a32299ec8539ec207d6a7e4426627b7d2078aa20322cd6b8da017"
+    },
+    {
+      "source": "data81",
+      "candidates": 138,
+      "fully_processed": true,
+      "global_reachable": 28,
+      "corridor_feasible": 9,
+      "graph_supported_proxy": 9,
+      "image_sha256": "e25097335940b588e2e42fedbba53ed8acf1a8b108ed05779f59b8cb6ab5177e",
+      "graph_sha256": "b939900c35a445743349037c256dc92461a3504e5f3f4d216d26058f64979d89",
+      "probability_sha256": "dd2a1f79c33fc788d6d5585f2fb4a66c13120656cfe1ba99a36a8ea9997d89f4"
+    },
+    {
+      "source": "data84",
+      "candidates": 217,
+      "fully_processed": true,
+      "global_reachable": 54,
+      "corridor_feasible": 18,
+      "graph_supported_proxy": 18,
+      "image_sha256": "798c0ca6e89311ad272ce50523673c7e410fd7da7640a9cc168a425c4b07984a",
+      "graph_sha256": "5f88b5c02180e82fd0c7df76e418b7df0265c17ce7e65967e8c28cf2ff191543",
+      "probability_sha256": "76e63d9782255aca242307fe7e93efadc5d6320063f66594141b1888c2b5c4b0"
+    },
+    {
+      "source": "data95",
+      "candidates": 135,
+      "fully_processed": true,
+      "global_reachable": 54,
+      "corridor_feasible": 27,
+      "graph_supported_proxy": 27,
+      "image_sha256": "b510d8050ee988df9442982f9520a1b87e216b671d44facf531ee688e4aabfdc",
+      "graph_sha256": "5dbabb41f556e7f48f75c3293053a8f5c7ac03fb45b45a14785db01a061ccf25",
+      "probability_sha256": "2bf5f8426d76009b74b9e9378209d6e1545c4c9cb80f71340020e86818612e35"
+    }
+  ],
+  "predicted_disconnected_count": 2549,
+  "proxy_positive_and_predicted_disconnected": 384,
+  "global_reachable_but_corridor_infeasible": 449,
+  "support90_but_corridor_infeasible": 253,
+  "path_cache_sha256": "6be1f492aedaa8cb514483baed6304851cd59eedfec0558dea1af330a278e6e8",
+  "plan_sha256_lf": "108e01a07bfc320306ba58ace45b44e35fff0bf7fb79256e30aadfb0516cacd4",
+  "wall_seconds": 38.84300000000076
+}

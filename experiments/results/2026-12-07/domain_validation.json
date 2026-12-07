@@ -1,0 +1,350 @@
+{
+  "date": "2026-12-07",
+  "tests": {
+    "passed": 117,
+    "failures": 0,
+    "errors": 0,
+    "runner_seconds": 3.027
+  },
+  "actual_gt_route_positive_controls": 420,
+  "cpu_replayed_candidates": 2636,
+  "all_new_relative_markdown_links_resolve": true,
+  "source_role_counts": {
+    "backbone_fit": 61,
+    "backbone_select": 9,
+    "connection_fit": 14,
+    "connection_calibration": 11
+  },
+  "connection_calibration_candidates_accessed": false,
+  "domain_checkpoint_sha256": "7a18250db6de040509a6c37009ab8a569e58b01bf014d7182fb09d399588c2cb",
+  "metadata_fix_model_parameters_unchanged": true,
+  "native_three_source_metrics_complete": true,
+  "fixed_closing_baseline_complete": true,
+  "skill_copies_identical_and_validated": true,
+  "figures_visually_inspected": [
+    "wildroad_finetune/learning_curve.jpg",
+    "adapted_native_graphs/paired_centers.jpg",
+    "adapted_native_graphs/graph_comparison.jpg",
+    "graph_corridor_candidates/corridor_examples.jpg"
+  ],
+  "environment": {
+    "torch": "2.11.0+cu128",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "scikit-image": "0.26.0",
+    "scikit-learn": "1.9.1",
+    "networkx": "3.7",
+    "shapely": "2.2.0",
+    "pillow": "13.0.0",
+    "matplotlib": "3.11.2",
+    "joblib": "1.6.0"
+  },
+  "hash_scope": "New phase files since 3d9c4e9, current working changes and outputs; excludes this manifest; text LF normalized",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256_lf_for_text": "e602aee02e7200b7ae60c6684131d4856d573a24cbe2aa0083d0db13fb9b3275",
+      "canonical_bytes": 6276
+    },
+    {
+      "path": "code/audit_corridor_oracles.py",
+      "sha256_lf_for_text": "ba3b8f200610190a4b0c00c92574f94282a46a6bbfaf51c7fb9ca00b57446bda",
+      "canonical_bytes": 3996
+    },
+    {
+      "path": "code/audit_graph_corridor_candidates.py",
+      "sha256_lf_for_text": "962db4d9c7994ac8a82839e083f948b970e5eb8241cf7d58593620d5044f68d1",
+      "canonical_bytes": 7577
+    },
+    {
+      "path": "code/download_wildroad_train.py",
+      "sha256_lf_for_text": "2a86f3bdda968c5f6816d2bedac17088fb2b48e2d2d1a6ed2e6bc149bd30d3a9",
+      "canonical_bytes": 4660
+    },
+    {
+      "path": "code/evaluate_adapted_native_graphs.py",
+      "sha256_lf_for_text": "c73aa367f7f6c29369cf0a6b21168e0db9fdff011876c1167d21a4fbccda4595",
+      "canonical_bytes": 9240
+    },
+    {
+      "path": "code/evaluate_closing_baseline.py",
+      "sha256_lf_for_text": "c55f795ce4099b1d1dfb372ed9f628b4db055394bf8a0768d5df17d8ce344075",
+      "canonical_bytes": 3784
+    },
+    {
+      "path": "code/finalize_wildroad_run.py",
+      "sha256_lf_for_text": "caa3eb3d084be0a320a22088df1c9483bfcda75b650f94f7808a98997b4448b1",
+      "canonical_bytes": 5095
+    },
+    {
+      "path": "code/finetune_wildroad.py",
+      "sha256_lf_for_text": "e396497824a1522cffa03430a7439f4d35383edd2c9713947b3545310ee11949",
+      "canonical_bytes": 9682
+    },
+    {
+      "path": "code/fit_corridor_rankers.py",
+      "sha256_lf_for_text": "09773f8e9aee95ac5095dbd34428907d7a1522e8128a81614d34582cf085ab7e",
+      "canonical_bytes": 6719
+    },
+    {
+      "path": "code/graph_corridor.py",
+      "sha256_lf_for_text": "6119223e98361a95f5aba2e8cb51abf94810a18000031368c4cefb2167d3eaeb",
+      "canonical_bytes": 5296
+    },
+    {
+      "path": "code/plot_domain_baseline_results.py",
+      "sha256_lf_for_text": "2fff726ca842724442ba677e4c82648b1a698a8f3eede4ba1f510adc696fefcc",
+      "canonical_bytes": 3056
+    },
+    {
+      "path": "code/plot_graph_corridor_examples.py",
+      "sha256_lf_for_text": "789780c4902748c60a97e994e9c79e041d4201d483bc19cc83fd44cb5e967d83",
+      "canonical_bytes": 3837
+    },
+    {
+      "path": "code/prepare_wildroad_training.py",
+      "sha256_lf_for_text": "cb2ceb21b7dab6606f9cb7d64d88f4e0b6d2d7a3f5f5c19475242f60ac0bea49",
+      "canonical_bytes": 9965
+    },
+    {
+      "path": "code/replay_graph_corridor_candidates.py",
+      "sha256_lf_for_text": "87ee603d99f3adf7290d717b8d2a778a2fadb705ef6d805aad5a0253d33e2335",
+      "canonical_bytes": 3459
+    },
+    {
+      "path": "code/run_wildroad_domain_stage.py",
+      "sha256_lf_for_text": "02437af43ad5f531d74a4a87b49a2096614e61cb0d81506f95c57c678a4ddc9b",
+      "canonical_bytes": 2451
+    },
+    {
+      "path": "code/test_checkpoint_metadata_recovery.py",
+      "sha256_lf_for_text": "fe305fb1c836e9c7c22c6923219afe73ed1f3051dcafedf41ccd3b375a997005",
+      "canonical_bytes": 938
+    },
+    {
+      "path": "code/test_domain_training_budget.py",
+      "sha256_lf_for_text": "c6d8638b52bede9892eccdf4a9250588419b5eaf8238a06ef22a5e2df19f0bc6",
+      "canonical_bytes": 771
+    },
+    {
+      "path": "code/test_graph_corridor.py",
+      "sha256_lf_for_text": "535c1a24c113c8ebad71584d8a1c4bb14a2b48d2777e1511289b708e4667c7c4",
+      "canonical_bytes": 2596
+    },
+    {
+      "path": "code/test_wildroad_training_preparation.py",
+      "sha256_lf_for_text": "15422b9de436c68ebcd3fb8f188c13650eac83b270c5f2aefcd4f42d7b451bcb",
+      "canonical_bytes": 2788
+    },
+    {
+      "path": "experiments/2026-12-07_adapted_native_graph_plan.md",
+      "sha256_lf_for_text": "e8458b32d481d88aed2d9c288ba2ddcc3a23b9ef774c912954c4f0f0f2dd5444",
+      "canonical_bytes": 1788
+    },
+    {
+      "path": "experiments/2026-12-07_closing_baseline_plan.md",
+      "sha256_lf_for_text": "c467b85b0a67e686dc936b3404cfe3c9a2989b2f97be80209ce2107f455beec8",
+      "canonical_bytes": 1282
+    },
+    {
+      "path": "experiments/2026-12-07_corridor_oracle_and_tolerance_plan.md",
+      "sha256_lf_for_text": "2b89b671034e80b9de372b0b820a7d7263898064ac11874ab0a6c8b211820f00",
+      "canonical_bytes": 1332
+    },
+    {
+      "path": "experiments/2026-12-07_corridor_ranker_plan.md",
+      "sha256_lf_for_text": "a3d82e205c86dfa69e091644e51c108dc6ff7e10416193d60e111af1cd506b09",
+      "canonical_bytes": 1823
+    },
+    {
+      "path": "experiments/2026-12-07_domain_baseline_continuation_plan.md",
+      "sha256_lf_for_text": "303ec3007a001f5015d7803a54859e7262fc5f01fce4f21541bb4eb3a83b9312",
+      "canonical_bytes": 2645
+    },
+    {
+      "path": "experiments/2026-12-07_domain_training_and_corridor_results.md",
+      "sha256_lf_for_text": "4d491b8d05212fec004fb9e78dd58c86d200aed04d1d8b3c8e32ec3dc5da02b2",
+      "canonical_bytes": 13316
+    },
+    {
+      "path": "experiments/2026-12-07_graph2road_related_work_update.md",
+      "sha256_lf_for_text": "1be936a785d924d97e748c38984d8ecc84e2b05499ca32320784780c91481a1d",
+      "canonical_bytes": 3134
+    },
+    {
+      "path": "experiments/2026-12-07_graph_corridor_audit_plan.md",
+      "sha256_lf_for_text": "108e01a07bfc320306ba58ace45b44e35fff0bf7fb79256e30aadfb0516cacd4",
+      "canonical_bytes": 3162
+    },
+    {
+      "path": "experiments/2026-12-07_research_handoff.md",
+      "sha256_lf_for_text": "0c85da481bcbe10021f414536a971c7515c96eb8ab796c685d53e877a0af73d9",
+      "canonical_bytes": 5983
+    },
+    {
+      "path": "experiments/2026-12-07_wildroad_archive_recovery_amendment.md",
+      "sha256_lf_for_text": "fa169c537f021b2032107b180dee3a69fe36849128c164e8e221a808ce1c8064",
+      "canonical_bytes": 2315
+    },
+    {
+      "path": "experiments/2026-12-07_wildroad_finetune_plan.md",
+      "sha256_lf_for_text": "d5dce1c1af32890fc54096b26a9f2a7ee37f7640cbe6c074788563ab2b413620",
+      "canonical_bytes": 3445
+    },
+    {
+      "path": "experiments/results/2026-12-07/adapted_native_graphs/graph_comparison.jpg",
+      "sha256_lf_for_text": "1e86909f8d3ee73b4a73e50370ad994257b13fe79561992fbe7cf0e18f973951",
+      "canonical_bytes": 46417
+    },
+    {
+      "path": "experiments/results/2026-12-07/adapted_native_graphs/paired_centers.jpg",
+      "sha256_lf_for_text": "583819cc8f9bb3f7bd665bf1e6905b6df5365cdce8b538c91eda05a0a4cba500",
+      "canonical_bytes": 188077
+    },
+    {
+      "path": "experiments/results/2026-12-07/adapted_native_graphs/progress.json",
+      "sha256_lf_for_text": "0785f6f79f1c6ba6210b2857a8b4fb6a1a86005b5606b2445bb1632e60e35377",
+      "canonical_bytes": 8220
+    },
+    {
+      "path": "experiments/results/2026-12-07/adapted_native_graphs/summary.json",
+      "sha256_lf_for_text": "b876ae1747f64bb8a7da81ceacf37b113d15bf226945f0e00f50e5c61477f396",
+      "canonical_bytes": 8747
+    },
+    {
+      "path": "experiments/results/2026-12-07/closing_baseline/progress.json",
+      "sha256_lf_for_text": "85eecff9e0c6cace9bbf17aa83c5416f440c0fa5dc8dab9435f9e20c7177d2cd",
+      "canonical_bytes": 2470
+    },
+    {
+      "path": "experiments/results/2026-12-07/closing_baseline/summary.json",
+      "sha256_lf_for_text": "a3a91ce9279a83be761f2985369c81a0961ab2eb02cf0a562539062c3209ef07",
+      "canonical_bytes": 2813
+    },
+    {
+      "path": "experiments/results/2026-12-07/corridor_rankers/oof_predictions.csv",
+      "sha256_lf_for_text": "02dc73f0dd0912b62d73e6b409529ab2f864e695e875e2fb9b28cac383cbbf22",
+      "canonical_bytes": 198918
+    },
+    {
+      "path": "experiments/results/2026-12-07/corridor_rankers/summary.json",
+      "sha256_lf_for_text": "2ee7d88d229a811d12196e3a7a2839959adc827974918f2acc484ec542b825fb",
+      "canonical_bytes": 16020
+    },
+    {
+      "path": "experiments/results/2026-12-07/graph_corridor_candidates/corridor_examples.jpg",
+      "sha256_lf_for_text": "e03bfc6fbea1beae711530a9987543268ef1ae3bca1ac7ee41571a694ad02481",
+      "canonical_bytes": 198787
+    },
+    {
+      "path": "experiments/results/2026-12-07/graph_corridor_candidates/example_selection.json",
+      "sha256_lf_for_text": "ded0ace1a78a8ad8f4cb7eff56e0200de7baaab71651b74c5e99bb4f3d15731e",
+      "canonical_bytes": 662
+    },
+    {
+      "path": "experiments/results/2026-12-07/graph_corridor_candidates/oracle_and_tolerance.json",
+      "sha256_lf_for_text": "ea19089d048b613f25ca9f1a7fb35565e18dee52f9e454189836771c2ab18a19",
+      "canonical_bytes": 2718
+    },
+    {
+      "path": "experiments/results/2026-12-07/graph_corridor_candidates/per_candidate.csv",
+      "sha256_lf_for_text": "9335abdc6fca9a40299a35ed67bd1ada274896acb4d855dc534cf3a884f53ad3",
+      "canonical_bytes": 430917
+    },
+    {
+      "path": "experiments/results/2026-12-07/graph_corridor_candidates/progress.json",
+      "sha256_lf_for_text": "98471c9b8cb7feef288cca9096c1a94b537ccff23751d226daba851934d53b41",
+      "canonical_bytes": 6548
+    },
+    {
+      "path": "experiments/results/2026-12-07/graph_corridor_candidates/replay.json",
+      "sha256_lf_for_text": "2c4bcd63fb8f26bc17864e112cc008d610ffb6dc425dfb76026a17d11c2f3935",
+      "canonical_bytes": 176
+    },
+    {
+      "path": "experiments/results/2026-12-07/graph_corridor_candidates/summary.json",
+      "sha256_lf_for_text": "c1ab084c40010b4d4a7dea204ee480f7f11d9ee95de6f0763c8272c3372c40ad",
+      "canonical_bytes": 8221
+    },
+    {
+      "path": "experiments/results/2026-12-07/wildroad_finetune/archive_manifest.json",
+      "sha256_lf_for_text": "0799988e4b861a28cbb295893947f277629f861ba4dea868d10b3466a5507d10",
+      "canonical_bytes": 848
+    },
+    {
+      "path": "experiments/results/2026-12-07/wildroad_finetune/archive_recovery.json",
+      "sha256_lf_for_text": "feb286f6a9c851a6822a124ea1fca7c8a0778d60e3c2bb8f99bf9eeb8eb78d76",
+      "canonical_bytes": 37906
+    },
+    {
+      "path": "experiments/results/2026-12-07/wildroad_finetune/code_provenance.json",
+      "sha256_lf_for_text": "60a34b02b6c5e443e4213ac44a199cf70c983d5f26a754a52d50ba4c8bd495f4",
+      "canonical_bytes": 526
+    },
+    {
+      "path": "experiments/results/2026-12-07/wildroad_finetune/driver_status.json",
+      "sha256_lf_for_text": "457657a996c67d0a7252dc9133f070d91a8e6724115aea8e41379e67c8885bdc",
+      "canonical_bytes": 181
+    },
+    {
+      "path": "experiments/results/2026-12-07/wildroad_finetune/failure.json",
+      "sha256_lf_for_text": "442363be19b23e23e4290c1466dc1cfbd19a78491c6d55cc33b11863c8dc94e2",
+      "canonical_bytes": 1161
+    },
+    {
+      "path": "experiments/results/2026-12-07/wildroad_finetune/initial_driver_failure.json",
+      "sha256_lf_for_text": "cbd4f2569e37f8a79ee075143d0aa7710f152aa75c33134a28272493c6c95b36",
+      "canonical_bytes": 319
+    },
+    {
+      "path": "experiments/results/2026-12-07/wildroad_finetune/learning_curve.jpg",
+      "sha256_lf_for_text": "5e715fbc8c0733e97d93b9c6da9bcb04c329806d4a735a3ba53c975831939f02",
+      "canonical_bytes": 74021
+    },
+    {
+      "path": "experiments/results/2026-12-07/wildroad_finetune/preparation.json",
+      "sha256_lf_for_text": "31f7e1f47af335d589dc619e68e8818aac1ac710570f5bb801e70d830324a1d4",
+      "canonical_bytes": 133161
+    },
+    {
+      "path": "experiments/results/2026-12-07/wildroad_finetune/progress.json",
+      "sha256_lf_for_text": "83c77371add7d9f582f3a59a18947791f0e4165e9b9802f01e57e3a808535a61",
+      "canonical_bytes": 9164
+    },
+    {
+      "path": "experiments/results/2026-12-07/wildroad_finetune/protocol.json",
+      "sha256_lf_for_text": "0c95324e51f428f4b687e6809a7c055952989b57c7b0fea8677f28ac5900079e",
+      "canonical_bytes": 969
+    },
+    {
+      "path": "experiments/results/2026-12-07/wildroad_finetune/source_roles.json",
+      "sha256_lf_for_text": "8f2e3b469609c2fa791a42248b33ebb564e20e644a2b46f26e74a90161ed6b98",
+      "canonical_bytes": 1470
+    },
+    {
+      "path": "experiments/results/2026-12-07/wildroad_finetune/summary.json",
+      "sha256_lf_for_text": "83c77371add7d9f582f3a59a18947791f0e4165e9b9802f01e57e3a808535a61",
+      "canonical_bytes": 9164
+    },
+    {
+      "path": "manuscripts/road_graph_reliability_draft.md",
+      "sha256_lf_for_text": "b829080150d9b9b724d59a4b34167271bd7de582566628166ab29d578dba4529",
+      "canonical_bytes": 19460
+    },
+    {
+      "path": "notes/14_domain_adaptation_and_label_tolerance.md",
+      "sha256_lf_for_text": "22348e30b68806d191021b35f455b7a7890da07e3ca80c428e4172960a4ced7b",
+      "canonical_bytes": 3874
+    },
+    {
+      "path": "notes/README.md",
+      "sha256_lf_for_text": "8642545ab075ccd0f521c0d35d01199c334913785481c1bcd108e4c88a492a81",
+      "canonical_bytes": 8402
+    },
+    {
+      "path": "skills/road-reliability-research/SKILL.md",
+      "sha256_lf_for_text": "442ac323364ee1eee9747235a83907755c8de29b31706a8ccf43edd3dfc9b524",
+      "canonical_bytes": 6449
+    }
+  ]
+}

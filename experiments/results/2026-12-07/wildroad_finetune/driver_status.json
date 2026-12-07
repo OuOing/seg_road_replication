@@ -1,0 +1,6 @@
+{
+  "phase": "finished_after_metadata_fix",
+  "completed_epochs": 6,
+  "model_parameters_unchanged": true,
+  "original_failure_retained": "runs/wildroad_domain_recovery_stage.log"
+}

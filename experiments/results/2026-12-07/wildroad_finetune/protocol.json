@@ -1,0 +1,30 @@
+{
+  "seed": 20261207,
+  "learning_rate": 5e-05,
+  "batch_size": 2,
+  "max_epochs": 6,
+  "patience": 3,
+  "training_threshold": 0.5,
+  "threshold_grid": [
+    0.3,
+    0.5,
+    0.7
+  ],
+  "maximum_seconds": 3600,
+  "initial_checkpoint_sha256": "852b8c9f73b162fab98247cd505d5a4df5cb682d55ea0a2d97a5c4ea1423c288",
+  "preparation_sha256": "a31793529ff452a1e3dba8b45a1095ed10e0bc2daf1f8b7b879a5babb1ff97d9",
+  "plan_sha256_lf": "d5dce1c1af32890fc54096b26a9f2a7ee37f7640cbe6c074788563ab2b413620",
+  "train_patches": 488,
+  "selection_patches": 72,
+  "source_role_counts": {
+    "backbone_fit": 61,
+    "backbone_select": 9,
+    "connection_fit": 14,
+    "connection_calibration": 11
+  },
+  "target": "Three-pixel PIL centerline band, not road surface or native turn truth",
+  "torch_version": "2.11.0+cu128",
+  "cuda_launch_blocking": "1",
+  "recovered_subset_only": true,
+  "recovery_amendment_sha256_lf": "fa169c537f021b2032107b180dee3a69fe36849128c164e8e221a808ce1c8064"
+}

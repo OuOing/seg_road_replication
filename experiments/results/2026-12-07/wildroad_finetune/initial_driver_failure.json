@@ -1,0 +1,5 @@
+{
+  "phase": "failed",
+  "elapsed_seconds": 251.21899999999732,
+  "error": "Command '['C:\\\\Users\\\\21373\\\\Documents\\\\Codex\\\\2026-08-16\\\\https-github-com-ouoing-seg-road\\\\seg_road_replication\\\\.venv\\\\Scripts\\\\python.exe', '-u', 'code/prepare_wildroad_training.py']' returned non-zero exit status 1."
+}
