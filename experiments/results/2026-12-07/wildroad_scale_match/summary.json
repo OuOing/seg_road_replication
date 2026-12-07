@@ -1,0 +1,90 @@
+{
+  "checkpoint_sha256": "852b8c9f73b162fab98247cd505d5a4df5cb682d55ea0a2d97a5c4ea1423c288",
+  "threshold": 0.7,
+  "native_context_side": 1667,
+  "input_side": 512,
+  "native_gsd_m": 0.3,
+  "training_input_gsd_m": 0.9765625,
+  "actual_matched_input_gsd_m": 0.9767578124999999,
+  "sources": [
+    {
+      "source": "data154",
+      "top_row": 1921,
+      "left_column": 3584,
+      "context_box_xyxy": [
+        3263,
+        1600,
+        4930,
+        3267
+      ],
+      "centerline_pixels": 896,
+      "covered_centerline_pixels": 0,
+      "predicted_skeleton_pixels": 0,
+      "supported_skeleton_pixels": 0,
+      "predicted_road_pixels": 0,
+      "evaluation_pixels": 1032256,
+      "centerline_coverage_at_4px": 0.0,
+      "skeleton_support_at_4px": null,
+      "predicted_positive_fraction": 0.0,
+      "previous_native_coverage": 0.0
+    },
+    {
+      "source": "data155",
+      "top_row": 1712,
+      "left_column": 3584,
+      "context_box_xyxy": [
+        3263,
+        1391,
+        4930,
+        3058
+      ],
+      "centerline_pixels": 193,
+      "covered_centerline_pixels": 193,
+      "predicted_skeleton_pixels": 189,
+      "supported_skeleton_pixels": 95,
+      "predicted_road_pixels": 4170,
+      "evaluation_pixels": 1032256,
+      "centerline_coverage_at_4px": 1.0,
+      "skeleton_support_at_4px": 0.5026455026455027,
+      "predicted_positive_fraction": 0.004039695579391159,
+      "previous_native_coverage": 1.0
+    },
+    {
+      "source": "data156",
+      "top_row": 1921,
+      "left_column": 3584,
+      "context_box_xyxy": [
+        3263,
+        1600,
+        4930,
+        3267
+      ],
+      "centerline_pixels": 2254,
+      "covered_centerline_pixels": 0,
+      "predicted_skeleton_pixels": 0,
+      "supported_skeleton_pixels": 0,
+      "predicted_road_pixels": 0,
+      "evaluation_pixels": 1032256,
+      "centerline_coverage_at_4px": 0.0,
+      "skeleton_support_at_4px": null,
+      "predicted_positive_fraction": 0.0,
+      "previous_native_coverage": 0.0
+    }
+  ],
+  "pooled_counts": {
+    "centerline_pixels": 3343,
+    "covered_centerline_pixels": 193,
+    "predicted_skeleton_pixels": 189,
+    "supported_skeleton_pixels": 95,
+    "predicted_road_pixels": 4170,
+    "evaluation_pixels": 3096768
+  },
+  "pooled_ratios": {
+    "centerline_coverage_at_4px": 0.057732575530960215,
+    "skeleton_support_at_4px": 0.5026455026455027,
+    "predicted_positive_fraction": 0.0013465651931303863
+  },
+  "plan_sha256_lf": "37467494b834817f16654f43927c672b02d5f9a7ed9fc5e99e4e869da7d9d1b3",
+  "scope": "Follow-up developmental diagnosis on same three ROIs; scale, context and interpolation change together; not independent generalization or calibration evidence",
+  "compute_seconds_before_plot": 1.5470000000000255
+}

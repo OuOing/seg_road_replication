@@ -1,0 +1,34 @@
+{
+  "tests_passed": 83,
+  "cpu_cache_replay": "All three source counts and ratios agree exactly",
+  "previous_pilot_summary_sha256_lf": "9ba4b97c20ed9ac1ed3d4d6d7e8a9f04cfc4228914dacfc2a3d370c08022b89a",
+  "script_sha256_lf": "d479cccb8f4720d2fcad4ae35a16bd2578729cf0716b9782c4018aaee079b010",
+  "author_repository_commit": "765c8786d756e0b63d5385e3ddcc44f05e1dfa5f",
+  "author_training_join_reference": "https://github.com/xiaofei-guan/MaGRoad/blob/765c8786d756e0b63d5385e3ddcc44f05e1dfa5f/datasets/wildroad.py#L445",
+  "published_checkpoint_downloaded": false,
+  "test_split_accessed": false,
+  "local_cache_hashes": [
+    {
+      "source": "data154",
+      "probability_sha256": "8b66ae35d3022c3e801195502ab66c25824e337ac4f209e2cb6c0ddc14bd4820"
+    },
+    {
+      "source": "data155",
+      "probability_sha256": "2f737c27b551bb6127ad3b8db139c8ad74abe1b8e5eb713a4500ff0b162079f6"
+    },
+    {
+      "source": "data156",
+      "probability_sha256": "7d4cd625c55a675692094d10b773f85e2eed5ca87c9d8a4f07322fb2d33e2483"
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "preview.jpg",
+      "sha256": "d826ab095797430a09736e108dd25352c89020f57072d9daba7ccbfa15339da3"
+    },
+    {
+      "path": "summary.json",
+      "sha256": "34903572bfb8d6de0fdf9c5fc295c2518f85eb3b825054e59632085df5b15607"
+    }
+  ]
+}

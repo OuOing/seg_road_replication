@@ -14,6 +14,8 @@
 
 2026-12-07 已完成[三个固定验证区域的冻结迁移诊断](experiments/2026-12-07_wildroad_pilot_results.md)：中心线覆盖不稳定，固定阈值下合并覆盖约 5.77%。这只是小规模定位诊断，不能代表整个数据集或置信度效果；目前不直接将该模型用于 WildRoad 风险校准，也没有调整阈值或启动新训练。
 
+后续[物理视野匹配与作者预处理核查](experiments/2026-12-07_preprocessing_and_scale_results.md)没有恢复这三个区域的中心线覆盖；同时发现作者训练加载器合并 train 与 val，使用发布权重前不能假定现有验证集独立。未据此开展倍率或阈值搜索。
+
 数据、权重和特征缓存位于本地 `data/`、`runs/`，不进入 Git。可核查的小型清单、参数、指标和源图编号保存在[全量结果目录](experiments/results/2026-12-05/full_1108)。历史续训依赖前阶段权重，全量新基线支持显式从头训练；单独克隆代码不会自动取得本地数据与权重。
 
 使用 Python 3.12 和 CUDA PyTorch 运行。已实际验证的包版本记录在结果目录的 `environment.json`，新机器需按自身 CUDA 和操作系统安装对应 PyTorch。主要研究依赖包括 numpy、pillow、scipy、scikit-image、scikit-learn、matplotlib、networkx、shapely 和 joblib。
