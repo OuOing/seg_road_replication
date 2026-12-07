@@ -1,5 +1,6 @@
 """Finite archive-wait, preparation and training driver; no network retries."""
 
+import argparse
 import json
 import os
 from pathlib import Path
@@ -9,6 +10,9 @@ import time
 
 
 def main():
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--allow-incomplete-archive',action='store_true')
+    args=parser.parse_args()
     output = Path('experiments/results/2026-12-07/wildroad_finetune')
     output.mkdir(parents=True,exist_ok=True)
     status_file = output/'driver_status.json'
@@ -33,7 +37,10 @@ def main():
             archive_manifest.write_text(json.dumps(record,indent=2),encoding='utf-8')
             (output/'archive_manifest.json').write_text(json.dumps(record,indent=2),encoding='utf-8')
         status('preparing')
-        subprocess.run([sys.executable,'-u','code/prepare_wildroad_training.py'],check=True,timeout=1200)
+        command=[sys.executable,'-u','code/prepare_wildroad_training.py']
+        if args.allow_incomplete_archive:
+            command.append('--allow-incomplete-archive')
+        subprocess.run(command,check=True,timeout=1200)
         status('training')
         env = os.environ.copy()
         env.update({'OMP_NUM_THREADS':'2','MKL_NUM_THREADS':'2','CUDA_LAUNCH_BLOCKING':'1'})

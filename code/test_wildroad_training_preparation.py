@@ -1,8 +1,14 @@
 import unittest
+from unittest.mock import patch
+import hashlib
+import io
+from pathlib import Path
+import tarfile
+import tempfile
 
 import numpy as np
 
-from prepare_wildroad_training import patch_origins,raster_band,scaled_shape,source_roles
+from prepare_wildroad_training import extract_archive,patch_origins,raster_band,scaled_shape,source_roles
 
 
 class WildRoadPreparationTests(unittest.TestCase):
@@ -29,3 +35,21 @@ class WildRoadPreparationTests(unittest.TestCase):
         self.assertTrue(all(0<=r<=shape[0]-512 and 0<=c<=shape[1]-512 for r,c in first))
         selection = patch_origins('source','backbone_select',graph,(8192,8192),shape)
         self.assertEqual(selection,patch_origins('source','backbone_select',{'nodes':[]},(8192,8192),shape))
+
+    def test_truncated_archive_requires_explicit_recovery_and_retains_only_complete_members(self):
+        buffer=io.BytesIO()
+        with tarfile.open(fileobj=buffer,mode='w:gz') as bundle:
+            for name,size in [('first.jpg',200),('last.jpg',50000)]:
+                info=tarfile.TarInfo(name)
+                info.size=size
+                bundle.addfile(info,io.BytesIO(np.random.default_rng(size).bytes(size)))
+        content=buffer.getvalue()[:len(buffer.getvalue())//2]
+        with tempfile.TemporaryDirectory() as directory:
+            root=Path(directory)
+            (root/'train.tar.gz').write_bytes(content)
+            with patch('prepare_wildroad_training.SIZE',len(content)),patch('prepare_wildroad_training.SHA256',hashlib.sha256(content).hexdigest()):
+                with self.assertRaises(EOFError):
+                    extract_archive(root)
+                _,result=extract_archive(root,allow_incomplete=True)
+        self.assertFalse(result['archive_stream_complete'])
+        self.assertEqual([r['name'] for r in result['complete_members']],['first.jpg'])

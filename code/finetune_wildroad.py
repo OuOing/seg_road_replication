@@ -76,6 +76,10 @@ def main():
                 'plan_sha256_lf':hashlib.sha256(Path('experiments/2026-12-07_wildroad_finetune_plan.md').read_bytes().replace(b'\r\n',b'\n')).hexdigest(),
                 'train_patches':len(fit),'selection_patches':len(select),'source_role_counts':data['role_counts'],
                 'target':data['target'],'torch_version':torch.__version__,'cuda_launch_blocking':os.environ.get('CUDA_LAUNCH_BLOCKING')}
+    protocol['recovered_subset_only']=data.get('recovered_subset_only',False)
+    if protocol['recovered_subset_only']:
+        amendment=Path('experiments/2026-12-07_wildroad_archive_recovery_amendment.md')
+        protocol['recovery_amendment_sha256_lf']=hashlib.sha256(amendment.read_bytes().replace(b'\r\n',b'\n')).hexdigest()
     (out/'protocol.json').write_text(json.dumps(protocol,indent=2),encoding='utf-8')
     train_deadline,final_deadline = started+3300,started+3600
     baseline = run_epoch(model,DeadlineLoader(val_loader,train_deadline),criterion,None,'cuda',False)

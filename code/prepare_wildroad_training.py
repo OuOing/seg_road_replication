@@ -1,5 +1,6 @@
 """Prepare source-separated, physically scaled centerline-band fine-tuning data."""
 
+import argparse
 import hashlib
 import json
 from pathlib import Path, PurePosixPath
@@ -61,7 +62,7 @@ def patch_origins(source, role, graph, original_hw, grid_hw, size=512):
     return origins
 
 
-def extract_archive(root):
+def extract_archive(root,allow_incomplete=False):
     archive = root/'train.tar.gz'
     with archive.open('rb') as stream:
         if archive.stat().st_size != SIZE or hashlib.file_digest(stream,'sha256').hexdigest() != SHA256:
@@ -69,36 +70,61 @@ def extract_archive(root):
     raw = root/'raw'
     raw.mkdir(exist_ok=True)
     names = set()
-    with tarfile.open(archive,'r:gz') as bundle:
-        for member in bundle:
-            path = PurePosixPath(member.name)
-            if path.is_absolute() or '..' in path.parts or '\\' in member.name or ':' in member.name:
-                raise ValueError('Unsafe archive path')
-            if member.issym() or member.islnk():
-                raise ValueError('Archive links are unsupported')
-            if not member.isfile() or path.suffix.lower() not in ('.jpg','.jpeg','.png','.pickle') or path.name.startswith('.'):
-                continue
-            if path.name in names or member.size > 80*1024**2 or len(names)>=1000:
-                raise ValueError('Unexpected archive member count, size or duplicate')
-            names.add(path.name)
-            destination = raw/path.name
-            if destination.exists() and destination.stat().st_size == member.size:
-                continue
-            with bundle.extractfile(member) as source,destination.with_suffix(destination.suffix+'.part').open('wb') as target:
-                shutil.copyfileobj(source,target)
-            destination.with_suffix(destination.suffix+'.part').replace(destination)
-    return raw
+    complete_members = []
+    error = None
+    try:
+        with tarfile.open(archive,'r:gz') as bundle:
+            for member in bundle:
+                path = PurePosixPath(member.name)
+                if path.is_absolute() or '..' in path.parts or '\\' in member.name or ':' in member.name:
+                    raise ValueError('Unsafe archive path')
+                if member.issym() or member.islnk():
+                    raise ValueError('Archive links are unsupported')
+                if not member.isfile() or path.suffix.lower() not in ('.jpg','.jpeg','.png','.pickle') or path.name.startswith('.'):
+                    continue
+                if path.name in names or member.size > 80*1024**2 or len(names)>=1000:
+                    raise ValueError('Unexpected archive member count, size or duplicate')
+                names.add(path.name)
+                destination = raw/path.name
+                # Read every complete member again, checking any retained copy
+                # against the pinned decompression stream before reusing it.
+                digest = hashlib.sha256()
+                temporary = destination.with_suffix(destination.suffix+'.part')
+                with bundle.extractfile(member) as source,temporary.open('wb') as target:
+                    while block:=source.read(2**20):
+                        digest.update(block)
+                        target.write(block)
+                if temporary.stat().st_size != member.size:
+                    raise ValueError('Member shorter than its tar header')
+                temporary.replace(destination)
+                complete_members.append({'name':path.name,'bytes':member.size,'sha256':digest.hexdigest()})
+    except EOFError as exc:
+        if not allow_incomplete:
+            raise
+        error = str(exc)
+    return raw,{'archive_stream_complete':error is None,'recovery_explicitly_enabled':allow_incomplete,
+                'error':error,'complete_members':complete_members}
 
 
 def main():
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--allow-incomplete-archive',action='store_true',help='Use only complete paired members before EOF; see amendment')
+    args=parser.parse_args()
     root = Path('data/wildroad_train')
     output = Path('experiments/results/2026-12-07/wildroad_finetune')
     output.mkdir(parents=True,exist_ok=True)
     if (root/'prepared.json').exists():
         raise FileExistsError('Prepared data already exists; inspect before overwriting')
-    raw = extract_archive(root)
-    images = {p.stem:p for p in raw.iterdir() if p.suffix.lower() in ('.jpg','.jpeg','.png')}
-    graphs = {p.stem:p for p in raw.glob('*.pickle')}
+    raw,recovery = extract_archive(root,args.allow_incomplete_archive)
+    allowed={m['name'] for m in recovery['complete_members']}
+    images = {p.stem:p for p in raw.iterdir() if p.name in allowed and p.suffix.lower() in ('.jpg','.jpeg','.png')}
+    graphs = {p.stem:p for p in raw.glob('*.pickle') if p.name in allowed}
+    recovery.update({'unpaired_images':sorted(set(images)-set(graphs)),'unpaired_graphs':sorted(set(graphs)-set(images))})
+    (output/'archive_recovery.json').write_text(json.dumps(recovery,indent=2),encoding='utf-8')
+    if args.allow_incomplete_archive:
+        retained=set(images)&set(graphs)
+        images={s:p for s,p in images.items() if s in retained}
+        graphs={s:p for s,p in graphs.items() if s in retained}
     if set(images) != set(graphs) or len(images)<50:
         raise ValueError('Need at least fifty matched training sources')
     existing = json.loads(Path('data/wildroad_validation/manifest.json').read_text())
@@ -119,6 +145,7 @@ def main():
         (converted/(source+'.json')).write_text(json.dumps(graph),encoding='utf-8')
         role = role_by_source[source]
         with Image.open(images[source]) as image:
+            image.load()
             width,height = image.size
             grid_hw = scaled_shape(height,width)
             record = {'source':source,'role':role,'width':width,'height':height,'grid_hw':grid_hw,
@@ -142,6 +169,8 @@ def main():
     for role in ('backbone_fit','backbone_select'):
         (root/'splits'/(role+'.txt')).write_text('\n'.join(p['stem'] for p in patches if p['role']==role)+'\n',encoding='utf-8')
     manifest = {'revision':REVISION,'archive_sha256':SHA256,'archive_bytes':SIZE,'source_count':len(images),
+                'archive_stream_complete':recovery['archive_stream_complete'],'recovered_subset_only':not recovery['archive_stream_complete'],
+                'recovery_mode':args.allow_incomplete_archive,
                 'role_counts':{r:len(s) for r,s in roles.items()},'patch_counts':{r:sum(p['role']==r for p in patches) for r in roles},
                 'target':'Three-pixel PIL centerline band, not road surface or native turn truth',
                 'target_gsd':500/512,'sources':records,'patches':patches,'complete':True}
