@@ -1,0 +1,196 @@
+{
+  "scope": "Three previously viewed development sources; paired fixed initial/adapted graph models",
+  "records": [
+    {
+      "source": "data154",
+      "condition": "initial",
+      "original_hw": [
+        4867,
+        8192
+      ],
+      "model_hw": [
+        1495,
+        2517
+      ],
+      "actual_gsd_yx": [
+        0.9766555183946488,
+        0.9764004767580453
+      ],
+      "nodes": 18,
+      "edges": 16,
+      "directed_queries": 80,
+      "covered_pixels": 3265763,
+      "all_model_pixels": 3762915,
+      "covered_rectangle_meters": [
+        62.505953177257524,
+        62.4896305125149,
+        1397.5940468227425,
+        2395.110369487485
+      ],
+      "seconds": 20.468000000000757,
+      "cache_sha256": "86461c68064f6c4ed47ce678da13d856053cf0d2d8f7b0cfc3412575091d9ebc",
+      "image_sha256": "b68c5ec56270e77d8847992bcbf3d5c37afed0b1cf322f56297169a8ff0659a9"
+    },
+    {
+      "source": "data154",
+      "condition": "adapted",
+      "original_hw": [
+        4867,
+        8192
+      ],
+      "model_hw": [
+        1495,
+        2517
+      ],
+      "actual_gsd_yx": [
+        0.9766555183946488,
+        0.9764004767580453
+      ],
+      "nodes": 210,
+      "edges": 184,
+      "directed_queries": 930,
+      "covered_pixels": 3265763,
+      "all_model_pixels": 3762915,
+      "covered_rectangle_meters": [
+        62.505953177257524,
+        62.4896305125149,
+        1397.5940468227425,
+        2395.110369487485
+      ],
+      "seconds": 20.843999999997322,
+      "cache_sha256": "01b320feaa53f660fce17573af60cfd119ef77d0e9fcbf8e7792c826a6ddbec0",
+      "image_sha256": "b68c5ec56270e77d8847992bcbf3d5c37afed0b1cf322f56297169a8ff0659a9"
+    },
+    {
+      "source": "data155",
+      "condition": "initial",
+      "original_hw": [
+        4448,
+        8192
+      ],
+      "model_hw": [
+        1366,
+        2517
+      ],
+      "actual_gsd_yx": [
+        0.9768667642752561,
+        0.9764004767580453
+      ],
+      "nodes": 4,
+      "edges": 2,
+      "directed_queries": 4,
+      "covered_pixels": 2957582,
+      "all_model_pixels": 3438222,
+      "covered_rectangle_meters": [
+        62.51947291361639,
+        62.4896305125149,
+        1271.8805270863834,
+        2395.110369487485
+      ],
+      "seconds": 19.093999999997322,
+      "cache_sha256": "191488886a620d0aaea9ed02f18e6f681cdd1de712ab008555e4f27d5a92176b",
+      "image_sha256": "9a09c76f45f6b35240fbd845f32da625d836f9deb1994670d0a4e0380d82f3b0"
+    },
+    {
+      "source": "data155",
+      "condition": "adapted",
+      "original_hw": [
+        4448,
+        8192
+      ],
+      "model_hw": [
+        1366,
+        2517
+      ],
+      "actual_gsd_yx": [
+        0.9768667642752561,
+        0.9764004767580453
+      ],
+      "nodes": 177,
+      "edges": 160,
+      "directed_queries": 800,
+      "covered_pixels": 2957582,
+      "all_model_pixels": 3438222,
+      "covered_rectangle_meters": [
+        62.51947291361639,
+        62.4896305125149,
+        1271.8805270863834,
+        2395.110369487485
+      ],
+      "seconds": 20.5,
+      "cache_sha256": "02ff9f88f9d02cbcdef15b609c199cf46a2de9bededea009b09e95936fef87d0",
+      "image_sha256": "9a09c76f45f6b35240fbd845f32da625d836f9deb1994670d0a4e0380d82f3b0"
+    },
+    {
+      "source": "data156",
+      "condition": "initial",
+      "original_hw": [
+        4867,
+        8192
+      ],
+      "model_hw": [
+        1495,
+        2517
+      ],
+      "actual_gsd_yx": [
+        0.9766555183946488,
+        0.9764004767580453
+      ],
+      "nodes": 104,
+      "edges": 91,
+      "directed_queries": 446,
+      "covered_pixels": 3265763,
+      "all_model_pixels": 3762915,
+      "covered_rectangle_meters": [
+        62.505953177257524,
+        62.4896305125149,
+        1397.5940468227425,
+        2395.110369487485
+      ],
+      "seconds": 20.43800000000192,
+      "cache_sha256": "dbb754530c41d1e189e92d2307be77b3dc349afb44a1f2fa42530ddf66123b30",
+      "image_sha256": "eb9626f3f66dae183d7e6770ddee043ea8817f6ee09f21f1f71913f0b645b45a"
+    },
+    {
+      "source": "data156",
+      "condition": "adapted",
+      "original_hw": [
+        4867,
+        8192
+      ],
+      "model_hw": [
+        1495,
+        2517
+      ],
+      "actual_gsd_yx": [
+        0.9766555183946488,
+        0.9764004767580453
+      ],
+      "nodes": 607,
+      "edges": 573,
+      "directed_queries": 3232,
+      "covered_pixels": 3265763,
+      "all_model_pixels": 3762915,
+      "covered_rectangle_meters": [
+        62.505953177257524,
+        62.4896305125149,
+        1397.5940468227425,
+        2395.110369487485
+      ],
+      "seconds": 22.56300000000192,
+      "cache_sha256": "e861187400d55b90a21616f3f680a325fe3d00b46e1cdd7859b7d5d50ee1f3e1",
+      "image_sha256": "eb9626f3f66dae183d7e6770ddee043ea8817f6ee09f21f1f71913f0b645b45a"
+    }
+  ],
+  "adapted_checkpoint_sha256": "4967d7b7a05463f0bbe4273af2c3403258c882aa31be21d9ff78385dfc6f61b9",
+  "initial_checkpoint_sha256": "f1369a067d3cf3126324457fb80e499a74ea126dc23df94eef502e7c1fe51445",
+  "batch_size": 1,
+  "patches_per_axis": 16,
+  "margin_px": 64,
+  "thresholds": {
+    "road": 0.364,
+    "keypoint": 0.248,
+    "edge": 0.5
+  },
+  "wall_seconds": 128.43799999999464
+}

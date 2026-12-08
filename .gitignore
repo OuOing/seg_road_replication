@@ -7,3 +7,7 @@ runs/
 
 # Local papers / reference material
 docs/*.pdf
+
+# Local intermediate progress; completed research summaries are versioned.
+experiments/results/**/progress.json
+experiments/results/**/*_progress.json

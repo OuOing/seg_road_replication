@@ -1,5 +1,7 @@
 # 道路提取复现与连接可靠性研究
 
+最新完成 [SAM-Road 域内训练](experiments/2026-12-08_samroad_domain_training_results.md)与[实际图配对评价](experiments/2026-12-08_samroad_domain_graph_results.md)：61/9 源图、冻结编码器四轮，选择中心线带 IoU 0.1309→0.3317；三个固定开发图 TOPO-F1 从 0.0394/0/0.0470 到 0.4642/0.1940/0.3854。长距离和指标方向仍有明显限制，不宣称安全修复成功。跨分量[组合检查](experiments/2026-12-08_repair_set_interaction_results.md)未发现假设的相互作用，负结果保留。152 项测试通过。
+
 2026-12-08 继续完成两项：[全匹配距离与定位敏感性](experiments/2026-12-08_all_matched_distance_results.md)在相同 280 条加边下，将检出非零额外损害的源图由抽样 6 图扩大到全匹配 12 图；计入固定端点定位成本后为 9 图，仍不能当作整图风险保证。[SAM-Road 第二模型复现](experiments/2026-12-08_samroad_results.md)已校验作者权重并完成三幅 Global-Scale 全图推理与指标控制，当前迁移漏路严重，两图 APLS 自比未过门槛，未报告不完整均值。147 项测试通过。
 
 最新[全匹配跨分量损害检查](experiments/2026-12-08_component_damage_results.md)已完成：相同十四图、相同加边下，128 点抽样发现的 24 对新增错误可达，在 7798 个已匹配真值节点总体中为 470 对。这是检查覆盖增加，不是模型改善。三图没有该错误类型的有效分母；仍需检查分量内捷径、未匹配输出和基线已有错误。136 项测试通过。

@@ -87,7 +87,15 @@ def query_pairs(points,config):
     return np.stack([sources,targets],axis=-1),valid
 
 
-def author_full_inferencer(root,device='cuda',capture=None):
+def rectangular_patch_info(image_index,shape_hw,sample_margin,patch_size,patches_per_edge):
+    height,width=shape_hw
+    if min(height,width)<patch_size+2*sample_margin:raise ValueError('Image too small for declared margin and window')
+    xs=[round(x) for x in np.linspace(sample_margin,width-patch_size-sample_margin,patches_per_edge)]
+    ys=[round(y) for y in np.linspace(sample_margin,height-patch_size-sample_margin,patches_per_edge)]
+    return [(image_index,(x,y),(x+patch_size,y+patch_size)) for x in xs for y in ys]
+
+
+def author_full_inferencer(root,device='cuda',capture=None,shape_hw=None):
     """Load original full-image function, optionally inserting output captures."""
     root=Path(root)
     try:
@@ -99,6 +107,8 @@ def author_full_inferencer(root,device='cuda',capture=None):
                    args=SimpleNamespace(device=device),
                    graph_extraction=SimpleNamespace(extract_graph_points=lambda a,b,c:extract_author_points(root,a,b,c)))
     author_definitions(root/'dataset.py',{'get_patch_info_one_img'},namespace)
+    if shape_hw is not None:
+        namespace['get_patch_info_one_img']=lambda image_index,image_size,margin,patch,number:rectangular_patch_info(image_index,shape_hw,margin,patch,number)
     tree=ast.parse((root/'inferencer.py').read_text(encoding='utf-8'))
     names={'crop_img_patch','get_batch_img_patches','infer_one_img'}
     functions=[n for n in tree.body if isinstance(n,ast.FunctionDef) and n.name in names]

@@ -1,0 +1,14 @@
+{
+  "hash_convention": "SHA256; UTF8 text normalized to LF",
+  "artifacts": {
+    "experiments/results/2026-12-08/samroad_domain_decoder/dependencies.json": "a674abc30323f0b6c1fab3955d43c1a1512c96b438d721f9184977ad48214e8a",
+    "experiments/results/2026-12-08/samroad_domain_decoder/embeddings.json": "fcaa81c89e8a6d91dcdda2b01454665aedf7803a0d56a02e4a0ce237fc5464fb",
+    "experiments/results/2026-12-08/samroad_domain_decoder/learning.jpg": "5c454e18f6d4743e67dfd6d772f4b8ee998c5e567603c1b13a6d1393b0fd4755",
+    "experiments/results/2026-12-08/samroad_domain_decoder/protocol.json": "8f37926cdb9589fe6fb444214b41b104621b83770bc64bba9390a22287621c79",
+    "experiments/results/2026-12-08/samroad_domain_decoder/smoke.json": "2062d310ff9e596f545c41deaa193c0516471715597e3ac6c05ead2f83927921",
+    "experiments/results/2026-12-08/samroad_domain_decoder/summary.json": "356d77fd7db1023abcd90d734e10a82e1b0f2b4e03464a7c084fb06a7c45aa50",
+    "experiments/results/2026-12-08/samroad_domain_graphs/inference.json": "aa8bcdabfed256e80567bd6284cfcabb1473b03b5d9e3b0d164e1b3e25480904",
+    "experiments/results/2026-12-08/samroad_domain_graphs/metrics.json": "820dae2921d5db01433ef2f56712ac000b1cb37d6c54df32eaa7ef0c9affba04",
+    "experiments/results/2026-12-08/samroad_domain_graphs/paired_graphs.jpg": "0495f46ab2fa1536f5f29faae72fe031b09f666a3c3cf93c996aec043d82540c"
+  }
+}

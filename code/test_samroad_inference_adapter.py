@@ -5,10 +5,20 @@ from types import SimpleNamespace
 import numpy as np
 import torch
 
-from samroad_inference_adapter import query_pairs,author_full_inferencer
+from samroad_inference_adapter import query_pairs,author_full_inferencer,rectangular_patch_info,author_definitions
 
 
 class SamroadQueryTests(unittest.TestCase):
+    @unittest.skipUnless(Path('runs/vendor/sam_road/dataset.py').exists(),'Pinned author source not installed')
+    def test_rectangular_window_grid_matches_author_on_square_and_covers_width(self):
+        namespace={'np':np}
+        author_definitions(Path('runs/vendor/sam_road/dataset.py'),{'get_patch_info_one_img'},namespace)
+        expected=namespace['get_patch_info_one_img'](0,2048,64,512,16)
+        self.assertEqual(rectangular_patch_info(0,(2048,2048),64,512,16),expected)
+        rectangles=rectangular_patch_info(0,(1024,2048),64,512,16)
+        self.assertEqual(len(rectangles),256)
+        self.assertEqual(max(p[2][0] for p in rectangles),1984)
+        self.assertEqual(max(p[2][1] for p in rectangles),960)
     def test_empty_queries_keep_declared_shapes(self):
         pairs,valid=query_pairs(np.empty((0,2)),SimpleNamespace(MAX_NEIGHBOR_QUERIES=16,NEIGHBOR_RADIUS=64))
         self.assertEqual(pairs.shape,(0,16,2))

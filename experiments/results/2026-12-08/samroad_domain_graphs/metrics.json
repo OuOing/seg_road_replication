@@ -1,0 +1,232 @@
+{
+  "scope": "Paired initial/adapted graph metrics on previously viewed development sources; no repair/calibration",
+  "records": [
+    {
+      "source": "data154",
+      "clipped_gt_nodes": 345,
+      "clipped_gt_edges": 344,
+      "conditions": {
+        "initial": {
+          "apls": {
+            "returncode": 0,
+            "error": null,
+            "seconds": 0.10900000000401633,
+            "value": {
+              "directional": [
+                0.000702,
+                0.996128
+              ],
+              "mean": 0.498415
+            }
+          },
+          "topo": {
+            "returncode": 0,
+            "error": null,
+            "seconds": 1.0939999999973224,
+            "value": {
+              "precision": 1.0,
+              "recall": 0.020117962217470146,
+              "f1": 0.03944242325414788
+            }
+          }
+        },
+        "adapted": {
+          "apls": {
+            "returncode": 0,
+            "error": null,
+            "seconds": 0.1569999999992433,
+            "value": {
+              "directional": [
+                0.036586,
+                0.119626
+              ],
+              "mean": 0.078106
+            }
+          },
+          "topo": {
+            "returncode": 0,
+            "error": null,
+            "seconds": 1.2029999999940628,
+            "value": {
+              "precision": 0.9611504391356043,
+              "recall": 0.30597575419746625,
+              "f1": 0.464182229140361
+            }
+          }
+        }
+      },
+      "identity_apls": {
+        "returncode": 0,
+        "error": null,
+        "seconds": 0.7339999999967404,
+        "value": {
+          "directional": [
+            1.0,
+            1.0
+          ],
+          "mean": 1.0
+        }
+      },
+      "identity_topo": {
+        "returncode": 0,
+        "error": null,
+        "seconds": 1.4680000000007567,
+        "value": {
+          "precision": 0.9998393574297189,
+          "recall": 0.9984703992805881,
+          "f1": 0.9991544094472657
+        }
+      }
+    },
+    {
+      "source": "data155",
+      "clipped_gt_nodes": 531,
+      "clipped_gt_edges": 534,
+      "conditions": {
+        "initial": {
+          "apls": {
+            "returncode": 0,
+            "error": "No finite parseable metric",
+            "seconds": 0.11000000000058208,
+            "value": null
+          },
+          "topo": {
+            "returncode": 0,
+            "error": null,
+            "seconds": 1.1089999999967404,
+            "value": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            }
+          }
+        },
+        "adapted": {
+          "apls": {
+            "returncode": 0,
+            "error": null,
+            "seconds": 0.17199999999866122,
+            "value": {
+              "directional": [
+                0.013093,
+                0.321172
+              ],
+              "mean": 0.167133
+            }
+          },
+          "topo": {
+            "returncode": 0,
+            "error": null,
+            "seconds": 1.235000000000582,
+            "value": {
+              "precision": 0.9387736099044454,
+              "recall": 0.10815410026295987,
+              "f1": 0.19396222708364652
+            }
+          }
+        }
+      },
+      "identity_apls": {
+        "returncode": 0,
+        "error": null,
+        "seconds": 0.7649999999994179,
+        "value": {
+          "directional": [
+            0.99997,
+            0.999969
+          ],
+          "mean": 0.99997
+        }
+      },
+      "identity_topo": {
+        "returncode": 0,
+        "error": null,
+        "seconds": 1.8130000000019209,
+        "value": {
+          "precision": 0.9994389836159996,
+          "recall": 0.9993410212335545,
+          "f1": 0.9993900000241556
+        }
+      }
+    },
+    {
+      "source": "data156",
+      "clipped_gt_nodes": 1120,
+      "clipped_gt_edges": 1118,
+      "conditions": {
+        "initial": {
+          "apls": {
+            "returncode": 0,
+            "error": null,
+            "seconds": 0.31300000000192085,
+            "value": {
+              "directional": [
+                0.001226,
+                0.977576
+              ],
+              "mean": 0.489401
+            }
+          },
+          "topo": {
+            "returncode": 0,
+            "error": null,
+            "seconds": 1.1720000000059372,
+            "value": {
+              "precision": 0.9767243692968332,
+              "recall": 0.02409591027735681,
+              "f1": 0.04703154651961621
+            }
+          }
+        },
+        "adapted": {
+          "apls": {
+            "returncode": 0,
+            "error": null,
+            "seconds": 0.9680000000007567,
+            "value": {
+              "directional": [
+                0.07099,
+                0.81675
+              ],
+              "mean": 0.44387
+            }
+          },
+          "topo": {
+            "returncode": 0,
+            "error": null,
+            "seconds": 1.7029999999940628,
+            "value": {
+              "precision": 0.9183494836097099,
+              "recall": 0.24385656497853844,
+              "f1": 0.3853801153330925
+            }
+          }
+        }
+      },
+      "identity_apls": {
+        "returncode": 0,
+        "error": null,
+        "seconds": 5.2189999999973224,
+        "value": {
+          "directional": [
+            1.0,
+            1.0
+          ],
+          "mean": 1.0
+        }
+      },
+      "identity_topo": {
+        "returncode": 0,
+        "error": null,
+        "seconds": 2.562999999994645,
+        "value": {
+          "precision": 0.9998535770029,
+          "recall": 0.9990346094140384,
+          "f1": 0.9994439254382267
+        }
+      }
+    }
+  ],
+  "apls_binary_sha256": "5a725ebe26094987b8932771f58887f29e5dcc7d25ff53cefcdb287f01e54711",
+  "wall_seconds": 22.218999999997322
+}
