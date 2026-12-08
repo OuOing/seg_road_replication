@@ -1,0 +1,361 @@
+{
+  "scope": "Fourteen connection-fit sources only; frozen predictions, no calibration/development labels",
+  "planned_sources": 14,
+  "processed_sources": 14,
+  "records": [
+    {
+      "source": "data110",
+      "role": "connection_fit",
+      "original_hw": [
+        4448,
+        8192
+      ],
+      "model_hw": [
+        1366,
+        2517
+      ],
+      "actual_gsd_yx": [
+        0.9768667642752561,
+        0.9764004767580453
+      ],
+      "nodes": 419,
+      "edges": 403,
+      "directed_queries": 2208,
+      "covered_pixels": 2957582,
+      "all_model_pixels": 3438222,
+      "cache_bytes": 22164394,
+      "seconds": 27.531999999999243,
+      "cache_sha256": "c1374c7ba889355476175fffb9f757670904119c5b386e355145d02730e1dad0",
+      "image_sha256": "a14715f9e3811171d2149c6d6b4241dab29a9a7ed3472e8fa786f504acf3fd9e"
+    },
+    {
+      "source": "data128",
+      "role": "connection_fit",
+      "original_hw": [
+        4389,
+        8192
+      ],
+      "model_hw": [
+        1348,
+        2517
+      ],
+      "actual_gsd_yx": [
+        0.9767804154302671,
+        0.9764004767580453
+      ],
+      "nodes": 233,
+      "edges": 202,
+      "directed_queries": 1174,
+      "covered_pixels": 2914580,
+      "all_model_pixels": 3392916,
+      "cache_bytes": 21770313,
+      "seconds": 21.281000000002678,
+      "cache_sha256": "5f34887217d06d14cd6db1036348b560ebe16bf1b1309ad6bf9087a55cf2a404",
+      "image_sha256": "633a06895de1fc925397bc510d48e7bd0141d09e6cc062ce7d977f584bf9448a"
+    },
+    {
+      "source": "data132",
+      "role": "connection_fit",
+      "original_hw": [
+        4389,
+        8192
+      ],
+      "model_hw": [
+        1348,
+        2517
+      ],
+      "actual_gsd_yx": [
+        0.9767804154302671,
+        0.9764004767580453
+      ],
+      "nodes": 86,
+      "edges": 65,
+      "directed_queries": 298,
+      "covered_pixels": 2914580,
+      "all_model_pixels": 3392916,
+      "cache_bytes": 21827578,
+      "seconds": 20.29699999999866,
+      "cache_sha256": "ed9c72dd05f4e35ccd0edfc8786c53bed926938cee4f490b8f0bfad119afacda",
+      "image_sha256": "7b0bcbb4c68a0d8f77a46aaf71af6484ba079cf3626fdf2fb8b50fbeef367806"
+    },
+    {
+      "source": "data153",
+      "role": "connection_fit",
+      "original_hw": [
+        4389,
+        8192
+      ],
+      "model_hw": [
+        1348,
+        2517
+      ],
+      "actual_gsd_yx": [
+        0.9767804154302671,
+        0.9764004767580453
+      ],
+      "nodes": 307,
+      "edges": 294,
+      "directed_queries": 1638,
+      "covered_pixels": 2914580,
+      "all_model_pixels": 3392916,
+      "cache_bytes": 21860677,
+      "seconds": 21.718999999997322,
+      "cache_sha256": "a6f90f70ba5f6e37e6a74b5c1849b0fb3bc96253a2057a4dab1befa1fcece340",
+      "image_sha256": "07fa1bf5288a44b17d0656583c400dc43771779348cf9268e033ea896dcbb2c5"
+    },
+    {
+      "source": "data30",
+      "role": "connection_fit",
+      "original_hw": [
+        4867,
+        8192
+      ],
+      "model_hw": [
+        1495,
+        2517
+      ],
+      "actual_gsd_yx": [
+        0.9766555183946488,
+        0.9764004767580453
+      ],
+      "nodes": 217,
+      "edges": 200,
+      "directed_queries": 934,
+      "covered_pixels": 3265763,
+      "all_model_pixels": 3762915,
+      "cache_bytes": 24384851,
+      "seconds": 20.735000000000582,
+      "cache_sha256": "0416a26f29a6c609de0723b99e318b3bf2283bbe1b32aa3cf4ff81c1ae1a4c79",
+      "image_sha256": "2121081bd88b6d3b85d8e46e1e7e3884e6ad470d3a7a10d1173c5e84ad332886"
+    },
+    {
+      "source": "data42",
+      "role": "connection_fit",
+      "original_hw": [
+        4160,
+        8192
+      ],
+      "model_hw": [
+        1278,
+        2517
+      ],
+      "actual_gsd_yx": [
+        0.9765258215962441,
+        0.9764004767580453
+      ],
+      "nodes": 294,
+      "edges": 272,
+      "directed_queries": 1636,
+      "covered_pixels": 2747350,
+      "all_model_pixels": 3216726,
+      "cache_bytes": 20504524,
+      "seconds": 21.437000000005355,
+      "cache_sha256": "3cd8175dc01a6b2fe344ffd7c9612eacccdb2b78311ce14f8c2bd0cdd69418f7",
+      "image_sha256": "c3b41ff0bb1ef617cf3ba71fc0a33709675542774ad09ae5c7d89cf1029011e3"
+    },
+    {
+      "source": "data43",
+      "role": "connection_fit",
+      "original_hw": [
+        4160,
+        8192
+      ],
+      "model_hw": [
+        1278,
+        2517
+      ],
+      "actual_gsd_yx": [
+        0.9765258215962441,
+        0.9764004767580453
+      ],
+      "nodes": 659,
+      "edges": 608,
+      "directed_queries": 3880,
+      "covered_pixels": 2747350,
+      "all_model_pixels": 3216726,
+      "cache_bytes": 20695195,
+      "seconds": 24.45300000000134,
+      "cache_sha256": "741c8fd70bdd1651bc429e5e41e2846c23ebea5593d331e558f8434b5f868e0d",
+      "image_sha256": "614848b7ad2407766133845f1bf930badaa034d11f030ea7c2a9f7b2bf54553c"
+    },
+    {
+      "source": "data54",
+      "role": "connection_fit",
+      "original_hw": [
+        4867,
+        8192
+      ],
+      "model_hw": [
+        1495,
+        2517
+      ],
+      "actual_gsd_yx": [
+        0.9766555183946488,
+        0.9764004767580453
+      ],
+      "nodes": 337,
+      "edges": 297,
+      "directed_queries": 1498,
+      "covered_pixels": 3265763,
+      "all_model_pixels": 3762915,
+      "cache_bytes": 24485490,
+      "seconds": 21.343999999997322,
+      "cache_sha256": "fd24fd403d56334e857b57ea0e0b689c36d57c5f25cc6c9184334d4fed3a9642",
+      "image_sha256": "b789a91ccca1a221b9e5ede2294171c98788a62fc1f482157230904cf66ff1fa"
+    },
+    {
+      "source": "data57",
+      "role": "connection_fit",
+      "original_hw": [
+        4160,
+        8192
+      ],
+      "model_hw": [
+        1278,
+        2517
+      ],
+      "actual_gsd_yx": [
+        0.9765258215962441,
+        0.9764004767580453
+      ],
+      "nodes": 648,
+      "edges": 601,
+      "directed_queries": 5265,
+      "covered_pixels": 2747350,
+      "all_model_pixels": 3216726,
+      "cache_bytes": 20663564,
+      "seconds": 22.765999999995984,
+      "cache_sha256": "498c909decdbf8d4490bb0ce261da9405e845c2467ab7f8f53f295e7a3f592ca",
+      "image_sha256": "a432ad78713cf6543937df91a101ce0b559428631ea668a9a2d7cab9ecefdeb3"
+    },
+    {
+      "source": "data63",
+      "role": "connection_fit",
+      "original_hw": [
+        4160,
+        8192
+      ],
+      "model_hw": [
+        1278,
+        2517
+      ],
+      "actual_gsd_yx": [
+        0.9765258215962441,
+        0.9764004767580453
+      ],
+      "nodes": 355,
+      "edges": 344,
+      "directed_queries": 1932,
+      "covered_pixels": 2747350,
+      "all_model_pixels": 3216726,
+      "cache_bytes": 20633430,
+      "seconds": 21.218999999997322,
+      "cache_sha256": "6153ef4ac0691201b5fe67c58587e956f8e104864f2c065d823526053ae91ecf",
+      "image_sha256": "27cc2fcf13f27514ce2df5a6e26ee5b5e2bf5cb296fceac82a2df00812e1aaa3"
+    },
+    {
+      "source": "data74",
+      "role": "connection_fit",
+      "original_hw": [
+        4867,
+        8192
+      ],
+      "model_hw": [
+        1495,
+        2517
+      ],
+      "actual_gsd_yx": [
+        0.9766555183946488,
+        0.9764004767580453
+      ],
+      "nodes": 672,
+      "edges": 669,
+      "directed_queries": 5647,
+      "covered_pixels": 3265763,
+      "all_model_pixels": 3762915,
+      "cache_bytes": 24567266,
+      "seconds": 23.906999999999243,
+      "cache_sha256": "8eaa00c6d6d8151a7ef36448f9a6b3a9b1b96c432256f07afea85b7cb2687ffe",
+      "image_sha256": "071d9f6c1bd4250aa4570ed92274ec5ab56a94d70ad9b797d6152e536dcd80f0"
+    },
+    {
+      "source": "data81",
+      "role": "connection_fit",
+      "original_hw": [
+        4867,
+        8192
+      ],
+      "model_hw": [
+        1495,
+        2517
+      ],
+      "actual_gsd_yx": [
+        0.9766555183946488,
+        0.9764004767580453
+      ],
+      "nodes": 377,
+      "edges": 378,
+      "directed_queries": 2142,
+      "covered_pixels": 3265763,
+      "all_model_pixels": 3762915,
+      "cache_bytes": 24488605,
+      "seconds": 22.327999999994063,
+      "cache_sha256": "8e1c5e690ba1b4471950a4393b4e6d96d692e2698b9cf054d9572ee40bce4d3b",
+      "image_sha256": "e25097335940b588e2e42fedbba53ed8acf1a8b108ed05779f59b8cb6ab5177e"
+    },
+    {
+      "source": "data84",
+      "role": "connection_fit",
+      "original_hw": [
+        4867,
+        8192
+      ],
+      "model_hw": [
+        1495,
+        2517
+      ],
+      "actual_gsd_yx": [
+        0.9766555183946488,
+        0.9764004767580453
+      ],
+      "nodes": 694,
+      "edges": 684,
+      "directed_queries": 5966,
+      "covered_pixels": 3265763,
+      "all_model_pixels": 3762915,
+      "cache_bytes": 24567663,
+      "seconds": 22.593999999997322,
+      "cache_sha256": "4dec652d57c6cef6198229902865fcd79187875792c9d79412560222f3630ea1",
+      "image_sha256": "798c0ca6e89311ad272ce50523673c7e410fd7da7640a9cc168a425c4b07984a"
+    },
+    {
+      "source": "data95",
+      "role": "connection_fit",
+      "original_hw": [
+        4867,
+        8192
+      ],
+      "model_hw": [
+        1495,
+        2517
+      ],
+      "actual_gsd_yx": [
+        0.9766555183946488,
+        0.9764004767580453
+      ],
+      "nodes": 423,
+      "edges": 424,
+      "directed_queries": 2428,
+      "covered_pixels": 3265763,
+      "all_model_pixels": 3762915,
+      "cache_bytes": 24495000,
+      "seconds": 22.515999999995984,
+      "cache_sha256": "c46c543c31daa89a7f0b384a3f341dd9b6ec06297949ad05b789cb8f0aec985c",
+      "image_sha256": "b510d8050ee988df9442982f9520a1b87e216b671d44facf531ee688e4aabfdc"
+    }
+  ],
+  "total_cache_bytes": 317108550,
+  "model_sha256": "4967d7b7a05463f0bbe4273af2c3403258c882aa31be21d9ff78385dfc6f61b9",
+  "wall_seconds": 321.3899999999994,
+  "plan_sha256_lf": "881242482e1c2f6bbc8d1239abb231a614a84104decb17480ab91c45671d0854"
+}
