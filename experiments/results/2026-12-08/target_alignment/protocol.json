@@ -1,0 +1,25 @@
+{
+  "base_checkpoint_sha256": "4967d7b7a05463f0bbe4273af2c3403258c882aa31be21d9ff78385dfc6f61b9",
+  "seed": 20261208,
+  "heads": [
+    "gt_bfs",
+    "gt_path",
+    "native_path"
+  ],
+  "max_epochs": 2,
+  "learning_rate": 0.0001,
+  "weight_decay": 0.01,
+  "batch_size": 1,
+  "gradient_clip_norm": 1.0,
+  "encoder_sha256": "6bdaad259af7f3c9a0bceb2bd72ecb9bbf01765eae2171d84c341d00262353ec",
+  "map_decoder_sha256": "6249c2c13c1ad78a0aaea0ea968c30127dc48bbbb8aa7e701e6a3861e4848ca1",
+  "budget_seconds": 1200,
+  "fit_sources": 61,
+  "selection_sources": 9,
+  "selection_event": "Four-meter corridor on all unique native proposals, source macro",
+  "plan_sha256_lf": "91ef068a602d1409439bab68dc332daf466bab2604d4afc177ed737b86a0d30b",
+  "common_training_patches": 469,
+  "all_training_patches": 488,
+  "native_selection_patches": 68,
+  "all_selection_patches": 72
+}

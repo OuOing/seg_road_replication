@@ -124,7 +124,7 @@ def main():
                     loss=(F.binary_cross_entropy_with_logits(logits.squeeze(-1),labels,reduction='none')*valid).sum()/valid.sum()
                     if not torch.isfinite(loss):raise ValueError('Nonfinite controlled-head loss')
                     optimizers[name].zero_grad(set_to_none=True);loss.backward();torch.nn.utils.clip_grad_norm_(heads[name].parameters(),1.);optimizers[name].step()
-                    sums[name]+=float(loss);valid_counts[name]+=int(valid.sum())
+                    sums[name]+=float(loss.detach());valid_counts[name]+=int(valid.sum())
                 if (step+1)%100==0:print(json.dumps({'epoch':epoch,'step':step+1,'seconds':time.monotonic()-started}),flush=True)
             selected=evaluate(epoch)
             for name in NAMES:
