@@ -1,0 +1,20 @@
+[
+  {
+    "source": "data10",
+    "stem": "data10_p00",
+    "valid_queries": 2396,
+    "road_pixels": 3281
+  },
+  {
+    "source": "data103",
+    "stem": "data103_p00",
+    "valid_queries": 3443,
+    "road_pixels": 10151
+  },
+  {
+    "source": "data104",
+    "stem": "data104_p00",
+    "valid_queries": 2677,
+    "road_pixels": 2524
+  }
+]

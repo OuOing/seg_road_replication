@@ -1,0 +1,21 @@
+{
+  "isolated_target": ".venv/samroad-tools",
+  "wheel_files": [
+    {
+      "file": "runs/samroad_wheels/igraph-1.0.0-cp39-abi3-win_amd64.whl",
+      "bytes": 3221663,
+      "sha256": "faeff8ede0cf15eb4ded44b0fcea6e1886740146e60504c24ad2da14e0939563"
+    },
+    {
+      "file": "runs/samroad_wheels/opencv_python_headless-5.1.0.95-cp37-abi3-win_amd64.whl",
+      "bytes": 47789463,
+      "sha256": "2fd11ce2e88feb28869ad5762a31546ce0062e7c55c130c425ccd3918a19e4fa"
+    },
+    {
+      "file": "runs/samroad_wheels/texttable-1.7.5-py2.py3-none-any.whl",
+      "bytes": 11012,
+      "sha256": "be41be6aab6387a6478783b97dadb39a3200433f06147a98cfc63ecf409f5267"
+    }
+  ],
+  "total_bytes": 51022138
+}
