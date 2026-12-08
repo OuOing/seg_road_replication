@@ -1,0 +1,86 @@
+{
+  "source_commit": "04b67c503f120ecff2b2dc5a2041ea6d300e306a",
+  "sam_commit": "6fdee8f2727f4506cfbbe553e23b895e27956588",
+  "entries": [
+    {
+      "path": "model.py",
+      "git_blob": "97ab92096ea6a28c7af0ce284e5a6f9f48321c7b",
+      "sha256": "f101051ec2ff6eaee22740137b02c8b71f5d698080100b34df6c989fb1516b39"
+    },
+    {
+      "path": "inferencer.py",
+      "git_blob": "6c3b3a173fe7f70b26551bde664c6a87ed96ec1a",
+      "sha256": "362e3b09d0ce677184665f990e25e84016628cf9880d24e9870adecb313e0c8d"
+    },
+    {
+      "path": "graph_extraction.py",
+      "git_blob": "2ccdd5a521d0e22a9a35e0f9d71ba3e2f7b9356c",
+      "sha256": "c86a7f240b178d89ee5eb1c462e80c53dcbe3a3f64be43bfc1d849ef62845e10"
+    },
+    {
+      "path": "graph_utils.py",
+      "git_blob": "5d6b1608427b689531f66cfd6d6e807b37037b0a",
+      "sha256": "fe5b12c6520d79f46f00d96da76c4d0dab3f38e75a4c6e8048bfaf0b4130b693"
+    },
+    {
+      "path": "dataset.py",
+      "git_blob": "0d35baade9bef35ba8332b0c7632dc46fd2fe652",
+      "sha256": "1a641a6839ab0c7d2a91512cb0b4d172fded0332fd514ab133bd3449553902d8"
+    },
+    {
+      "path": "utils.py",
+      "git_blob": "31cbb143f1c0470eb577044fd2706d8b3bf5bf6b",
+      "sha256": "14b0ced1bcfcf773c30c0498f11065f5fe5309bec4a56073665526aabcf54122"
+    },
+    {
+      "path": "LICENSE",
+      "git_blob": "16b95d1fe4367961dac7ae55151635ecf407de65",
+      "sha256": "fb8ac8585199fe3eb072ad79d9b523d88890c31d8cb36dc555b5e66f9614022c"
+    },
+    {
+      "path": "config/toponet_vitb_512_cityscale.yaml",
+      "git_blob": "f9ddbcf215bea5f661fd9d5f901f70153dfb648c",
+      "sha256": "c2319f8478d39f4d435a6f48d64f3d7c11e76e2bbdbed306542175fc2c8e2d6c"
+    },
+    {
+      "path": "sam/LICENSE",
+      "git_blob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "path": "sam/segment_anything/modeling/__init__.py",
+      "git_blob": "38e906243d898d7fc071c0fe218338c5cace3ea1",
+      "sha256": "47f6363b86c0bfaa7a6abf723975136d17fae4a5f002d2814a5cce8834d18980"
+    },
+    {
+      "path": "sam/segment_anything/modeling/common.py",
+      "git_blob": "2bf15236a3eb24d8526073bc4fa2b274cccb3f96",
+      "sha256": "59a53bfa5d0a4d446df7f2bb57d2e95808b130601592b934600fb663d256ce17"
+    },
+    {
+      "path": "sam/segment_anything/modeling/image_encoder.py",
+      "git_blob": "66351d9d7c589be693f4b3485901d3bdfed54d4a",
+      "sha256": "1665ada2902722c9a8cd566c840e324d623ef2b12f7d9ae9f38b24aed0e39886"
+    },
+    {
+      "path": "sam/segment_anything/modeling/mask_decoder.py",
+      "git_blob": "5d2fdb03d535a91fa725d1ec4e92a7a1f217dfe0",
+      "sha256": "6a2455e990515c67a061187c92c236b879b189f21ef6ebfce1627cae9a6b2f93"
+    },
+    {
+      "path": "sam/segment_anything/modeling/prompt_encoder.py",
+      "git_blob": "c3143f4f8e02ddd7ca8587b40ff5d47c3a6b7ef3",
+      "sha256": "bd8f2f5903f0647f55c21c608bcbb334eec2901ebe76aa41061b1c513df4a06f"
+    },
+    {
+      "path": "sam/segment_anything/modeling/sam.py",
+      "git_blob": "8074cff6b40addc6b66f7ab4962218eef20da13c",
+      "sha256": "2d501173b7345f6829f745a2ade240c98026f6b3237bf6cf8e9473405e86c54e"
+    },
+    {
+      "path": "sam/segment_anything/modeling/transformer.py",
+      "git_blob": "28fafea52288603fea275f3a100790471825c34a",
+      "sha256": "566a8f6db8b608398de939548bd0f485b21752fda2bdda36900e6444ef938d11"
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "scope": "Fixed native 512px center windows, development only; not full benchmark reproduction",
+  "source_commit": "04b67c503f120ecff2b2dc5a2041ea6d300e306a",
+  "sam_commit": "6fdee8f2727f4506cfbbe553e23b895e27956588",
+  "model": {
+    "model_revision": "b9adfc81f144077ec025d6b7e62fe7a5d004f789",
+    "url": "https://hf-mirror.com/congrui/sam_road/resolve/b9adfc81f144077ec025d6b7e62fe7a5d004f789/cityscale_vitb_512_e10.ckpt",
+    "file": "runs\\samroad_assets\\cityscale_vitb_512_e10.ckpt",
+    "bytes": 1054078423,
+    "sha256": "f1369a067d3cf3126324457fb80e499a74ea126dc23df94eef502e7c1fe51445",
+    "seconds": 397.8909999999996,
+    "publisher_lfs_verified": true
+  },
+  "unchanged_method_ast_sha256": {
+    "resize_sam_pos_embed": "87e6079c64f1472de8012de879aa2b69d2b67adfca55b338e89880deaa392b94",
+    "forward": "6d5316b1e97524872bc017d865ca63557997fca9c12ce364713ab39d7b0c7d6f",
+    "infer_masks_and_img_features": "71d5fc276d138ae1dc42c2d4fdb74433e22f13dbf72a7ecad7cd9f4dfc17b63b",
+    "infer_toponet": "3dd3a05dfaaf7fb58d028d4ca25ff1c04d0b4ac29fb52f6ec72aa0b93e1788a8"
+  },
+  "strict_state_dict": true,
+  "weights_only": true,
+  "thresholds": {
+    "road": 0.364,
+    "keypoint": 0.248,
+    "edge": 0.5
+  },
+  "records": [
+    {
+      "source": 2500,
+      "original_hw": [
+        2048,
+        2048
+      ],
+      "crop_yxhw": [
+        768,
+        768,
+        512,
+        512
+      ],
+      "graph_nodes": 0,
+      "directed_query_edges": 0,
+      "accepted_directed_edges": 0,
+      "road_pixels": 0,
+      "road_probability_min_max": [
+        4.72231320713945e-09,
+        0.0013141442323103547
+      ],
+      "keypoint_probability_min_max": [
+        1.2483490907655437e-09,
+        0.00022014073329046369
+      ],
+      "seconds": 1.5780000000013388,
+      "peak_cuda_bytes": 538617856,
+      "image_sha256": "747e6278b55a4850fe03ccc18f057d137da0cc59b50af63e1a61f565164d1d82"
+    },
+    {
+      "source": 2501,
+      "original_hw": [
+        2048,
+        2048
+      ],
+      "crop_yxhw": [
+        768,
+        768,
+        512,
+        512
+      ],
+      "graph_nodes": 20,
+      "directed_query_edges": 104,
+      "accepted_directed_edges": 34,
+      "road_pixels": 1785,
+      "road_probability_min_max": [
+        4.566874878264571e-08,
+        0.9751352667808533
+      ],
+      "keypoint_probability_min_max": [
+        1.3696795697626385e-08,
+        0.667293906211853
+      ],
+      "seconds": 2.062999999994645,
+      "peak_cuda_bytes": 538617856,
+      "image_sha256": "2136b19a9ae5b08c8bb7140c8804aca855257871c2e627ba2930fecffadcf9fe"
+    },
+    {
+      "source": 2502,
+      "original_hw": [
+        2048,
+        2048
+      ],
+      "crop_yxhw": [
+        768,
+        768,
+        512,
+        512
+      ],
+      "graph_nodes": 0,
+      "directed_query_edges": 0,
+      "accepted_directed_edges": 0,
+      "road_pixels": 0,
+      "road_probability_min_max": [
+        5.8992166707128035e-09,
+        0.011762895621359348
+      ],
+      "keypoint_probability_min_max": [
+        1.8089109099506118e-09,
+        0.0013355648843571544
+      ],
+      "seconds": 0.2180000000007567,
+      "peak_cuda_bytes": 539666432,
+      "image_sha256": "15fc29eb32ef65d84df887c4e2ad8abe8fa2579c0344fa9c61316d4a23f6d4a7"
+    }
+  ],
+  "wall_seconds": 4.171999999998661
+}

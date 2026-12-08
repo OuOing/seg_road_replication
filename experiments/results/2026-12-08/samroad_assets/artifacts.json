@@ -1,0 +1,18 @@
+{
+  "hash_convention": "SHA256; UTF8 text normalized to LF",
+  "artifacts": {
+    "experiments/results/2026-12-08/samroad_assets/data_acquisition.json": "902544bf855cd64e9f0b0959bf5ac578c9534331dde298dbfac7cbf8dfe7aa3e",
+    "experiments/results/2026-12-08/samroad_assets/full_image_summary.json": "ea4657daf0977113de612fe3269a080eadf7bc7887dc620c5a2258d35f576ea0",
+    "experiments/results/2026-12-08/samroad_assets/model_verified.json": "cc89284ec993611aad312d954590dc52914f641c0695ba1430b0d8c49c4d7fbe",
+    "experiments/results/2026-12-08/samroad_assets/source_manifest.json": "c2baa35e7ae30a24965d122524304b395487cdb6b23c376941f66829ed32606a",
+    "experiments/results/2026-12-08/samroad_assets/window_summary.json": "200d7480f741c2ba6dc537a7d963b2073b6d9a8c6e86023dcdb8fb052c416458",
+    "experiments/results/2026-12-08/samroad_evaluation/2500_candidates.csv": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "experiments/results/2026-12-08/samroad_evaluation/2501_candidates.csv": "9971fa4b0abba3eb32b57a568d2b062bef80a50ca70e7fc92258ee09c086bb0a",
+    "experiments/results/2026-12-08/samroad_evaluation/2502_candidates.csv": "e2d2ef4a775dda770c55a0a8155baedb223a8920c25e446459838d7dad501753",
+    "experiments/results/2026-12-08/samroad_evaluation/full_image_diagnostics.jpg": "3b2797114cd744aca7a41fbe1a40fb586b06b2271ef2f0c7f0a5832658f6873a",
+    "experiments/results/2026-12-08/samroad_evaluation/progress.json": "afd32d877f605d389f03a409765b5c92f5ff00409ba3f6c9939d55b572d758f3",
+    "experiments/results/2026-12-08/samroad_evaluation/summary.json": "d8503836c964890e250f749ddb7a43e5e80d65b48eee2f17996c3734be9605b9",
+    "experiments/results/2026-12-08/shortcut_witnesses/reconstructed_witnesses.jpg": "da926fad14c601b2c477e6483f0dae74a4ad41abdb53518f0f50a6520f7db7d2",
+    "experiments/results/2026-12-08/shortcut_witnesses/summary.json": "2e04020ccb457a80d4d6eff616efdfbf7e3dc48de49d437abac219d45b14bde1"
+  }
+}

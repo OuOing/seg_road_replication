@@ -1,0 +1,199 @@
+{
+  "records": [
+    {
+      "source": 2500,
+      "original_gt_nodes": 981,
+      "clipped_gt_nodes": 515,
+      "clipped_gt_edges": 519,
+      "predicted_nodes": 0,
+      "predicted_edges": 0,
+      "gt_components": 1,
+      "identity_apls": {
+        "returncode": 0,
+        "error": null,
+        "seconds": 1.4219999999986612,
+        "value": {
+          "directional": [
+            1.0,
+            1.0
+          ],
+          "mean": 1.0
+        }
+      },
+      "apls": {
+        "returncode": 0,
+        "error": null,
+        "seconds": 0.14100000000325963,
+        "value": {
+          "directional": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0
+        }
+      },
+      "identity_topo": {
+        "returncode": 0,
+        "error": null,
+        "seconds": 2.0939999999973224,
+        "value": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "topo": {
+        "returncode": 0,
+        "error": null,
+        "seconds": 1.1880000000019209,
+        "value": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "all_unique_queries": 0,
+      "planned_labels": 0,
+      "labeled_queries": 0,
+      "label_seconds": 0.0,
+      "proxy_4m": {
+        "positive": 0,
+        "negative": 0,
+        "accepted": 0,
+        "accepted_negative": 0,
+        "ap": null
+      },
+      "proxy_8m": {
+        "positive": 0,
+        "negative": 0,
+        "accepted": 0,
+        "accepted_negative": 0,
+        "ap": null
+      }
+    },
+    {
+      "source": 2501,
+      "original_gt_nodes": 4864,
+      "clipped_gt_nodes": 3834,
+      "clipped_gt_edges": 4002,
+      "predicted_nodes": 82,
+      "predicted_edges": 73,
+      "gt_components": 18,
+      "identity_apls": {
+        "returncode": 0,
+        "error": null,
+        "seconds": 106.34399999999732,
+        "value": {
+          "directional": [
+            0.994897,
+            0.994894
+          ],
+          "mean": 0.994896
+        }
+      },
+      "apls": {
+        "skipped": "Native-reference identity control did not meet 1e-3 tolerance"
+      },
+      "identity_topo": {
+        "returncode": 0,
+        "error": null,
+        "seconds": 16.0,
+        "value": {
+          "precision": 0.9999006233024654,
+          "recall": 0.9993702922142585,
+          "f1": 0.999635387419955
+        }
+      },
+      "topo": {
+        "returncode": 0,
+        "error": null,
+        "seconds": 1.4690000000045984,
+        "value": {
+          "precision": 0.8478556764094419,
+          "recall": 0.003571176539915877,
+          "f1": 0.007112395598845412
+        }
+      },
+      "all_unique_queries": 232,
+      "planned_labels": 232,
+      "labeled_queries": 232,
+      "label_seconds": 0.26600000000325963,
+      "proxy_4m": {
+        "positive": 109,
+        "negative": 123,
+        "accepted": 73,
+        "accepted_negative": 19,
+        "ap": 0.6450083203109154
+      },
+      "proxy_8m": {
+        "positive": 133,
+        "negative": 99,
+        "accepted": 73,
+        "accepted_negative": 7,
+        "ap": 0.7737712480932222
+      }
+    },
+    {
+      "source": 2502,
+      "original_gt_nodes": 3076,
+      "clipped_gt_nodes": 2409,
+      "clipped_gt_edges": 2485,
+      "predicted_nodes": 5,
+      "predicted_edges": 5,
+      "gt_components": 10,
+      "identity_apls": {
+        "returncode": 0,
+        "error": null,
+        "seconds": 33.78199999999924,
+        "value": {
+          "directional": [
+            0.995441,
+            0.993229
+          ],
+          "mean": 0.994335
+        }
+      },
+      "apls": {
+        "skipped": "Native-reference identity control did not meet 1e-3 tolerance"
+      },
+      "identity_topo": {
+        "returncode": 0,
+        "error": null,
+        "seconds": 7.764999999999418,
+        "value": {
+          "precision": 0.9995880241625713,
+          "recall": 0.9993955893321719,
+          "f1": 0.9994917974848734
+        }
+      },
+      "topo": {
+        "returncode": 0,
+        "error": null,
+        "seconds": 1.2189999999973224,
+        "value": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "all_unique_queries": 10,
+      "planned_labels": 10,
+      "labeled_queries": 10,
+      "label_seconds": 0.0,
+      "proxy_4m": {
+        "positive": 0,
+        "negative": 10,
+        "accepted": 5,
+        "accepted_negative": 5,
+        "ap": null
+      },
+      "proxy_8m": {
+        "positive": 0,
+        "negative": 10,
+        "accepted": 5,
+        "accepted_negative": 5,
+        "ap": null
+      }
+    }
+  ]
+}

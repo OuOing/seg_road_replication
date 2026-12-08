@@ -1,0 +1,11 @@
+source,first,last,score_max,length_m,accepted,start_matched_4m,end_matched_4m,global_reachable_4m,geometry_support_fraction_4m,corridor_feasible_4m,graph_supported_proxy_4m,start_matched_8m,end_matched_8m,global_reachable_8m,geometry_support_fraction_8m,corridor_feasible_8m,graph_supported_proxy_8m
+2502,0,1,0.9977652430534363,18.384776310850235,True,False,False,False,0.0,False,False,False,False,False,0.0,False,False
+2502,0,2,8.920773325371556e-06,43.68065933568311,False,False,False,False,0.0,False,False,False,False,False,0.0,False,False
+2502,0,3,0.9999560117721558,20.396078054371138,True,False,False,False,0.0,False,False,False,False,False,0.0,False,False
+2502,0,4,0.0002309933042852208,20.591260281974,False,False,False,False,0.0,False,False,False,False,False,0.0,False,False
+2502,1,2,7.984577678143978e-06,49.25444142409901,False,False,False,False,0.0,False,False,False,False,False,0.0,False,False
+2502,1,3,0.00018571646069176495,29.966648127543394,False,False,False,False,0.0,False,False,False,False,False,0.0,False,False
+2502,1,4,0.9999917149543762,17.029386365926403,True,False,False,False,0.0,False,False,False,False,False,0.0,False,False
+2502,2,3,0.9998248219490051,23.40939982143925,True,False,False,False,0.0,False,False,False,False,False,0.0,False,False
+2502,2,4,0.38840538263320923,32.55764119219941,False,False,False,False,0.0,False,False,False,False,False,0.0,False,False
+2502,3,4,0.5510457754135132,17.204650534085253,True,False,False,False,0.0,False,False,False,False,False,0.0,False,False

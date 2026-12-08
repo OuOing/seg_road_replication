@@ -1,0 +1,42 @@
+{
+  "mirror_revision": "b5636d6b44968ac811827713e56ce5ca0aafdb43",
+  "original_source": "https://vision.csi.miamioh.edu/data/Global-Scale-Road-Dataset/train/26/",
+  "files": [
+    {
+      "file": "data\\global_scale_pilot\\region_2500_graph_gt.pickle",
+      "url": "https://hf-mirror.com/datasets/gaetanbahl/Global-Scale-Road-Dataset/resolve/b5636d6b44968ac811827713e56ce5ca0aafdb43/train/26/region_2500_graph_gt.pickle",
+      "bytes": 48256,
+      "sha256": "2fef4491f8092788b9ee0849e733276bc0b898e81a376d597ee488e256d93435"
+    },
+    {
+      "file": "data\\global_scale_pilot\\region_2500_sat.png",
+      "url": "https://hf-mirror.com/datasets/gaetanbahl/Global-Scale-Road-Dataset/resolve/b5636d6b44968ac811827713e56ce5ca0aafdb43/train/26/region_2500_sat.png",
+      "bytes": 6071442,
+      "sha256": "747e6278b55a4850fe03ccc18f057d137da0cc59b50af63e1a61f565164d1d82"
+    },
+    {
+      "file": "data\\global_scale_pilot\\region_2501_graph_gt.pickle",
+      "url": "https://hf-mirror.com/datasets/gaetanbahl/Global-Scale-Road-Dataset/resolve/b5636d6b44968ac811827713e56ce5ca0aafdb43/train/26/region_2501_graph_gt.pickle",
+      "bytes": 246773,
+      "sha256": "90f1d017cec6514ced66dd72248dd72f5bba03a19863d18c3535ea5d5e739cf0"
+    },
+    {
+      "file": "data\\global_scale_pilot\\region_2501_sat.png",
+      "url": "https://hf-mirror.com/datasets/gaetanbahl/Global-Scale-Road-Dataset/resolve/b5636d6b44968ac811827713e56ce5ca0aafdb43/train/26/region_2501_sat.png",
+      "bytes": 8566731,
+      "sha256": "2136b19a9ae5b08c8bb7140c8804aca855257871c2e627ba2930fecffadcf9fe"
+    },
+    {
+      "file": "data\\global_scale_pilot\\region_2502_graph_gt.pickle",
+      "url": "https://hf-mirror.com/datasets/gaetanbahl/Global-Scale-Road-Dataset/resolve/b5636d6b44968ac811827713e56ce5ca0aafdb43/train/26/region_2502_graph_gt.pickle",
+      "bytes": 154377,
+      "sha256": "4ec5a853e5903f2ac74014bc2264256b8cac41d0c17680aee7253322caa63a88"
+    },
+    {
+      "file": "data\\global_scale_pilot\\region_2502_sat.png",
+      "url": "https://hf-mirror.com/datasets/gaetanbahl/Global-Scale-Road-Dataset/resolve/b5636d6b44968ac811827713e56ce5ca0aafdb43/train/26/region_2502_sat.png",
+      "bytes": 6850916,
+      "sha256": "15fc29eb32ef65d84df887c4e2ad8abe8fa2579c0344fa9c61316d4a23f6d4a7"
+    }
+  ]
+}

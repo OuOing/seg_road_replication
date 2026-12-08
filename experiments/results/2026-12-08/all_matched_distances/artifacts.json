@@ -1,0 +1,13 @@
+{
+  "hash_convention": "SHA256; UTF8 text normalized to LF",
+  "artifacts": {
+    "experiments/results/2026-12-08/all_matched_distances/coverage_and_endpoint_cost.jpg": "25abe867a754df5aaab889fed2b00c080e832d46e3ec7435f369b814a4cbac86",
+    "experiments/results/2026-12-08/all_matched_distances/endpoint_connectors/progress.json": "520ca4c8df3b7be5281854631cbb59aaad44170f4940cd4c2d36a603f424aa0c",
+    "experiments/results/2026-12-08/all_matched_distances/endpoint_connectors/summary.json": "3ea656d0c78f1b40fa20f4157f1d0b8a637c27d1772b8e94e9d4dddd90df7c7e",
+    "experiments/results/2026-12-08/all_matched_distances/full14/progress.json": "2b183b02f1e9d954990c5bd50e1a0cd6060618f1469db019d2318dd6fc7a7d1f",
+    "experiments/results/2026-12-08/all_matched_distances/full14/summary.json": "ee9d429f11a6a2e36d702e87247ce6c88bb14ca48cd8551c4c30164dc471f32e",
+    "experiments/results/2026-12-08/all_matched_distances/paired_counts.csv": "a1abd235d2c1109aeb15ae6ba0d76453ddeda739767d832f4e3218e0e87162f1",
+    "experiments/results/2026-12-08/all_matched_distances/pilot3/progress.json": "4d9fcac4315e9bcc2c4e6147dd36811952df6c70d74c190fea818b33fe26f181",
+    "experiments/results/2026-12-08/all_matched_distances/pilot3/summary.json": "87ddb3e051221f0d00c55cdb76a6597700978c54e2f75c7f82c5529db71ac6a3"
+  }
+}

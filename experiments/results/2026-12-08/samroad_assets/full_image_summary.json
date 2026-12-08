@@ -1,0 +1,83 @@
+{
+  "scope": "Three fixed training-directory development images; authors full function, batch1",
+  "records": [
+    {
+      "source": 2500,
+      "shape_hw": [
+        2048,
+        2048
+      ],
+      "nodes": 0,
+      "accepted_directed_edges": 0,
+      "accepted_undirected_edges": 0,
+      "directed_queries": 0,
+      "covered_pixels": 3686400,
+      "all_pixels": 4194304,
+      "road_pixels_covered": 0,
+      "seconds": 24.172000000005937,
+      "peak_cuda_bytes": 858433536,
+      "cache_sha256": "ea0262e1268ebe79243883dd91f780f414e159ea6dd8673f9fc6b67ab8ef69d0",
+      "image_sha256": "747e6278b55a4850fe03ccc18f057d137da0cc59b50af63e1a61f565164d1d82"
+    },
+    {
+      "source": 2501,
+      "shape_hw": [
+        2048,
+        2048
+      ],
+      "nodes": 82,
+      "accepted_directed_edges": 146,
+      "accepted_undirected_edges": 73,
+      "directed_queries": 464,
+      "covered_pixels": 3686400,
+      "all_pixels": 4194304,
+      "road_pixels_covered": 7807,
+      "seconds": 25.031000000002678,
+      "peak_cuda_bytes": 858433536,
+      "cache_sha256": "505df48048353d7756bd26dab2a4ecbae3275bdf74b5921a0977020738889316",
+      "image_sha256": "2136b19a9ae5b08c8bb7140c8804aca855257871c2e627ba2930fecffadcf9fe"
+    },
+    {
+      "source": 2502,
+      "shape_hw": [
+        2048,
+        2048
+      ],
+      "nodes": 5,
+      "accepted_directed_edges": 9,
+      "accepted_undirected_edges": 5,
+      "directed_queries": 20,
+      "covered_pixels": 3686400,
+      "all_pixels": 4194304,
+      "road_pixels_covered": 289,
+      "seconds": 23.515999999995984,
+      "peak_cuda_bytes": 858433536,
+      "cache_sha256": "b07adf6a2a0c35500b6a5b5617b3225c99fb0e7665639a705a09b6f8f43a9916",
+      "image_sha256": "15fc29eb32ef65d84df887c4e2ad8abe8fa2579c0344fa9c61316d4a23f6d4a7"
+    }
+  ],
+  "model": {
+    "model_revision": "b9adfc81f144077ec025d6b7e62fe7a5d004f789",
+    "url": "https://hf-mirror.com/congrui/sam_road/resolve/b9adfc81f144077ec025d6b7e62fe7a5d004f789/cityscale_vitb_512_e10.ckpt",
+    "file": "runs\\samroad_assets\\cityscale_vitb_512_e10.ckpt",
+    "bytes": 1054078423,
+    "sha256": "f1369a067d3cf3126324457fb80e499a74ea126dc23df94eef502e7c1fe51445",
+    "seconds": 397.8909999999996,
+    "publisher_lfs_verified": true
+  },
+  "unchanged_method_ast_sha256": {
+    "resize_sam_pos_embed": "87e6079c64f1472de8012de879aa2b69d2b67adfca55b338e89880deaa392b94",
+    "forward": "6d5316b1e97524872bc017d865ca63557997fca9c12ce364713ab39d7b0c7d6f",
+    "infer_masks_and_img_features": "71d5fc276d138ae1dc42c2d4fdb74433e22f13dbf72a7ecad7cd9f4dfc17b63b",
+    "infer_toponet": "3dd3a05dfaaf7fb58d028d4ca25ff1c04d0b4ac29fb52f6ec72aa0b93e1788a8"
+  },
+  "thresholds": {
+    "road": 0.364,
+    "keypoint": 0.248,
+    "edge": 0.5
+  },
+  "inference_patches_per_edge": 16,
+  "sample_margin_px": 64,
+  "batch_size": 1,
+  "wall_seconds": 50.17199999999866
+}

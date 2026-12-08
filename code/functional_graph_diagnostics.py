@@ -45,13 +45,35 @@ def pixel_edge_universe(mask,paths,scale):
             'candidate_edges':[np.searchsorted(keys,k) for k in candidate_keys]}
 
 
-def distances(universe,accepted,controls):
+def selected_distances(graph,controls,chunk_size=32):
+    controls=np.asarray(controls,dtype=int)
+    if chunk_size<=0:raise ValueError('Positive distance chunk size required')
+    output=np.empty((len(controls),len(controls)),dtype=float)
+    for begin in range(0,len(controls),chunk_size):
+        end=min(len(controls),begin+chunk_size)
+        output[begin:end]=dijkstra(graph,directed=False,indices=controls[begin:end])[:,controls]
+    return output
+
+
+def endpoint_attached_distances(distances,offsets):
+    distances=np.asarray(distances);offsets=np.asarray(offsets)
+    if distances.shape!=(len(offsets),len(offsets)) or offsets.ndim!=1:
+        raise ValueError('Aligned square distances and endpoint offsets required')
+    if not np.isfinite(offsets).all() or np.any(offsets<0):
+        raise ValueError('Endpoint offsets must be finite and nonnegative')
+    output=distances+offsets[:,None]+offsets[None,:]
+    np.fill_diagonal(output,0.)
+    return output
+
+
+def distances(universe,accepted,controls,chunk_size=None):
     active=np.zeros(len(universe['weights']),dtype=bool)
     active[universe['base_edges']]=True
     for index in accepted:
         active[universe['candidate_edges'][index]]=True
     u,v,w=universe['u'][active],universe['v'][active],universe['weights'][active]
     graph=csr_matrix((np.concatenate([w,w]),(np.concatenate([u,v]),np.concatenate([v,u]))),shape=(universe['count'],universe['count']))
+    if chunk_size is not None:return selected_distances(graph,controls,chunk_size)
     return dijkstra(graph,directed=False,indices=np.asarray(controls))[:,controls]
 
 
