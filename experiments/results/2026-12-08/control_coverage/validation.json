@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-08",
+  "tests_passed": 131,
+  "paired_conditions_verified": 140,
+  "shared_distance_prefixes_independently_verified": [
+    32,
+    64
+  ],
+  "sources": 14,
+  "official_test_accessed": false,
+  "figure_inspected": true,
+  "files": [
+    {
+      "path": "README.md",
+      "sha256_text_lf": "aa4c75d4b0a54cc9ff59a07d05cf51252bb50d84f7ab73d8e04bbd6e8e8e95c8"
+    },
+    {
+      "path": "code/analyze_control_coverage.py",
+      "sha256_text_lf": "e054308d4ce3e0c186023b12b5a7ca79227939e920012faef255cb57c71b2e23"
+    },
+    {
+      "path": "code/run_functional_damage_pilot.py",
+      "sha256_text_lf": "50635ff82a60e773eb8f4bc33d0d0ab345a8aa2359ead0902cadec0894a94366"
+    },
+    {
+      "path": "code/test_functional_graph_diagnostics.py",
+      "sha256_text_lf": "c77977d494f9c3a18641662d3d910e8fe30ffa4a0875062e13794137d1b840a5"
+    },
+    {
+      "path": "experiments/2026-12-08_control_coverage_expansion.md",
+      "sha256_text_lf": "d172eecf0e6327529a7f4cfe5e1e64f1bec02171dac23bef437b50829a8f9b7f"
+    },
+    {
+      "path": "experiments/2026-12-08_control_coverage_plan.md",
+      "sha256_text_lf": "4c2f17228fb88a6447373001bb04b37c1c554f45898796f572804f901b3668f0"
+    },
+    {
+      "path": "experiments/2026-12-08_control_coverage_results.md",
+      "sha256_text_lf": "839a860545dd3a470a42c16d11f979e7e6c4ab09ba6cc90b100fb64f59b22210"
+    },
+    {
+      "path": "experiments/results/2026-12-08/control_coverage/128/progress.json",
+      "sha256_text_lf": "d6c52bd06271423d7b7bf7ef6c50ba1bdaa6c04e031da9a1db7b0e4ea289848d"
+    },
+    {
+      "path": "experiments/results/2026-12-08/control_coverage/128/summary.json",
+      "sha256_text_lf": "9d458fb84f14f738b814132d66db31b651ebc07fccb66612cc8a16dea2126584"
+    },
+    {
+      "path": "experiments/results/2026-12-08/control_coverage/32/progress.json",
+      "sha256_text_lf": "d3fda909da163c4d5a7e610f0c9c57712a02114a4f3984edfdf5cb201708227e"
+    },
+    {
+      "path": "experiments/results/2026-12-08/control_coverage/32/summary.json",
+      "sha256_text_lf": "03f1d8ed523b3977a890be76f90e3cb049985a0df3b32d85c6b1208138b6c990"
+    },
+    {
+      "path": "experiments/results/2026-12-08/control_coverage/64/progress.json",
+      "sha256_text_lf": "af11319efe787b39ba95047305c83bd93a23dd9b70676bae659110e504b9389e"
+    },
+    {
+      "path": "experiments/results/2026-12-08/control_coverage/64/summary.json",
+      "sha256_text_lf": "72e233d594197bbb1df8f7e7f36fd74bbf11227ef49b23a25a113314987c1a99"
+    },
+    {
+      "path": "experiments/results/2026-12-08/control_coverage/analysis.json",
+      "sha256_text_lf": "42c1913ac331a2bab9a2186afaba1f932cfcb9dbb4b3632c063dd117b2b68de7"
+    },
+    {
+      "path": "experiments/results/2026-12-08/control_coverage/coverage_sensitivity.jpg",
+      "sha256_text_lf": "fe7f9018c07f48f2a653c2df8195904e9284eabc9550d0468cdd8bcfa76cc3f9"
+    },
+    {
+      "path": "experiments/results/2026-12-08/control_coverage/full128/progress.json",
+      "sha256_text_lf": "1e3d4485a397dbf778b36e5c3a2f7ed3e30858a11025e0c557ac59b564a1a1a6"
+    },
+    {
+      "path": "experiments/results/2026-12-08/control_coverage/full128/summary.json",
+      "sha256_text_lf": "9668bd458b823323d524f0528e60eb733938bbee9f9e3622a865f7fcdc4e56f5"
+    },
+    {
+      "path": "experiments/results/2026-12-08/control_coverage/paired_conditions.csv",
+      "sha256_text_lf": "866b6d03a2720af71b25c26dfe4c78ca55f1ec0561b7a76aa2f78e79cb7eef59"
+    },
+    {
+      "path": "manuscripts/road_graph_reliability_draft.md",
+      "sha256_text_lf": "4c43c7efb51f49e88ad6bfd4cb2a0d46f4bfac3911e389cf5bf36ae93a38e708"
+    }
+  ]
+}

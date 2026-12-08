@@ -1,0 +1,76 @@
+{
+  "sources": 14,
+  "paired_conditions": 140,
+  "nested_original_nodes_verified": true,
+  "shared_distances_independently_verified": true,
+  "old32_conditions_reproduced_on_first_three": true,
+  "all_128_controls_available": true,
+  "primary_aggregates": [
+    {
+      "threshold": 1.0,
+      "accepted": 0,
+      "affected_sources32": 0,
+      "affected_sources128": 0,
+      "maximum_loss32": 0.0,
+      "maximum_loss128": 0.0,
+      "new_cross_component_pairs128": 0,
+      "positive_pairs32": 5396,
+      "positive_pairs128": 89005,
+      "recovered32": 0,
+      "recovered128": 0
+    },
+    {
+      "threshold": 0.7,
+      "accepted": 2,
+      "affected_sources32": 0,
+      "affected_sources128": 0,
+      "maximum_loss32": 0.0,
+      "maximum_loss128": 0.0,
+      "new_cross_component_pairs128": 0,
+      "positive_pairs32": 5396,
+      "positive_pairs128": 89005,
+      "recovered32": 0,
+      "recovered128": 0
+    },
+    {
+      "threshold": 0.5,
+      "accepted": 137,
+      "affected_sources32": 0,
+      "affected_sources128": 3,
+      "maximum_loss32": 0.0,
+      "maximum_loss128": 1.0,
+      "new_cross_component_pairs128": 24,
+      "positive_pairs32": 5396,
+      "positive_pairs128": 89005,
+      "recovered32": 57,
+      "recovered128": 1034
+    },
+    {
+      "threshold": 0.3,
+      "accepted": 265,
+      "affected_sources32": 1,
+      "affected_sources128": 6,
+      "maximum_loss32": 0.0016119797627374925,
+      "maximum_loss128": 1.0,
+      "new_cross_component_pairs128": 24,
+      "positive_pairs32": 5396,
+      "positive_pairs128": 89005,
+      "recovered32": 85,
+      "recovered128": 1482
+    },
+    {
+      "threshold": 0.0,
+      "accepted": 280,
+      "affected_sources32": 1,
+      "affected_sources128": 6,
+      "maximum_loss32": 0.0016119797627374925,
+      "maximum_loss128": 1.0,
+      "new_cross_component_pairs128": 24,
+      "positive_pairs32": 5396,
+      "positive_pairs128": 89005,
+      "recovered32": 85,
+      "recovered128": 1484
+    }
+  ],
+  "scope": "Fitting-cohort coverage sensitivity; no new safety guarantee"
+}

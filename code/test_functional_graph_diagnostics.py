@@ -27,3 +27,11 @@ class FunctionalGraphTests(unittest.TestCase):
         after=np.array([[0,2],[2,0.]])
         self.assertEqual(functional_losses(ref,ref,after)['maximum_loss'],1.)
         self.assertEqual(functional_losses(ref,after,after)['maximum_loss'],0.)
+
+    def test_additional_control_can_expose_previously_unmeasured_damage(self):
+        ref=np.array([[0,10,100],[10,0,90],[100,90,0.]])
+        after=np.array([[0,10,20],[10,0,10],[20,10,0.]])
+        old=functional_losses(ref[:2,:2],ref[:2,:2],after[:2,:2])
+        expanded=functional_losses(ref,ref,after)
+        self.assertEqual(old['maximum_loss'],0.)
+        self.assertGreater(expanded['maximum_loss'],.8)
