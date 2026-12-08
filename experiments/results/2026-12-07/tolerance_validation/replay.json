@@ -1,0 +1,25 @@
+{
+  "cohorts": [
+    {
+      "cohort": "fit",
+      "sources": 14,
+      "replayed_candidates": 2636,
+      "matched": true
+    },
+    {
+      "cohort": "calibration",
+      "sources": 11,
+      "replayed_candidates": 1695,
+      "matched": true
+    },
+    {
+      "cohort": "development",
+      "sources": 33,
+      "replayed_candidates": 5833,
+      "matched": true
+    }
+  ],
+  "total_replayed_candidates": 10164,
+  "gpu_inference_repeated": false,
+  "seconds": 23.156000000002678
+}

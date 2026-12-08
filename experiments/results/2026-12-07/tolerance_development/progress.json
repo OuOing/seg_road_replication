@@ -1,0 +1,631 @@
+{
+  "records": [
+    {
+      "source": "data154",
+      "candidates": 178,
+      "states": [
+        111,
+        17,
+        50
+      ],
+      "image_sha256": "b68c5ec56270e77d8847992bcbf3d5c37afed0b1cf322f56297169a8ff0659a9",
+      "graph_sha256": "7cda2b7effe2c688bf7877155ae6c0567b94deda02dec6a78f80752d869b884b",
+      "grid_hw": [
+        1495,
+        2517
+      ],
+      "original_hw": [
+        4867,
+        8192
+      ]
+    },
+    {
+      "source": "data155",
+      "candidates": 182,
+      "states": [
+        95,
+        18,
+        69
+      ],
+      "image_sha256": "9a09c76f45f6b35240fbd845f32da625d836f9deb1994670d0a4e0380d82f3b0",
+      "graph_sha256": "dd05be4618bb87627a0f18e5710464dfeaf137350931ef3381e546b82b2bf364",
+      "grid_hw": [
+        1366,
+        2517
+      ],
+      "original_hw": [
+        4448,
+        8192
+      ]
+    },
+    {
+      "source": "data156",
+      "candidates": 215,
+      "states": [
+        110,
+        33,
+        72
+      ],
+      "image_sha256": "eb9626f3f66dae183d7e6770ddee043ea8817f6ee09f21f1f71913f0b645b45a",
+      "graph_sha256": "057e42db8c8af20e782517086aad788c955dfbbfcb4bc58e62b37e8e5daf861c",
+      "grid_hw": [
+        1495,
+        2517
+      ],
+      "original_hw": [
+        4867,
+        8192
+      ]
+    },
+    {
+      "source": "data157",
+      "candidates": 218,
+      "states": [
+        162,
+        16,
+        40
+      ],
+      "image_sha256": "910d0e15648b03089b6128185eca5be4b10679777f0b6d8c03597f354fd182e0",
+      "graph_sha256": "379cd8c66c3ea75837f018ee5c3e66b5fb5cd4018cd86586f065947664938070",
+      "grid_hw": [
+        1495,
+        2517
+      ],
+      "original_hw": [
+        4867,
+        8192
+      ]
+    },
+    {
+      "source": "data158",
+      "candidates": 161,
+      "states": [
+        113,
+        21,
+        27
+      ],
+      "image_sha256": "48b0098a0b50eedcaf79d83be5e2ed60e7a2ab7fe89b89d318215dbce9a2b631",
+      "graph_sha256": "791d9ab56e4b60f448409f830da5c782224de610e3e37eb39826861aa7647821",
+      "grid_hw": [
+        1366,
+        2517
+      ],
+      "original_hw": [
+        4448,
+        8192
+      ]
+    },
+    {
+      "source": "data159",
+      "candidates": 181,
+      "states": [
+        121,
+        24,
+        36
+      ],
+      "image_sha256": "8fe038fab812a93d1a85c1a1acf02793be3d7faa343cefc5263d627700d4578f",
+      "graph_sha256": "54eb5a601fba354f303fded3a2d8dc7d47acc74e9e698dfab022b221f3676150",
+      "grid_hw": [
+        1495,
+        2517
+      ],
+      "original_hw": [
+        4867,
+        8192
+      ]
+    },
+    {
+      "source": "data160",
+      "candidates": 162,
+      "states": [
+        109,
+        23,
+        30
+      ],
+      "image_sha256": "ee28743aff54a4ec946dac8eb4e8e9475c0d6ace8f60acdf4375e7c4abec531f",
+      "graph_sha256": "d48955e03337e05a1fc12fab2e256085045df8184aa415197fd91cec512dc741",
+      "grid_hw": [
+        1495,
+        2517
+      ],
+      "original_hw": [
+        4867,
+        8192
+      ]
+    },
+    {
+      "source": "data161",
+      "candidates": 147,
+      "states": [
+        69,
+        29,
+        49
+      ],
+      "image_sha256": "752fed209b8403fe22ba7cb131d95d09d67fd368c4a231b48e3f8ee62416ee48",
+      "graph_sha256": "2260162a440bbad27dbfc8ebac4158d3af8f50cc4d5109aba8a29b396c56640c",
+      "grid_hw": [
+        1495,
+        2517
+      ],
+      "original_hw": [
+        4867,
+        8192
+      ]
+    },
+    {
+      "source": "data162",
+      "candidates": 93,
+      "states": [
+        29,
+        28,
+        36
+      ],
+      "image_sha256": "a07efcb2ccc1ee1e42c8b34f04f488f20ee84911c8109094bff580f55ad25cc7",
+      "graph_sha256": "ca2ef59d74c4529c044e0084f22784c63188fe1def2ba85f04c75cc72a5b2039",
+      "grid_hw": [
+        1278,
+        2517
+      ],
+      "original_hw": [
+        4160,
+        8192
+      ]
+    },
+    {
+      "source": "data163",
+      "candidates": 234,
+      "states": [
+        146,
+        55,
+        33
+      ],
+      "image_sha256": "aa2137e1bc75437c730f8141a03ed2de8fe300cbe4162ae18eae2bfb8ad2c4d1",
+      "graph_sha256": "0a12aaef93e432aa185a7c18a5a63d2e312325a2b0a6c2b8bff3ac9bf1fc7a48",
+      "grid_hw": [
+        1278,
+        2517
+      ],
+      "original_hw": [
+        4160,
+        8192
+      ]
+    },
+    {
+      "source": "data164",
+      "candidates": 216,
+      "states": [
+        170,
+        26,
+        20
+      ],
+      "image_sha256": "840b4defbfdc595fd20d773dd9f0741a7b352f177e6c299ae8e8830f78ca1aa1",
+      "graph_sha256": "dab214c3eb75859a5ad92f04a62a467468961400422c1a3dae7dfd3b2ee6f522",
+      "grid_hw": [
+        1495,
+        2517
+      ],
+      "original_hw": [
+        4867,
+        8192
+      ]
+    },
+    {
+      "source": "data165",
+      "candidates": 240,
+      "states": [
+        170,
+        46,
+        24
+      ],
+      "image_sha256": "6829a72dec201d8b2008156d25f8ca4b981db74cd1c2bee2044a09dc80d9ab66",
+      "graph_sha256": "eb7e5301813bd76419084a552c3017ebe5a883257f9c1f56c5498aece817ec08",
+      "grid_hw": [
+        1278,
+        2517
+      ],
+      "original_hw": [
+        4160,
+        8192
+      ]
+    },
+    {
+      "source": "data166",
+      "candidates": 174,
+      "states": [
+        122,
+        11,
+        41
+      ],
+      "image_sha256": "df172f0f53ae33927f9fc9ac29be53ad9804c358432daf6d4eab833240b8f149",
+      "graph_sha256": "cba59e81fa5a65d229c2153c25a324cd06ff1610767680fbbdd0cc6f8764e093",
+      "grid_hw": [
+        1495,
+        2517
+      ],
+      "original_hw": [
+        4867,
+        8192
+      ]
+    },
+    {
+      "source": "data167",
+      "candidates": 165,
+      "states": [
+        75,
+        26,
+        64
+      ],
+      "image_sha256": "c9a4d817abb1ed93c1150673e9c4375e229fab15e24b553f4c9bafdf39efe499",
+      "graph_sha256": "3ae657df089590e8e94143a3aaca9d084f436f4dd7309201f94e1c05ccf56271",
+      "grid_hw": [
+        1495,
+        2517
+      ],
+      "original_hw": [
+        4867,
+        8192
+      ]
+    },
+    {
+      "source": "data168",
+      "candidates": 145,
+      "states": [
+        88,
+        17,
+        40
+      ],
+      "image_sha256": "2c1bd2f48dbe7cb56bbccef1fba58afab31da62d67dfdb965683735558042ace",
+      "graph_sha256": "9b539499a55cc2aee830ecd1b7c11e13d377cc06dcb8f285f0e37460a23696e7",
+      "grid_hw": [
+        1495,
+        2517
+      ],
+      "original_hw": [
+        4867,
+        8192
+      ]
+    },
+    {
+      "source": "data169",
+      "candidates": 165,
+      "states": [
+        104,
+        24,
+        37
+      ],
+      "image_sha256": "28a0fb919400fd8e8c0ce87dded6ec2cd82e6d9f7fdb94f77816b5135acfe813",
+      "graph_sha256": "b11d182dce8a79071d0fbdaed759070692afffb17a1fe23eff61067b4752d3c6",
+      "grid_hw": [
+        1495,
+        2517
+      ],
+      "original_hw": [
+        4867,
+        8192
+      ]
+    },
+    {
+      "source": "data170",
+      "candidates": 232,
+      "states": [
+        184,
+        13,
+        35
+      ],
+      "image_sha256": "a8b0284d82becd21b8dc7ea07a75e38f149af0f5adcfd0525f9793c33176a575",
+      "graph_sha256": "c4be3836cedc6de4d37d160950adfce1aae59336955f88313ba13d75bda47be9",
+      "grid_hw": [
+        1278,
+        2517
+      ],
+      "original_hw": [
+        4160,
+        8192
+      ]
+    },
+    {
+      "source": "data171",
+      "candidates": 158,
+      "states": [
+        91,
+        22,
+        45
+      ],
+      "image_sha256": "42b30f6e15fc92bcff543e5ea33d9217ffb48f261275dcdf86ac45df85c4b236",
+      "graph_sha256": "0f9f6003e843fa5e2590fb38c7ceaa19183e540ed27a8467209a816823ef2ea0",
+      "grid_hw": [
+        1495,
+        2517
+      ],
+      "original_hw": [
+        4867,
+        8192
+      ]
+    },
+    {
+      "source": "data172",
+      "candidates": 214,
+      "states": [
+        189,
+        12,
+        13
+      ],
+      "image_sha256": "8f3df2b673c9cef378d98995af4a2434e13caaf21abc786d61a48ceaaec877f7",
+      "graph_sha256": "6e7d30aadf0633b9e837975892d782b358c66d53b38f32d52c4175d10c7fde61",
+      "grid_hw": [
+        1278,
+        2517
+      ],
+      "original_hw": [
+        4160,
+        8192
+      ]
+    },
+    {
+      "source": "data173",
+      "candidates": 222,
+      "states": [
+        167,
+        35,
+        20
+      ],
+      "image_sha256": "ea05178ebc3349cda3a7e0f53008b51411983c0d21a8468c49a729cf94ebecf5",
+      "graph_sha256": "6efdcf524bc1d69b44a5b01d83172eac584fc2ef6344860880c286dde191324a",
+      "grid_hw": [
+        1278,
+        2517
+      ],
+      "original_hw": [
+        4160,
+        8192
+      ]
+    },
+    {
+      "source": "data174",
+      "candidates": 183,
+      "states": [
+        75,
+        50,
+        58
+      ],
+      "image_sha256": "d99800b99530a391406b66ce007a72e6a8e71db0a73f0583be62f34806429708",
+      "graph_sha256": "b8bd1164ce58d471b72216ff313a88c21f7d48bddd2057c58b2f1d92a3f769ce",
+      "grid_hw": [
+        1366,
+        2517
+      ],
+      "original_hw": [
+        4448,
+        8192
+      ]
+    },
+    {
+      "source": "data175",
+      "candidates": 224,
+      "states": [
+        163,
+        39,
+        22
+      ],
+      "image_sha256": "c86f6c4f610d7ae73c32a457a4ae6567da3e5e26426550e360a23d1c5319c439",
+      "graph_sha256": "7cda723fcde46536057d394bf7cba7d0af1d0fff67b4075c7ad255cd473426fe",
+      "grid_hw": [
+        1366,
+        2517
+      ],
+      "original_hw": [
+        4448,
+        8192
+      ]
+    },
+    {
+      "source": "data176",
+      "candidates": 108,
+      "states": [
+        60,
+        9,
+        39
+      ],
+      "image_sha256": "d303ec161bfedc4f9e483c877962cb41a08d8100db140c49f174e5914ff7fbe4",
+      "graph_sha256": "5baad9ec6a3fcf3b75c60fbc8e4230186245bfd78e7c2397ec7859f38f1e0164",
+      "grid_hw": [
+        1366,
+        2517
+      ],
+      "original_hw": [
+        4448,
+        8192
+      ]
+    },
+    {
+      "source": "data177",
+      "candidates": 96,
+      "states": [
+        56,
+        12,
+        28
+      ],
+      "image_sha256": "c3865c1928ae6f6c615ec5666fc672bd0c9f804be89fa472086c43bb79379093",
+      "graph_sha256": "c2e179f4f63975843dfea5060e78032fb7ff0d818e1dcc061cd058312cd2df62",
+      "grid_hw": [
+        664,
+        1180
+      ],
+      "original_hw": [
+        2160,
+        3840
+      ]
+    },
+    {
+      "source": "data178",
+      "candidates": 192,
+      "states": [
+        147,
+        19,
+        26
+      ],
+      "image_sha256": "153f69d1ee26f96500c0d3957ebd9a780ebe8fda0ec18ba77ddf254b6da89aa0",
+      "graph_sha256": "83f2fa6a944ca8ecde43fd445fe80c62b76540ac9e62440de7744b7381bbc735",
+      "grid_hw": [
+        1255,
+        2517
+      ],
+      "original_hw": [
+        4086,
+        8192
+      ]
+    },
+    {
+      "source": "data179",
+      "candidates": 240,
+      "states": [
+        185,
+        26,
+        29
+      ],
+      "image_sha256": "531fd96b27b648d4989aea2c43a332f7ba063ffd57470b55f63ecea2f9fa05ee",
+      "graph_sha256": "17645d2b1f1b6a317dc8db7e67828788886eab7029bff1fe5e502ea40619e7b2",
+      "grid_hw": [
+        1348,
+        2517
+      ],
+      "original_hw": [
+        4389,
+        8192
+      ]
+    },
+    {
+      "source": "data180",
+      "candidates": 224,
+      "states": [
+        148,
+        35,
+        41
+      ],
+      "image_sha256": "de61e0b41a52ef7b0d7d1a956ced68aff7537c8d1d8ec4a282cea9c5a9e66b90",
+      "graph_sha256": "cfa13a3277150634010895e6f0e69c7d9e7fd05d8af612d363dc1b3268c70887",
+      "grid_hw": [
+        1348,
+        2517
+      ],
+      "original_hw": [
+        4389,
+        8192
+      ]
+    },
+    {
+      "source": "data181",
+      "candidates": 152,
+      "states": [
+        46,
+        59,
+        47
+      ],
+      "image_sha256": "86b6da885f910aa555d96c85c7b6389589c9e05f3141bada51f477a3fd398b04",
+      "graph_sha256": "4a23e1713cbc3a2fbdc119657c5d6bbfa08c4d0c3632a065299f73e643db4265",
+      "grid_hw": [
+        1366,
+        2517
+      ],
+      "original_hw": [
+        4448,
+        8192
+      ]
+    },
+    {
+      "source": "data182",
+      "candidates": 224,
+      "states": [
+        154,
+        12,
+        58
+      ],
+      "image_sha256": "a3012beba3aae3aac811eff169758e2b0739b1ed06ace97dbb7e62258fb9b60d",
+      "graph_sha256": "645c5f989e8507fc2b295d8763e9b2ee332d106bc121d6377e7f0c9c63f1e5fb",
+      "grid_hw": [
+        1366,
+        2517
+      ],
+      "original_hw": [
+        4448,
+        8192
+      ]
+    },
+    {
+      "source": "data183",
+      "candidates": 103,
+      "states": [
+        36,
+        52,
+        15
+      ],
+      "image_sha256": "6cdffce9ca7664a358a26c6d69bc944bb2538d2e25f044f3cda30e034581a53a",
+      "graph_sha256": "e4b896bb826190d4f01bac7158abea5e02fe4eac7b2c1ec2083644ac84508369",
+      "grid_hw": [
+        1348,
+        2517
+      ],
+      "original_hw": [
+        4389,
+        8192
+      ]
+    },
+    {
+      "source": "data184",
+      "candidates": 116,
+      "states": [
+        43,
+        26,
+        47
+      ],
+      "image_sha256": "1edd62de13292aa249477fd5b6af6d5a1e8e59a326370f59ed9a737a02d5a50f",
+      "graph_sha256": "d642676e38e3aac862c856c1890eb794bbec2a12647d0be78a1869f9deece5aa",
+      "grid_hw": [
+        1348,
+        2517
+      ],
+      "original_hw": [
+        4389,
+        8192
+      ]
+    },
+    {
+      "source": "data185",
+      "candidates": 69,
+      "states": [
+        14,
+        11,
+        44
+      ],
+      "image_sha256": "878a2a614a432c453a8c1a5aa6fabb8a466807552e65d5dbbaa0e2a28165c820",
+      "graph_sha256": "e4f8820afc29375545b7c0012124904862247f8b26c754d6a03d4d488d7960f9",
+      "grid_hw": [
+        1348,
+        2517
+      ],
+      "original_hw": [
+        4389,
+        8192
+      ]
+    },
+    {
+      "source": "data186",
+      "candidates": 200,
+      "states": [
+        122,
+        16,
+        62
+      ],
+      "image_sha256": "693a9ee8253e20e19e4262217f2cbb3eb3706323034f2439456bfe320d2d74ea",
+      "graph_sha256": "c61cdc91519cf1477fd86a6085e10da87b1e57b88f992ab88ca6d7150cc01090",
+      "grid_hw": [
+        1366,
+        2517
+      ],
+      "original_hw": [
+        4448,
+        8192
+      ]
+    }
+  ]
+}

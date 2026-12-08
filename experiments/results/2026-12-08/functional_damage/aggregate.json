@@ -1,0 +1,126 @@
+{
+  "strict_binary": [
+    {
+      "threshold": 1.0,
+      "accepted": 0,
+      "proxy_false_max": 0,
+      "recovered_positive_pairs": 0,
+      "maximum_observed_loss": 0.0,
+      "mean_source_loss": 0.0,
+      "mean_source_distance_error_improvement": 0.0,
+      "new_false_reachable_pairs": 0,
+      "positive_pairs": 5396,
+      "negative_pairs": 1548
+    },
+    {
+      "threshold": 0.7,
+      "accepted": 2,
+      "proxy_false_max": 1,
+      "recovered_positive_pairs": 0,
+      "maximum_observed_loss": 0.0,
+      "mean_source_loss": 0.0,
+      "mean_source_distance_error_improvement": 0.0,
+      "new_false_reachable_pairs": 0,
+      "positive_pairs": 5396,
+      "negative_pairs": 1548
+    },
+    {
+      "threshold": 0.5,
+      "accepted": 134,
+      "proxy_false_max": 67,
+      "recovered_positive_pairs": 57,
+      "maximum_observed_loss": 0.0,
+      "mean_source_loss": 0.0,
+      "mean_source_distance_error_improvement": 0.009062174180050049,
+      "new_false_reachable_pairs": 0,
+      "positive_pairs": 5396,
+      "negative_pairs": 1548
+    },
+    {
+      "threshold": 0.3,
+      "accepted": 263,
+      "proxy_false_max": 134,
+      "recovered_positive_pairs": 85,
+      "maximum_observed_loss": 0.0016119797627374925,
+      "mean_source_loss": 0.0001151414116241066,
+      "mean_source_distance_error_improvement": 0.028119483183901804,
+      "new_false_reachable_pairs": 0,
+      "positive_pairs": 5396,
+      "negative_pairs": 1548
+    },
+    {
+      "threshold": 0.0,
+      "accepted": 280,
+      "proxy_false_max": 145,
+      "recovered_positive_pairs": 85,
+      "maximum_observed_loss": 0.0016119797627374925,
+      "mean_source_loss": 0.0001151414116241066,
+      "mean_source_distance_error_improvement": 0.028119483183901804,
+      "new_false_reachable_pairs": 0,
+      "positive_pairs": 5396,
+      "negative_pairs": 1548
+    }
+  ],
+  "ternary_route": [
+    {
+      "threshold": 1.0,
+      "accepted": 0,
+      "proxy_false_max": 0,
+      "recovered_positive_pairs": 0,
+      "maximum_observed_loss": 0.0,
+      "mean_source_loss": 0.0,
+      "mean_source_distance_error_improvement": 0.0,
+      "new_false_reachable_pairs": 0,
+      "positive_pairs": 5396,
+      "negative_pairs": 1548
+    },
+    {
+      "threshold": 0.7,
+      "accepted": 2,
+      "proxy_false_max": 1,
+      "recovered_positive_pairs": 0,
+      "maximum_observed_loss": 0.0,
+      "mean_source_loss": 0.0,
+      "mean_source_distance_error_improvement": 0.0,
+      "new_false_reachable_pairs": 0,
+      "positive_pairs": 5396,
+      "negative_pairs": 1548
+    },
+    {
+      "threshold": 0.5,
+      "accepted": 137,
+      "proxy_false_max": 69,
+      "recovered_positive_pairs": 57,
+      "maximum_observed_loss": 0.0,
+      "mean_source_loss": 0.0,
+      "mean_source_distance_error_improvement": 0.009062174180050049,
+      "new_false_reachable_pairs": 0,
+      "positive_pairs": 5396,
+      "negative_pairs": 1548
+    },
+    {
+      "threshold": 0.3,
+      "accepted": 265,
+      "proxy_false_max": 135,
+      "recovered_positive_pairs": 85,
+      "maximum_observed_loss": 0.0016119797627374925,
+      "mean_source_loss": 0.0001151414116241066,
+      "mean_source_distance_error_improvement": 0.028119483183901804,
+      "new_false_reachable_pairs": 0,
+      "positive_pairs": 5396,
+      "negative_pairs": 1548
+    },
+    {
+      "threshold": 0.0,
+      "accepted": 280,
+      "proxy_false_max": 145,
+      "recovered_positive_pairs": 85,
+      "maximum_observed_loss": 0.0016119797627374925,
+      "mean_source_loss": 0.0001151414116241066,
+      "mean_source_distance_error_improvement": 0.028119483183901804,
+      "new_false_reachable_pairs": 0,
+      "positive_pairs": 5396,
+      "negative_pairs": 1548
+    }
+  ]
+}

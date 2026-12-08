@@ -1,0 +1,137 @@
+{
+  "date": "2026-12-08",
+  "tests_passed": 130,
+  "tests_failed": 0,
+  "cpu_replayed_paths": 10164,
+  "frozen_calibration_policy_hash_verified": true,
+  "functional_sources": 14,
+  "functional_conditions": 140,
+  "hash_scope": "Current new/modified files; excludes this manifest; text LF normalized",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256_text_lf": "667221ba28e187a0328570e9ac550b792462d5b178190205838a9ef79cec4dc4",
+      "canonical_bytes": 6701
+    },
+    {
+      "path": "code/functional_graph_diagnostics.py",
+      "sha256_text_lf": "90a6b8f16de523c0fc90f00c227af04332ce9ee93729cf7324968dda03efc7b0",
+      "canonical_bytes": 4637
+    },
+    {
+      "path": "code/replay_tolerance_cohorts.py",
+      "sha256_text_lf": "594708df5520bd74cfecfc0a0f7f73c09265aad44e42631d4e52146b663a3293",
+      "canonical_bytes": 3401
+    },
+    {
+      "path": "code/run_functional_damage_pilot.py",
+      "sha256_text_lf": "e8a40eee08929840829f05624bbf27c400fba255f420953d753db23602cb7681",
+      "canonical_bytes": 6481
+    },
+    {
+      "path": "code/test_functional_graph_diagnostics.py",
+      "sha256_text_lf": "182d7b3e249a6354ae07fa79c537d0d5b60a717f5c195617f84a72ded2962752",
+      "canonical_bytes": 1383
+    },
+    {
+      "path": "experiments/2026-12-07_functional_damage_pilot_plan.md",
+      "sha256_text_lf": "4e5588720120ad4591a480aa69006ee3a9ae993b7dc6e09e19dc660cae957d29",
+      "canonical_bytes": 2720
+    },
+    {
+      "path": "experiments/2026-12-08_tolerance_and_functional_results.md",
+      "sha256_text_lf": "46ff5db74bb1313e3ea484f5a93950350117ef73942d8bab28d4eaf70839e6fc",
+      "canonical_bytes": 6920
+    },
+    {
+      "path": "experiments/results/2026-12-07/tolerance_calibration/per_candidate.csv",
+      "sha256_text_lf": "bf8cc05c2bd8d00a0b11e384a9d06c13b55157b26b29e068b8feb7892a6126f4",
+      "canonical_bytes": 280866
+    },
+    {
+      "path": "experiments/results/2026-12-07/tolerance_calibration/progress.json",
+      "sha256_text_lf": "6295579534b135754666fbf038b90309e8abca6e21eca167ee1d15b9e25f38dc",
+      "canonical_bytes": 4632
+    },
+    {
+      "path": "experiments/results/2026-12-07/tolerance_calibration_screen/candidate_scores.csv",
+      "sha256_text_lf": "17538d51ab8428c07ed2aa298197175b86edef24183db319af4d064e504cbee3",
+      "canonical_bytes": 159053
+    },
+    {
+      "path": "experiments/results/2026-12-07/tolerance_calibration_screen/summary.json",
+      "sha256_text_lf": "3c8d0cd0c9a9b7b913773cc2e5a96075041da4596f0e1194ed55640099aa8b10",
+      "canonical_bytes": 103879
+    },
+    {
+      "path": "experiments/results/2026-12-07/tolerance_development/per_candidate.csv",
+      "sha256_text_lf": "49ed739f6a4bafeab5ce772948b522f702c1444015e68aed282528fb1a849989",
+      "canonical_bytes": 953737
+    },
+    {
+      "path": "experiments/results/2026-12-07/tolerance_development/progress.json",
+      "sha256_text_lf": "7bd254f9e6f275d0e784b80aa8dd0c7497624e3551232bf9ca7414de56ab1755",
+      "canonical_bytes": 13896
+    },
+    {
+      "path": "experiments/results/2026-12-07/tolerance_development/summary.json",
+      "sha256_text_lf": "d86365cd548ea95a885f96c3e40dd6c57597988087520313bde5c3a78ae99e59",
+      "canonical_bytes": 15170
+    },
+    {
+      "path": "experiments/results/2026-12-07/tolerance_development_screen/candidate_scores.csv",
+      "sha256_text_lf": "118ba3c9e2213816622c6b2a06fe7abbab53f14ad4685fb90bce562958f3a2b2",
+      "canonical_bytes": 551482
+    },
+    {
+      "path": "experiments/results/2026-12-07/tolerance_development_screen/summary.json",
+      "sha256_text_lf": "2076f8e6641412d8597d15753c01f4c897f2df996951ef5b81045b0b5437c924",
+      "canonical_bytes": 9807
+    },
+    {
+      "path": "experiments/results/2026-12-07/tolerance_fit/per_candidate.csv",
+      "sha256_text_lf": "4361cdb1e49ecfa869491241a9e363da94fb753efb493786547e4cd5bc57d921",
+      "canonical_bytes": 430945
+    },
+    {
+      "path": "experiments/results/2026-12-07/tolerance_fit/progress.json",
+      "sha256_text_lf": "8934a4ebf926294cf572cefcf256aa038265a188e90ec4a7993957edeae43691",
+      "canonical_bytes": 5899
+    },
+    {
+      "path": "experiments/results/2026-12-07/tolerance_models/oof_predictions.csv",
+      "sha256_text_lf": "8a3d80e1c82c376177f1cb7e138e4f07db82d41b06d6f9d36d2304041434f7c8",
+      "canonical_bytes": 257704
+    },
+    {
+      "path": "experiments/results/2026-12-07/tolerance_validation/replay.json",
+      "sha256_text_lf": "286e7accc305d95c557370c7d5ff3e57e9b7dd9c768f20451af11a2c5d34fd8e",
+      "canonical_bytes": 485
+    },
+    {
+      "path": "experiments/results/2026-12-08/functional_damage/aggregate.json",
+      "sha256_text_lf": "90f6ecc4ffb92eb9f9e799547fd6361d9ffe1be25d9fb656fac87dc31979dd46",
+      "canonical_bytes": 3726
+    },
+    {
+      "path": "experiments/results/2026-12-08/functional_damage/diagnostic.jpg",
+      "sha256_text_lf": "804aeda0a66cfd325b62a06fbfc4c66da9c88c7eb293b9c20e8ac7ce373c720f",
+      "canonical_bytes": 88484
+    },
+    {
+      "path": "experiments/results/2026-12-08/functional_damage/progress.json",
+      "sha256_text_lf": "76525ddccaa0a5febc656d0743de7720ff0668b709bf1653fcebfe0996867e03",
+      "canonical_bytes": 67764
+    },
+    {
+      "path": "experiments/results/2026-12-08/functional_damage/summary.json",
+      "sha256_text_lf": "8f95d833b84d8c5b4afef77aaf61e334cd7e90234bce6ba81a5bb20c9bd0e364",
+      "canonical_bytes": 68090
+    },
+    {
+      "path": "manuscripts/road_graph_reliability_draft.md",
+      "sha256_text_lf": "d4e7b57ff7265315f5d2048537fab673f7e9e25c1fa4d760311b6de61742b66d",
+      "canonical_bytes": 20146
+    }
+  ]
+}
