@@ -1,0 +1,687 @@
+{
+  "scope": "Selection-cohort label semantics only, identical fixed GT query endpoints; no model inference or new fit",
+  "source_count": 9,
+  "records": [
+    {
+      "source": "data0",
+      "patches": 8,
+      "raw_sampled_directed_queries": 15576,
+      "unique_directed_queries_within_patch": 1418,
+      "reverse_label_disagreements": 0,
+      "matrix4_bfs_rows_corridor_columns": [
+        [
+          320,
+          588
+        ],
+        [
+          1,
+          509
+        ]
+      ],
+      "matrix8_bfs_rows_corridor_columns": [
+        [
+          256,
+          652
+        ],
+        [
+          0,
+          510
+        ]
+      ],
+      "seconds": 4.343000000000757
+    },
+    {
+      "source": "data17",
+      "patches": 8,
+      "raw_sampled_directed_queries": 24828,
+      "unique_directed_queries_within_patch": 3400,
+      "reverse_label_disagreements": 0,
+      "matrix4_bfs_rows_corridor_columns": [
+        [
+          1618,
+          734
+        ],
+        [
+          75,
+          973
+        ]
+      ],
+      "matrix8_bfs_rows_corridor_columns": [
+        [
+          1262,
+          1090
+        ],
+        [
+          12,
+          1036
+        ]
+      ],
+      "seconds": 5.078000000001339
+    },
+    {
+      "source": "data20",
+      "patches": 8,
+      "raw_sampled_directed_queries": 23500,
+      "unique_directed_queries_within_patch": 4075,
+      "reverse_label_disagreements": 0,
+      "matrix4_bfs_rows_corridor_columns": [
+        [
+          1401,
+          1295
+        ],
+        [
+          26,
+          1353
+        ]
+      ],
+      "matrix8_bfs_rows_corridor_columns": [
+        [
+          1002,
+          1694
+        ],
+        [
+          4,
+          1375
+        ]
+      ],
+      "seconds": 5.985000000000582
+    },
+    {
+      "source": "data27",
+      "patches": 8,
+      "raw_sampled_directed_queries": 23835,
+      "unique_directed_queries_within_patch": 4555,
+      "reverse_label_disagreements": 0,
+      "matrix4_bfs_rows_corridor_columns": [
+        [
+          2183,
+          1042
+        ],
+        [
+          116,
+          1214
+        ]
+      ],
+      "matrix8_bfs_rows_corridor_columns": [
+        [
+          1890,
+          1335
+        ],
+        [
+          40,
+          1290
+        ]
+      ],
+      "seconds": 7.171999999998661
+    },
+    {
+      "source": "data35",
+      "patches": 8,
+      "raw_sampled_directed_queries": 21580,
+      "unique_directed_queries_within_patch": 1992,
+      "reverse_label_disagreements": 0,
+      "matrix4_bfs_rows_corridor_columns": [
+        [
+          255,
+          960
+        ],
+        [
+          0,
+          777
+        ]
+      ],
+      "matrix8_bfs_rows_corridor_columns": [
+        [
+          195,
+          1020
+        ],
+        [
+          0,
+          777
+        ]
+      ],
+      "seconds": 3.4219999999986612
+    },
+    {
+      "source": "data44",
+      "patches": 8,
+      "raw_sampled_directed_queries": 23167,
+      "unique_directed_queries_within_patch": 2027,
+      "reverse_label_disagreements": 0,
+      "matrix4_bfs_rows_corridor_columns": [
+        [
+          489,
+          814
+        ],
+        [
+          11,
+          713
+        ]
+      ],
+      "matrix8_bfs_rows_corridor_columns": [
+        [
+          410,
+          893
+        ],
+        [
+          4,
+          720
+        ]
+      ],
+      "seconds": 3.1089999999967404
+    },
+    {
+      "source": "data45",
+      "patches": 8,
+      "raw_sampled_directed_queries": 21594,
+      "unique_directed_queries_within_patch": 1150,
+      "reverse_label_disagreements": 0,
+      "matrix4_bfs_rows_corridor_columns": [
+        [
+          162,
+          542
+        ],
+        [
+          4,
+          442
+        ]
+      ],
+      "matrix8_bfs_rows_corridor_columns": [
+        [
+          138,
+          566
+        ],
+        [
+          2,
+          444
+        ]
+      ],
+      "seconds": 1.937000000005355
+    },
+    {
+      "source": "data46",
+      "patches": 8,
+      "raw_sampled_directed_queries": 17818,
+      "unique_directed_queries_within_patch": 1692,
+      "reverse_label_disagreements": 0,
+      "matrix4_bfs_rows_corridor_columns": [
+        [
+          368,
+          730
+        ],
+        [
+          4,
+          590
+        ]
+      ],
+      "matrix8_bfs_rows_corridor_columns": [
+        [
+          329,
+          769
+        ],
+        [
+          2,
+          592
+        ]
+      ],
+      "seconds": 2.7039999999979045
+    },
+    {
+      "source": "data73",
+      "patches": 8,
+      "raw_sampled_directed_queries": 24566,
+      "unique_directed_queries_within_patch": 2364,
+      "reverse_label_disagreements": 0,
+      "matrix4_bfs_rows_corridor_columns": [
+        [
+          691,
+          902
+        ],
+        [
+          1,
+          770
+        ]
+      ],
+      "matrix8_bfs_rows_corridor_columns": [
+        [
+          644,
+          949
+        ],
+        [
+          1,
+          770
+        ]
+      ],
+      "seconds": 3.6710000000020955
+    }
+  ],
+  "matrix4_bfs_rows_corridor_columns": [
+    [
+      7487,
+      7607
+    ],
+    [
+      238,
+      7341
+    ]
+  ],
+  "matrix8_bfs_rows_corridor_columns": [
+    [
+      6126,
+      8968
+    ],
+    [
+      65,
+      7514
+    ]
+  ],
+  "examples": {
+    "bfs_positive_corridor_negative": [
+      {
+        "source": "data0",
+        "stem": "data0_p00",
+        "first": 14,
+        "last": 57,
+        "bfs_label": 1,
+        "corridor4": 0,
+        "corridor8": 1,
+        "length_m": 18.200876668864566,
+        "endpoints_rc_m": [
+          [
+            380.4916441440582,
+            1894.748330116272
+          ],
+          [
+            362.6302406191826,
+            1898.2472121715546
+          ]
+        ],
+        "strict_result": {
+          "start_matched": true,
+          "end_matched": true,
+          "global_reachable": true,
+          "geometry_support_fraction": 0.75,
+          "corridor_feasible": false,
+          "corridor_distance_m": null,
+          "graph_supported_proxy": false,
+          "proposed_length_m": 18.200876668864563
+        },
+        "relaxed_result": {
+          "start_matched": true,
+          "end_matched": true,
+          "global_reachable": true,
+          "geometry_support_fraction": 1.0,
+          "corridor_feasible": true,
+          "corridor_distance_m": 16.43553183854573,
+          "graph_supported_proxy": true,
+          "proposed_length_m": 18.200876668864563
+        }
+      },
+      {
+        "source": "data17",
+        "stem": "data17_p00",
+        "first": 0,
+        "last": 67,
+        "bfs_label": 1,
+        "corridor4": 0,
+        "corridor8": 1,
+        "length_m": 21.86062095019754,
+        "endpoints_rc_m": [
+          [
+            770.617738366127,
+            1542.926013469696
+          ],
+          [
+            779.2484983801842,
+            1522.8412747383118
+          ]
+        ],
+        "strict_result": {
+          "start_matched": true,
+          "end_matched": true,
+          "global_reachable": true,
+          "geometry_support_fraction": 0.8260869565217391,
+          "corridor_feasible": false,
+          "corridor_distance_m": null,
+          "graph_supported_proxy": false,
+          "proposed_length_m": 21.860620950197546
+        },
+        "relaxed_result": {
+          "start_matched": true,
+          "end_matched": true,
+          "global_reachable": true,
+          "geometry_support_fraction": 1.0,
+          "corridor_feasible": true,
+          "corridor_distance_m": 23.229154522266388,
+          "graph_supported_proxy": true,
+          "proposed_length_m": 21.860620950197546
+        }
+      },
+      {
+        "source": "data17",
+        "stem": "data17_p00",
+        "first": 36,
+        "last": 58,
+        "bfs_label": 1,
+        "corridor4": 0,
+        "corridor8": 1,
+        "length_m": 30.88674037468214,
+        "endpoints_rc_m": [
+          [
+            818.4584081172943,
+            1327.6393711566925
+          ],
+          [
+            848.3599573373795,
+            1319.900631904602
+          ]
+        ],
+        "strict_result": {
+          "start_matched": true,
+          "end_matched": true,
+          "global_reachable": true,
+          "geometry_support_fraction": 0.5625,
+          "corridor_feasible": false,
+          "corridor_distance_m": null,
+          "graph_supported_proxy": false,
+          "proposed_length_m": 30.886740374682134
+        },
+        "relaxed_result": {
+          "start_matched": true,
+          "end_matched": true,
+          "global_reachable": true,
+          "geometry_support_fraction": 1.0,
+          "corridor_feasible": true,
+          "corridor_distance_m": 33.37149568980874,
+          "graph_supported_proxy": true,
+          "proposed_length_m": 30.886740374682134
+        }
+      },
+      {
+        "source": "data17",
+        "stem": "data17_p00",
+        "first": 41,
+        "last": 74,
+        "bfs_label": 1,
+        "corridor4": 0,
+        "corridor8": 1,
+        "length_m": 27.687081146499928,
+        "endpoints_rc_m": [
+          [
+            712.2342381626368,
+            1146.2538912892342
+          ],
+          [
+            697.3354266956449,
+            1122.917227447033
+          ]
+        ],
+        "strict_result": {
+          "start_matched": true,
+          "end_matched": true,
+          "global_reachable": true,
+          "geometry_support_fraction": 1.0,
+          "corridor_feasible": false,
+          "corridor_distance_m": null,
+          "graph_supported_proxy": false,
+          "proposed_length_m": 27.687081146499924
+        },
+        "relaxed_result": {
+          "start_matched": true,
+          "end_matched": true,
+          "global_reachable": true,
+          "geometry_support_fraction": 1.0,
+          "corridor_feasible": true,
+          "corridor_distance_m": 28.85163710459411,
+          "graph_supported_proxy": true,
+          "proposed_length_m": 27.687081146499924
+        }
+      },
+      {
+        "source": "data17",
+        "stem": "data17_p00",
+        "first": 50,
+        "last": 62,
+        "bfs_label": 1,
+        "corridor4": 0,
+        "corridor8": 0,
+        "length_m": 20.30747992793892,
+        "endpoints_rc_m": [
+          [
+            1123.70103597641,
+            1305.8500289916992
+          ],
+          [
+            1112.3128235340118,
+            1289.0362739562988
+          ]
+        ],
+        "strict_result": {
+          "start_matched": true,
+          "end_matched": true,
+          "global_reachable": true,
+          "geometry_support_fraction": 0.5909090909090909,
+          "corridor_feasible": false,
+          "corridor_distance_m": null,
+          "graph_supported_proxy": false,
+          "proposed_length_m": 20.307479927938925
+        },
+        "relaxed_result": {
+          "start_matched": true,
+          "end_matched": true,
+          "global_reachable": true,
+          "geometry_support_fraction": 1.0,
+          "corridor_feasible": false,
+          "corridor_distance_m": null,
+          "graph_supported_proxy": false,
+          "proposed_length_m": 20.307479927938925
+        }
+      }
+    ],
+    "bfs_negative_corridor_positive": [
+      {
+        "source": "data0",
+        "stem": "data0_p00",
+        "first": 0,
+        "last": 10,
+        "bfs_label": 0,
+        "corridor4": 1,
+        "corridor8": 1,
+        "length_m": 43.63291933835657,
+        "endpoints_rc_m": [
+          [
+            431.421160697937,
+            1650.3554731607437
+          ],
+          [
+            440.50559401512146,
+            1607.6787263154984
+          ]
+        ],
+        "strict_result": {
+          "start_matched": true,
+          "end_matched": true,
+          "global_reachable": true,
+          "geometry_support_fraction": 1.0,
+          "corridor_feasible": true,
+          "corridor_distance_m": 43.63331162093368,
+          "graph_supported_proxy": true,
+          "proposed_length_m": 43.63291933835658
+        },
+        "relaxed_result": {
+          "start_matched": true,
+          "end_matched": true,
+          "global_reachable": true,
+          "geometry_support_fraction": 1.0,
+          "corridor_feasible": true,
+          "corridor_distance_m": 43.63331162093368,
+          "graph_supported_proxy": true,
+          "proposed_length_m": 43.63291933835658
+        }
+      },
+      {
+        "source": "data0",
+        "stem": "data0_p00",
+        "first": 0,
+        "last": 53,
+        "bfs_label": 0,
+        "corridor4": 1,
+        "corridor8": 1,
+        "length_m": 53.53591532227367,
+        "endpoints_rc_m": [
+          [
+            431.421160697937,
+            1650.3554731607437
+          ],
+          [
+            419.34289038181305,
+            1702.5111019611359
+          ]
+        ],
+        "strict_result": {
+          "start_matched": true,
+          "end_matched": true,
+          "global_reachable": true,
+          "geometry_support_fraction": 1.0,
+          "corridor_feasible": true,
+          "corridor_distance_m": 52.036337143560615,
+          "graph_supported_proxy": true,
+          "proposed_length_m": 53.53591532227368
+        },
+        "relaxed_result": {
+          "start_matched": true,
+          "end_matched": true,
+          "global_reachable": true,
+          "geometry_support_fraction": 1.0,
+          "corridor_feasible": true,
+          "corridor_distance_m": 52.036337143560615,
+          "graph_supported_proxy": true,
+          "proposed_length_m": 53.53591532227368
+        }
+      },
+      {
+        "source": "data0",
+        "stem": "data0_p00",
+        "first": 1,
+        "last": 19,
+        "bfs_label": 0,
+        "corridor4": 1,
+        "corridor8": 1,
+        "length_m": 45.26008007768317,
+        "endpoints_rc_m": [
+          [
+            456.6720128059387,
+            1522.9475274682045
+          ],
+          [
+            448.6009031534195,
+            1567.4821436405182
+          ]
+        ],
+        "strict_result": {
+          "start_matched": true,
+          "end_matched": true,
+          "global_reachable": true,
+          "geometry_support_fraction": 1.0,
+          "corridor_feasible": true,
+          "corridor_distance_m": 43.79595521900664,
+          "graph_supported_proxy": true,
+          "proposed_length_m": 45.26008007768316
+        },
+        "relaxed_result": {
+          "start_matched": true,
+          "end_matched": true,
+          "global_reachable": true,
+          "geometry_support_fraction": 1.0,
+          "corridor_feasible": true,
+          "corridor_distance_m": 43.79595521900664,
+          "graph_supported_proxy": true,
+          "proposed_length_m": 45.26008007768316
+        }
+      },
+      {
+        "source": "data0",
+        "stem": "data0_p00",
+        "first": 1,
+        "last": 25,
+        "bfs_label": 0,
+        "corridor4": 1,
+        "corridor8": 1,
+        "length_m": 62.94810729944684,
+        "endpoints_rc_m": [
+          [
+            456.6720128059387,
+            1522.9475274682045
+          ],
+          [
+            446.1817741394043,
+            1585.0153863430023
+          ]
+        ],
+        "strict_result": {
+          "start_matched": true,
+          "end_matched": true,
+          "global_reachable": true,
+          "geometry_support_fraction": 1.0,
+          "corridor_feasible": true,
+          "corridor_distance_m": 61.463443773889345,
+          "graph_supported_proxy": true,
+          "proposed_length_m": 62.948107299446804
+        },
+        "relaxed_result": {
+          "start_matched": true,
+          "end_matched": true,
+          "global_reachable": true,
+          "geometry_support_fraction": 1.0,
+          "corridor_feasible": true,
+          "corridor_distance_m": 61.463443773889345,
+          "graph_supported_proxy": true,
+          "proposed_length_m": 62.948107299446804
+        }
+      },
+      {
+        "source": "data0",
+        "stem": "data0_p00",
+        "first": 1,
+        "last": 44,
+        "bfs_label": 0,
+        "corridor4": 1,
+        "corridor8": 1,
+        "length_m": 42.85926306153048,
+        "endpoints_rc_m": [
+          [
+            456.6720128059387,
+            1522.9475274682045
+          ],
+          [
+            465.2227908372879,
+            1480.9499010443687
+          ]
+        ],
+        "strict_result": {
+          "start_matched": true,
+          "end_matched": true,
+          "global_reachable": true,
+          "geometry_support_fraction": 1.0,
+          "corridor_feasible": true,
+          "corridor_distance_m": 42.84110256694977,
+          "graph_supported_proxy": true,
+          "proposed_length_m": 42.85926306153048
+        },
+        "relaxed_result": {
+          "start_matched": true,
+          "end_matched": true,
+          "global_reachable": true,
+          "geometry_support_fraction": 1.0,
+          "corridor_feasible": true,
+          "corridor_distance_m": 42.84110256694977,
+          "graph_supported_proxy": true,
+          "proposed_length_m": 42.85926306153048
+        }
+      }
+    ]
+  },
+  "raw_csv_sha256": "3b19ccf9bddea9eeea92a2cc26d348fd6c7baf54cb2437a868b4d77fb416dc80",
+  "wall_seconds": 37.57800000000134,
+  "plan_sha256_lf": "fc2ae6264cfedd03312c9a69e575f00437e86b3b342e8534cc82aef5865c46a6"
+}

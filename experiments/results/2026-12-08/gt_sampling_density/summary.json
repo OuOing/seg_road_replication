@@ -1,0 +1,415 @@
+{
+  "scope": "Same fixed GT query IDs and context; diagnostic label dependence on annotation refinement",
+  "source_count": 9,
+  "records": [
+    {
+      "source": "data0",
+      "base_vertices": 2300,
+      "refined_vertices": 4608,
+      "hop_matrix_original_rows_refined_columns": [
+        [
+          908,
+          0
+        ],
+        [
+          2,
+          508
+        ]
+      ],
+      "length_matrix_original_rows_refined_columns": [
+        [
+          908,
+          0
+        ],
+        [
+          0,
+          510
+        ]
+      ],
+      "unique_queries": 1418,
+      "corridor_query_checks": 50,
+      "corridor_disagreements": [],
+      "seconds": 1.6409999999959837
+    },
+    {
+      "source": "data17",
+      "base_vertices": 4180,
+      "refined_vertices": 8353,
+      "hop_matrix_original_rows_refined_columns": [
+        [
+          2352,
+          0
+        ],
+        [
+          16,
+          1032
+        ]
+      ],
+      "length_matrix_original_rows_refined_columns": [
+        [
+          2352,
+          0
+        ],
+        [
+          0,
+          1048
+        ]
+      ],
+      "unique_queries": 3400,
+      "corridor_query_checks": 50,
+      "corridor_disagreements": [],
+      "seconds": 1.5310000000026776
+    },
+    {
+      "source": "data20",
+      "base_vertices": 5570,
+      "refined_vertices": 11141,
+      "hop_matrix_original_rows_refined_columns": [
+        [
+          2696,
+          0
+        ],
+        [
+          11,
+          1368
+        ]
+      ],
+      "length_matrix_original_rows_refined_columns": [
+        [
+          2696,
+          0
+        ],
+        [
+          0,
+          1379
+        ]
+      ],
+      "unique_queries": 4075,
+      "corridor_query_checks": 50,
+      "corridor_disagreements": [],
+      "seconds": 1.875
+    },
+    {
+      "source": "data27",
+      "base_vertices": 5906,
+      "refined_vertices": 11805,
+      "hop_matrix_original_rows_refined_columns": [
+        [
+          3225,
+          0
+        ],
+        [
+          19,
+          1311
+        ]
+      ],
+      "length_matrix_original_rows_refined_columns": [
+        [
+          3226,
+          0
+        ],
+        [
+          0,
+          1329
+        ]
+      ],
+      "unique_queries": 4555,
+      "corridor_query_checks": 50,
+      "corridor_disagreements": [],
+      "seconds": 2.0
+    },
+    {
+      "source": "data35",
+      "base_vertices": 1983,
+      "refined_vertices": 3966,
+      "hop_matrix_original_rows_refined_columns": [
+        [
+          1215,
+          0
+        ],
+        [
+          0,
+          777
+        ]
+      ],
+      "length_matrix_original_rows_refined_columns": [
+        [
+          1215,
+          0
+        ],
+        [
+          0,
+          777
+        ]
+      ],
+      "unique_queries": 1992,
+      "corridor_query_checks": 50,
+      "corridor_disagreements": [],
+      "seconds": 0.875
+    },
+    {
+      "source": "data44",
+      "base_vertices": 2902,
+      "refined_vertices": 5808,
+      "hop_matrix_original_rows_refined_columns": [
+        [
+          1303,
+          0
+        ],
+        [
+          12,
+          712
+        ]
+      ],
+      "length_matrix_original_rows_refined_columns": [
+        [
+          1305,
+          0
+        ],
+        [
+          0,
+          722
+        ]
+      ],
+      "unique_queries": 2027,
+      "corridor_query_checks": 50,
+      "corridor_disagreements": [],
+      "seconds": 1.110000000000582
+    },
+    {
+      "source": "data45",
+      "base_vertices": 2329,
+      "refined_vertices": 4659,
+      "hop_matrix_original_rows_refined_columns": [
+        [
+          704,
+          0
+        ],
+        [
+          0,
+          446
+        ]
+      ],
+      "length_matrix_original_rows_refined_columns": [
+        [
+          704,
+          0
+        ],
+        [
+          0,
+          446
+        ]
+      ],
+      "unique_queries": 1150,
+      "corridor_query_checks": 50,
+      "corridor_disagreements": [],
+      "seconds": 1.0619999999980791
+    },
+    {
+      "source": "data46",
+      "base_vertices": 2675,
+      "refined_vertices": 5355,
+      "hop_matrix_original_rows_refined_columns": [
+        [
+          1098,
+          0
+        ],
+        [
+          6,
+          588
+        ]
+      ],
+      "length_matrix_original_rows_refined_columns": [
+        [
+          1100,
+          0
+        ],
+        [
+          0,
+          592
+        ]
+      ],
+      "unique_queries": 1692,
+      "corridor_query_checks": 50,
+      "corridor_disagreements": [],
+      "seconds": 0.9530000000013388
+    },
+    {
+      "source": "data73",
+      "base_vertices": 3445,
+      "refined_vertices": 6888,
+      "hop_matrix_original_rows_refined_columns": [
+        [
+          1593,
+          0
+        ],
+        [
+          1,
+          770
+        ]
+      ],
+      "length_matrix_original_rows_refined_columns": [
+        [
+          1593,
+          0
+        ],
+        [
+          0,
+          771
+        ]
+      ],
+      "unique_queries": 2364,
+      "corridor_query_checks": 50,
+      "corridor_disagreements": [],
+      "seconds": 1.2189999999973224
+    }
+  ],
+  "examples": [
+    {
+      "source": "data0",
+      "stem": "data0_p03",
+      "local_points": [
+        1,
+        36
+      ],
+      "gt_vertex_ids": [
+        239,
+        1185
+      ],
+      "endpoints_rc_m": [
+        [
+          503.9495980918217,
+          424.5993454697514
+        ],
+        [
+          473.13436588912424,
+          451.0979317786273
+        ]
+      ],
+      "original_hop_label": true,
+      "refined_hop_label": false,
+      "length_bounded_label": true
+    },
+    {
+      "source": "data0",
+      "stem": "data0_p03",
+      "local_points": [
+        36,
+        1
+      ],
+      "gt_vertex_ids": [
+        1185,
+        239
+      ],
+      "endpoints_rc_m": [
+        [
+          473.13436588912424,
+          451.0979317786273
+        ],
+        [
+          503.9495980918217,
+          424.5993454697514
+        ]
+      ],
+      "original_hop_label": true,
+      "refined_hop_label": false,
+      "length_bounded_label": true
+    },
+    {
+      "source": "data17",
+      "stem": "data17_p00",
+      "local_points": [
+        1,
+        22
+      ],
+      "gt_vertex_ids": [
+        653,
+        3134
+      ],
+      "endpoints_rc_m": [
+        [
+          1023.2993781742507,
+          1489.1301168427217
+        ],
+        [
+          1063.7439533163456,
+          1453.7579810319373
+        ]
+      ],
+      "original_hop_label": true,
+      "refined_hop_label": false,
+      "length_bounded_label": true
+    },
+    {
+      "source": "data17",
+      "stem": "data17_p00",
+      "local_points": [
+        22,
+        1
+      ],
+      "gt_vertex_ids": [
+        3134,
+        653
+      ],
+      "endpoints_rc_m": [
+        [
+          1063.7439533163456,
+          1453.7579810319373
+        ],
+        [
+          1023.2993781742507,
+          1489.1301168427217
+        ]
+      ],
+      "original_hop_label": true,
+      "refined_hop_label": false,
+      "length_bounded_label": true
+    },
+    {
+      "source": "data17",
+      "stem": "data17_p02",
+      "local_points": [
+        42,
+        68
+      ],
+      "gt_vertex_ids": [
+        3931,
+        3885
+      ],
+      "endpoints_rc_m": [
+        [
+          1371.4131577222122,
+          921.8485055277314
+        ],
+        [
+          1348.8281484454958,
+          911.1912151488979
+        ]
+      ],
+      "original_hop_label": true,
+      "refined_hop_label": false,
+      "length_bounded_label": true
+    }
+  ],
+  "hop_matrix_original_rows_refined_columns": [
+    [
+      15094,
+      0
+    ],
+    [
+      67,
+      7512
+    ]
+  ],
+  "length_matrix_original_rows_refined_columns": [
+    [
+      15099,
+      0
+    ],
+    [
+      0,
+      7574
+    ]
+  ],
+  "wall_seconds": 12.98399999999674
+}

@@ -125,6 +125,8 @@ Seg-Road v1：已完成阶段性 baseline 收口
 
 [14_domain_adaptation_and_label_tolerance.md](14_domain_adaptation_and_label_tolerance.md)记录实际域内微调后的新问题：归档哈希不等于数据完整、局部图指标不等于长距离可通，以及几何容差为何会改变连接标签。
 
+[15_confidence_events_and_labels.md](15_confidence_events_and_labels.md)解释本轮最关键的区别：直接查询邻居、全局可达、指定路径支持和新增图损害不是同一事件；包含真实标签交叉表、Brier/AP 的区别与下一步受控训练对照。
+
 * 单篇论文内容放入对应子目录。
 * 算法主线写入主题笔记，临时训练流水只写入 journey/closure。
 * Python、NumPy、PyTorch 语法只在首次出现时补充。

@@ -27,6 +27,14 @@ class NativeConfidenceTests(unittest.TestCase):
         cache=self.cache();cache['accepted_undirected_edges']=np.empty((0,2),dtype=int)
         with self.assertRaises(AssertionError):list(native_queries(cache,np.ones(2)))
 
+    def test_boundary_queries_do_not_interpolate_uncovered_nan_pixels(self):
+        probability=np.full((4,4,2),np.nan,dtype=np.float32);probability[1:3,1:3]=.4
+        covered=np.zeros((4,4),dtype=bool);covered[1:3,1:3]=True
+        cache={'points_rc':np.array([[1,1],[2,2]]),'query_edges':np.array([[0,1]]),'edge_scores':np.array([.7]),
+               'accepted_undirected_edges':np.array([[0,1]]),'probability':probability,'covered':covered}
+        row,_=next(native_queries(cache,np.ones(2)))
+        self.assertAlmostEqual(row['straight_mean'],.4,places=6)
+
     def test_metric_denominators_and_hand_calculated_brier(self):
         value=metric([1,0],[.75,.25])
         self.assertAlmostEqual(value['brier'],.0625);self.assertAlmostEqual(value['ece10'],.25)

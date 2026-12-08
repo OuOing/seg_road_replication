@@ -19,6 +19,13 @@ from graph_corridor import GraphCorridorReference
 
 def native_queries(cache,scale):
     points=cache['points_rc'];groups={}
+    probability=cache['probability'][:,:,1]
+    covered=cache.get('covered',np.isfinite(probability))
+    ys=np.flatnonzero(covered.any(axis=1));xs=np.flatnonzero(covered.any(axis=0))
+    if not len(ys) or not len(xs):raise ValueError('Missing covered rectangle')
+    top,left=int(ys[0]),int(xs[0]);bottom,right=int(ys[-1])+1,int(xs[-1])+1
+    if not covered[top:bottom,left:right].all():raise ValueError('Coverage is not rectangular')
+    road=probability[top:bottom,left:right]
     for edge,score in zip(cache['query_edges'],cache['edge_scores']):
         key=tuple(sorted(map(int,edge)))
         if key[0]==key[1]:raise ValueError('Self query is not a path')
@@ -28,7 +35,9 @@ def native_queries(cache,scale):
     for (first,last),scores in sorted(groups.items()):
         endpoints=points[[first,last]];length=float(np.linalg.norm((endpoints[1]-endpoints[0])*scale))
         steps=max(2,int(np.ceil(length))+1);grid=np.linspace(endpoints[0],endpoints[1],steps)
-        sampled=map_coordinates(cache['probability'][:,:,1],grid.T,order=1,mode='nearest')
+        if np.any(grid<[top,left]) or np.any(grid>[bottom-1,right-1]):raise ValueError('Query leaves covered rectangle')
+        # Avoid zero-weight NaN contamination at the uncovered outer border.
+        sampled=map_coordinates(road,(grid-[top,left]).T,order=1,mode='nearest')
         if not np.isfinite(sampled).all():raise ValueError('Nonfinite road evidence on an in-coverage query')
         row={'first':first,'last':last,'score_max':max(scores),'score_mean':float(np.mean(scores)),
              'directions':len(scores),'length_m':length,'endpoint_min':float(min(sampled[0],sampled[-1])),
@@ -56,7 +65,10 @@ def main():
     for source_index,record in enumerate(frozen['records']):
         begin=time.monotonic();source=record['source'];file=Path(f'runs/samroad_fit_cohort/{source}/prediction.npz')
         assert hashlib.file_digest(file.open('rb'),'sha256').hexdigest()==record['cache_sha256']
-        cache=np.load(file,allow_pickle=False);scale=np.asarray(record['actual_gsd_yx']);gh,gw=record['model_hw']
+        # NpzFile decompresses on each lookup; materialize once per source.
+        with np.load(file,allow_pickle=False) as bundle:
+            cache={name:bundle[name] for name in bundle.files}
+        scale=np.asarray(record['actual_gsd_yx']);gh,gw=record['model_hw']
         original=json.loads(Path(f'data/wildroad_train/graphs_json/{source}.json').read_text());original['nodes']=(np.array(original['nodes'])*.3).tolist()
         clipped=clip_reference_graph(original,[64*scale[0],64*scale[1],(gh-64)*scale[0],(gw-64)*scale[1]])
         reference=GraphCorridorReference(clipped,scale=1)

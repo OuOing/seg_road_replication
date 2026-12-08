@@ -1,0 +1,12 @@
+{
+  "hash_convention": "SHA256; JSON normalized to LF; binary gzip/JPG exact",
+  "files": {
+    "experiments/results/2026-12-08/samroad_native_confidence/candidates.csv.gz": "10a955a3daf9d0b6820ffd30992389f52815d0c7116436cd3befb5b9e82929aa",
+    "experiments/results/2026-12-08/samroad_native_confidence/oof.csv.gz": "ce7a508fe72237012efe988bae028a56de706096f90979e2e41a145797168d5b",
+    "experiments/results/2026-12-08/samroad_native_confidence/oof_diagnostics.jpg": "591372308720363369eeacdf8a443e2442a11c372ffaf894833fc8b4da9a4941",
+    "experiments/results/2026-12-08/samroad_native_confidence/summary.json": "6fd4905d12333ff1074799beca5f8f51774add2265f1a7a14ca71539fc604dd0",
+    "experiments/results/2026-12-08/samroad_gt_query_semantics/queries.csv.gz": "41c4ce6f9cf50d334c305e48202b071745ca3f0c482b05cd74461836fdeda75e",
+    "experiments/results/2026-12-08/samroad_gt_query_semantics/summary.json": "f367eb677711a7cfce71d3eb87d88b9e39a450394df064de101df4c199d7ac6b",
+    "experiments/results/2026-12-08/gt_sampling_density/summary.json": "95e9bcc9f8f3d503628b009f40e5e1f49cd313a1a64b4a2f1386e94bf77fc8b3"
+  }
+}

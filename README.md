@@ -1,5 +1,7 @@
 # 道路提取复现与连接可靠性研究
 
+最新[原生置信度诊断](experiments/2026-12-08_samroad_native_confidence_results.md)完成十四图 18392 条查询：路径代理 Brier 可改善，AP 无增益；[同端点审计](experiments/2026-12-08_samroad_gt_query_semantics_results.md)发现 34.60% 的直接邻居/走廊标签不同，不能混称原模型失准。[入门讲解](notes/15_confidence_events_and_labels.md)区分四种“连接正确”。论文已重写为连贯研究稿，下一项为固定节点生成器的[目标/候选对齐对照](experiments/2026-12-08_target_alignment_pilot_plan.md)，尚无该对照结果。
+
 最新完成 [SAM-Road 域内训练](experiments/2026-12-08_samroad_domain_training_results.md)与[实际图配对评价](experiments/2026-12-08_samroad_domain_graph_results.md)：61/9 源图、冻结编码器四轮，选择中心线带 IoU 0.1309→0.3317；三个固定开发图 TOPO-F1 从 0.0394/0/0.0470 到 0.4642/0.1940/0.3854。长距离和指标方向仍有明显限制，不宣称安全修复成功。跨分量[组合检查](experiments/2026-12-08_repair_set_interaction_results.md)未发现假设的相互作用，负结果保留。152 项测试通过。
 
 2026-12-08 继续完成两项：[全匹配距离与定位敏感性](experiments/2026-12-08_all_matched_distance_results.md)在相同 280 条加边下，将检出非零额外损害的源图由抽样 6 图扩大到全匹配 12 图；计入固定端点定位成本后为 9 图，仍不能当作整图风险保证。[SAM-Road 第二模型复现](experiments/2026-12-08_samroad_results.md)已校验作者权重并完成三幅 Global-Scale 全图推理与指标控制，当前迁移漏路严重，两图 APLS 自比未过门槛，未报告不完整均值。147 项测试通过。

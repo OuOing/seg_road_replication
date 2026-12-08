@@ -1,0 +1,29 @@
+{
+  "files": [
+    {
+      "file": "candidates.csv.gz",
+      "raw_bytes": 3585833,
+      "compressed_bytes": 975540,
+      "sha256": "10a955a3daf9d0b6820ffd30992389f52815d0c7116436cd3befb5b9e82929aa",
+      "decompressed_sha256": "79ff79ab592ae772f51cc937eb42e2dd78a04bd96b3deb12f4f8bde5605a3259"
+    },
+    {
+      "file": "oof.csv.gz",
+      "raw_bytes": 1821333,
+      "compressed_bytes": 761070,
+      "sha256": "ce7a508fe72237012efe988bae028a56de706096f90979e2e41a145797168d5b",
+      "decompressed_sha256": "94ccbc5ed8357ec6880ed0245277d1026c9c7802b5bdb7b997238ace1d27c511"
+    },
+    {
+      "file": "summary.json",
+      "bytes": 15288,
+      "sha256": "6fd4905d12333ff1074799beca5f8f51774add2265f1a7a14ca71539fc604dd0"
+    },
+    {
+      "file": "oof_diagnostics.jpg",
+      "bytes": 107234,
+      "sha256": "591372308720363369eeacdf8a443e2442a11c372ffaf894833fc8b4da9a4941"
+    }
+  ],
+  "scope": "CSV gzip is lossless; raw local CSV is ignored to avoid duplicate large Git artifacts"
+}
