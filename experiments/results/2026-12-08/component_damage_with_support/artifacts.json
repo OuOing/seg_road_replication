@@ -1,0 +1,11 @@
+{
+  "hash_convention": "SHA256; UTF8 text normalized to LF",
+  "artifacts": {
+    "experiments/results/2026-12-08/component_damage/progress.json": "9fe88d6ef1cfaea8d1f3ad069f1651ca2c82c386dd7f6260ac66aeb547eb77fb",
+    "experiments/results/2026-12-08/component_damage/summary.json": "1dec9477615ca2a73073c16c57c747287c3687bea16f6c9aa6621fc07926440d",
+    "experiments/results/2026-12-08/component_damage_with_support/matched_coverage.jpg": "7e229f4cf4a0cf0e8b99bce7ac2ce2b7650d401c902639dcc8696598668a361e",
+    "experiments/results/2026-12-08/component_damage_with_support/paired_counts.csv": "849ad33bd04f6a89303bc7c3b1382fe01034c1d530c14aa917646c88ed9f386d",
+    "experiments/results/2026-12-08/component_damage_with_support/progress.json": "5623f5206a04c7abff00670226c3c890df7085cc25830951918ff35fc2633003",
+    "experiments/results/2026-12-08/component_damage_with_support/summary.json": "55e53c9625c5598ed52c7366955a228eb9e429a10da80bef805ead4953c54fc8"
+  }
+}
