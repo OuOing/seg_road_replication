@@ -1,6 +1,8 @@
 # 道路提取复现与连接可靠性研究
 
-最新[原生置信度诊断](experiments/2026-12-08_samroad_native_confidence_results.md)完成十四图 18392 条查询：路径代理 Brier 可改善，AP 无增益；[同端点审计](experiments/2026-12-08_samroad_gt_query_semantics_results.md)发现 34.60% 的直接邻居/走廊标签不同，不能混称原模型失准。[入门讲解](notes/15_confidence_events_and_labels.md)区分四种“连接正确”。论文已重写为连贯研究稿，下一项为固定节点生成器的[目标/候选对齐对照](experiments/2026-12-08_target_alignment_pilot_plan.md)，尚无该对照结果。
+最新[三头部受控训练](experiments/2026-12-08_target_alignment_results.md)与[完整原生比较](experiments/2026-12-08_alignment_native_results.md)已完成。十四图 18392 个固定查询、旧分数逐项精确重放，新预测/路径头部四米代理 AP 0.4152→0.4964、Brier 0.2883→0.1576；同训练监督的廉价几何映射为 AP 0.4225、Brier 0.1743。同数量 5441 条边中，新头部四米代理正例由 2340 增至 2744，但宽松标签部分指标仍由几何映射占优。这是开发证据，图级效用、角色外确认与真实转向风险尚待检查。
+
+早先[原生置信度诊断](experiments/2026-12-08_samroad_native_confidence_results.md)仅靠几何重映射未获得 AP 增益；[同端点审计](experiments/2026-12-08_samroad_gt_query_semantics_results.md)发现 34.60% 的直接邻居/走廊标签不同，不能混称原模型失准。[入门讲解](notes/15_confidence_events_and_labels.md)区分四种“连接正确”。
 
 最新完成 [SAM-Road 域内训练](experiments/2026-12-08_samroad_domain_training_results.md)与[实际图配对评价](experiments/2026-12-08_samroad_domain_graph_results.md)：61/9 源图、冻结编码器四轮，选择中心线带 IoU 0.1309→0.3317；三个固定开发图 TOPO-F1 从 0.0394/0/0.0470 到 0.4642/0.1940/0.3854。长距离和指标方向仍有明显限制，不宣称安全修复成功。跨分量[组合检查](experiments/2026-12-08_repair_set_interaction_results.md)未发现假设的相互作用，负结果保留。152 项测试通过。
 
