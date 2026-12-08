@@ -1,0 +1,412 @@
+{
+  "scope": "Post-development fixed-candidate graph outcomes, not independent testing",
+  "records": [
+    {
+      "source": "data110",
+      "nodes": 419,
+      "k": 403,
+      "gt_nodes": 509,
+      "gt_edges": 510,
+      "conditions": {
+        "baseline_05": {
+          "edges": 403,
+          "components_including_isolates": 36,
+          "edge_length_m": 9443.294391572566,
+          "apls": {
+            "returncode": 0,
+            "error": null,
+            "seconds": 0.40600000000267755,
+            "value": {
+              "directional": [
+                0.095959,
+                0.341874
+              ],
+              "mean": 0.218916
+            }
+          },
+          "topo": {
+            "returncode": 0,
+            "error": null,
+            "seconds": 1.5469999999986612,
+            "value": {
+              "precision": 0.8668311941155618,
+              "recall": 0.4078537520965803,
+              "f1": 0.5547101752554192
+            }
+          }
+        },
+        "native_05": {
+          "edges": 322,
+          "components_including_isolates": 168,
+          "edge_length_m": 9838.872342679992,
+          "apls": {
+            "returncode": 0,
+            "error": null,
+            "seconds": 0.375,
+            "value": {
+              "directional": [
+                0.007047,
+                0.076315
+              ],
+              "mean": 0.041681
+            }
+          },
+          "topo": {
+            "returncode": 0,
+            "error": null,
+            "seconds": 1.5319999999992433,
+            "value": {
+              "precision": 0.9323672037059295,
+              "recall": 0.22625348803312073,
+              "f1": 0.3641421795247295
+            }
+          }
+        },
+        "native_same_k": {
+          "edges": 403,
+          "components_including_isolates": 135,
+          "edge_length_m": 12923.381709946512,
+          "apls": {
+            "returncode": 0,
+            "error": null,
+            "seconds": 0.3899999999994179,
+            "value": {
+              "directional": [
+                0.012108,
+                0.121984
+              ],
+              "mean": 0.067046
+            }
+          },
+          "topo": {
+            "returncode": 0,
+            "error": null,
+            "seconds": 2.2960000000020955,
+            "value": {
+              "precision": 0.8415396121960592,
+              "recall": 0.2850442869973832,
+              "f1": 0.42584677254879116
+            }
+          }
+        },
+        "geometry_same_k": {
+          "edges": 403,
+          "components_including_isolates": 111,
+          "edge_length_m": 12020.47256265446,
+          "apls": {
+            "returncode": 0,
+            "error": null,
+            "seconds": 0.48400000000401633,
+            "value": {
+              "directional": [
+                0.01958,
+                0.186025
+              ],
+              "mean": 0.102802
+            }
+          },
+          "topo": {
+            "returncode": 0,
+            "error": null,
+            "seconds": 2.437999999994645,
+            "value": {
+              "precision": 0.7854727982399589,
+              "recall": 0.24130483442656409,
+              "f1": 0.3691907137354278
+            }
+          }
+        }
+      },
+      "identity_apls": {
+        "returncode": 0,
+        "error": null,
+        "seconds": 1.937999999994645,
+        "value": {
+          "directional": [
+            1.0,
+            1.0
+          ],
+          "mean": 1.0
+        }
+      },
+      "identity_topo": {
+        "returncode": 0,
+        "error": null,
+        "seconds": 1.860000000000582,
+        "value": {
+          "precision": 1.0,
+          "recall": 0.9990442234610591,
+          "f1": 0.9995218832441406
+        }
+      },
+      "seconds": 13.405999999995402
+    },
+    {
+      "source": "data128",
+      "nodes": 233,
+      "k": 202,
+      "gt_nodes": 631,
+      "gt_edges": 617,
+      "conditions": {
+        "baseline_05": {
+          "edges": 202,
+          "components_including_isolates": 36,
+          "edge_length_m": 4481.511953762884,
+          "apls": {
+            "returncode": 0,
+            "error": null,
+            "seconds": 0.25,
+            "value": {
+              "directional": [
+                0.006582,
+                0.0539
+              ],
+              "mean": 0.030241
+            }
+          },
+          "topo": {
+            "skipped": "Reference identity gate failed"
+          }
+        },
+        "native_05": {
+          "edges": 180,
+          "components_including_isolates": 89,
+          "edge_length_m": 5029.303546957578,
+          "apls": {
+            "returncode": 0,
+            "error": null,
+            "seconds": 0.26600000000325963,
+            "value": {
+              "directional": [
+                0.001553,
+                0.045156
+              ],
+              "mean": 0.023355
+            }
+          },
+          "topo": {
+            "skipped": "Reference identity gate failed"
+          }
+        },
+        "native_same_k": {
+          "edges": 202,
+          "components_including_isolates": 81,
+          "edge_length_m": 5879.770393896509,
+          "apls": {
+            "returncode": 0,
+            "error": null,
+            "seconds": 0.2809999999954016,
+            "value": {
+              "directional": [
+                0.001609,
+                0.042766
+              ],
+              "mean": 0.022187
+            }
+          },
+          "topo": {
+            "skipped": "Reference identity gate failed"
+          }
+        },
+        "geometry_same_k": {
+          "edges": 202,
+          "components_including_isolates": 63,
+          "edge_length_m": 5269.62152666334,
+          "apls": {
+            "returncode": 0,
+            "error": null,
+            "seconds": 0.25,
+            "value": {
+              "directional": [
+                0.001416,
+                0.029388
+              ],
+              "mean": 0.015402
+            }
+          },
+          "topo": {
+            "skipped": "Reference identity gate failed"
+          }
+        }
+      },
+      "identity_apls": {
+        "returncode": 0,
+        "error": null,
+        "seconds": 1.0160000000032596,
+        "value": {
+          "directional": [
+            1.0,
+            1.0
+          ],
+          "mean": 1.0
+        }
+      },
+      "identity_topo": {
+        "returncode": 0,
+        "error": null,
+        "seconds": 2.5780000000013388,
+        "value": {
+          "precision": 0.9996197574052246,
+          "recall": 0.9983013381398419,
+          "f1": 0.9989601127630219
+        }
+      },
+      "seconds": 4.764999999999418
+    },
+    {
+      "source": "data132",
+      "nodes": 86,
+      "k": 65,
+      "gt_nodes": 360,
+      "gt_edges": 350,
+      "conditions": {
+        "baseline_05": {
+          "edges": 65,
+          "components_including_isolates": 21,
+          "edge_length_m": 1396.446291856933,
+          "apls": {
+            "returncode": 0,
+            "error": null,
+            "seconds": 0.15600000000267755,
+            "value": {
+              "directional": [
+                0.004796,
+                0.25983
+              ],
+              "mean": 0.132313
+            }
+          },
+          "topo": {
+            "returncode": 0,
+            "error": null,
+            "seconds": 1.1869999999980791,
+            "value": {
+              "precision": 0.9252285079051383,
+              "recall": 0.055518637918303464,
+              "f1": 0.10475162072268712
+            }
+          }
+        },
+        "native_05": {
+          "edges": 61,
+          "components_including_isolates": 36,
+          "edge_length_m": 1638.81739772097,
+          "apls": {
+            "returncode": 0,
+            "error": null,
+            "seconds": 0.14099999999598367,
+            "value": {
+              "directional": [
+                0.000365,
+                0.023584
+              ],
+              "mean": 0.011974
+            }
+          },
+          "topo": {
+            "returncode": 0,
+            "error": null,
+            "seconds": 1.2190000000045984,
+            "value": {
+              "precision": 0.9350323498964803,
+              "recall": 0.036683699267311305,
+              "f1": 0.07059767214574066
+            }
+          }
+        },
+        "native_same_k": {
+          "edges": 65,
+          "components_including_isolates": 34,
+          "edge_length_m": 1716.1470016934047,
+          "apls": {
+            "returncode": 0,
+            "error": null,
+            "seconds": 0.15600000000267755,
+            "value": {
+              "directional": [
+                0.000384,
+                0.023584
+              ],
+              "mean": 0.011984
+            }
+          },
+          "topo": {
+            "returncode": 0,
+            "error": null,
+            "seconds": 1.2189999999973224,
+            "value": {
+              "precision": 0.9163066182245012,
+              "recall": 0.03793411356120386,
+              "f1": 0.07285222303928403
+            }
+          }
+        },
+        "geometry_same_k": {
+          "edges": 65,
+          "components_including_isolates": 28,
+          "edge_length_m": 1563.0001043618154,
+          "apls": {
+            "returncode": 0,
+            "error": null,
+            "seconds": 0.14099999999598367,
+            "value": {
+              "directional": [
+                0.003686,
+                0.135076
+              ],
+              "mean": 0.069381
+            }
+          },
+          "topo": {
+            "returncode": 0,
+            "error": null,
+            "seconds": 1.2180000000007567,
+            "value": {
+              "precision": 0.971696127946128,
+              "recall": 0.045677313319453794,
+              "f1": 0.08725305121447324
+            }
+          }
+        }
+      },
+      "identity_apls": {
+        "returncode": 0,
+        "error": null,
+        "seconds": 0.43699999999807915,
+        "value": {
+          "directional": [
+            1.0,
+            1.0
+          ],
+          "mean": 1.0
+        }
+      },
+      "identity_topo": {
+        "returncode": 0,
+        "error": null,
+        "seconds": 1.75,
+        "value": {
+          "precision": 0.9992872512103281,
+          "recall": 0.9988210507441277,
+          "f1": 0.9990540965900672
+        }
+      },
+      "seconds": 7.703000000001339
+    }
+  ],
+  "aggregate": {
+    "apls": {
+      "all_four_conditions_defined_sources": 3,
+      "full_fourteen_mean_reported": false
+    },
+    "topo": {
+      "all_four_conditions_defined_sources": 2,
+      "full_fourteen_mean_reported": false
+    }
+  },
+  "stop_reason": "three_source_gate",
+  "apls_binary_sha256": "5a725ebe26094987b8932771f58887f29e5dcc7d25ff53cefcdb287f01e54711",
+  "scores_sha256": "f7cf832414e8605427d8419ec6fb816cc87aa4d29e972f6f46bc4ee7f3073665",
+  "plan_sha256_lf": "ac84c67cefecac05b977b8e9b11f05f29217168f5db4a7194068a9bf7b560ef2",
+  "wall_seconds": 26.031000000002678
+}
