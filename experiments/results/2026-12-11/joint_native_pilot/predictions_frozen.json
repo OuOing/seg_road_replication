@@ -1,0 +1,110 @@
+{
+  "scope": "Previously fitted training sources only; not generalization evidence",
+  "sources": [
+    "data10",
+    "data103",
+    "data104"
+  ],
+  "records": [
+    {
+      "source": "data10",
+      "original_hw": [
+        4867,
+        8192
+      ],
+      "model_hw": [
+        1495,
+        2517
+      ],
+      "actual_gsd_yx": [
+        0.9766555183946488,
+        0.9764004767580453
+      ],
+      "image_sha256": "0d3acecfccce5e30a0b9cccc58484e550993d6f681024cfb697550e7a852fb97",
+      "baseline_sha256": "f88cfdfe23bd070588b251944c0c537ca977cf9fe0604f766674a4ed33e280a6",
+      "alternate_sha256": "5e5d1e8b6aa547dbeb9ae55d39d542be5f3d80d10da0619558737c40c017e32e",
+      "nodes": 383,
+      "edges": 368,
+      "baseline_context_error": 0.0,
+      "seconds": 15.765999999999622
+    },
+    {
+      "source": "data103",
+      "original_hw": [
+        4448,
+        8192
+      ],
+      "model_hw": [
+        1366,
+        2517
+      ],
+      "actual_gsd_yx": [
+        0.9768667642752561,
+        0.9764004767580453
+      ],
+      "image_sha256": "fbc5c63ddd8cea5a140066b2096e04ab0b4de3123a57bcc02e797f56a19a3b46",
+      "baseline_sha256": "aeadbe6341b66382260b4cc4fb27e41f5e529f642340e15b4da2b532033d30df",
+      "alternate_sha256": "86aaccd03c13fa780e9e567cdd6b862e52ee4615e5be904415433b116278ef77",
+      "nodes": 470,
+      "edges": 466,
+      "baseline_context_error": 0.0,
+      "seconds": 16.03099999999904
+    },
+    {
+      "source": "data104",
+      "original_hw": [
+        4448,
+        8192
+      ],
+      "model_hw": [
+        1366,
+        2517
+      ],
+      "actual_gsd_yx": [
+        0.9768667642752561,
+        0.9764004767580453
+      ],
+      "image_sha256": "071aef7c38afa6b617f7c9e29e488495a3bac489f97eedae23bf091af7b3b69f",
+      "baseline_sha256": "40f76ac0d09104548e6e1dd38752e51a60c6776efb74d5e91d6183258b0af0ea",
+      "alternate_sha256": "4f6eac0fc847d53fb36bea11d387260ba2bc19086f88f9f25457746c5147221b",
+      "nodes": 488,
+      "edges": 490,
+      "baseline_context_error": 0.0,
+      "seconds": 16.04700000000048
+    }
+  ],
+  "cache_bytes": 68868987,
+  "base_sha256": "4967d7b7a05463f0bbe4273af2c3403258c882aa31be21d9ff78385dfc6f61b9",
+  "head_sha256": "be9c168064aa984dc793e0831a123975c2cacefc8fa2250a5f03cea7161b8500",
+  "roles_sha256": "0ef69b314e2d41550cdd6dc38465ae9e331bf6e4e24df8ac152daab786e2ee05",
+  "config": {
+    "DATASET": "cityscale",
+    "NO_SAM": false,
+    "SAM_VERSION": "vit_b",
+    "SAM_CKPT_PATH": "sam_ckpts/sam_vit_b_01ec64.pth",
+    "PATCH_SIZE": 512,
+    "BATCH_SIZE": 16,
+    "DATA_WORKER_NUM": 1,
+    "TRAIN_EPOCHS": 10,
+    "BASE_LR": 0.001,
+    "FREEZE_ENCODER": false,
+    "ENCODER_LR_FACTOR": 0.1,
+    "ENCODER_LORA": false,
+    "FOCAL_LOSS": false,
+    "USE_SAM_DECODER": false,
+    "TOPO_SAMPLE_NUM": 512,
+    "TOPONET_VERSION": "normal",
+    "INFER_BATCH_SIZE": 1,
+    "SAMPLE_MARGIN": 64,
+    "INFER_PATCHES_PER_EDGE": 16,
+    "ITSC_THRESHOLD": 0.248,
+    "ROAD_THRESHOLD": 0.364,
+    "TOPO_THRESHOLD": 0.5,
+    "ITSC_NMS_RADIUS": 8,
+    "ROAD_NMS_RADIUS": 16,
+    "NEIGHBOR_RADIUS": 64,
+    "MAX_NEIGHBOR_QUERIES": 16
+  },
+  "plan_sha256_lf": "a794d5771658420b032ddbc6ed832f64b2578326986e41baac39df2614e410dc",
+  "wall_seconds": 49.5630000000001
+}

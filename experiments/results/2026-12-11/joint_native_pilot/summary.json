@@ -1,0 +1,48 @@
+{
+  "scope": "Three already-fitted training sources; full-source supervision feasibility only",
+  "records": [
+    {
+      "source": "data10",
+      "pool": 28,
+      "controls": 239,
+      "observable": 7,
+      "path_positive": 3,
+      "functional_positive": 3,
+      "joint_positive": 3,
+      "counter_checks": 28,
+      "dijkstra_checks": 5,
+      "gt_sha256": "ac0ed3c2ca76e65362f43d37849a3c3fb03f166a510716a29d82c36065698aac"
+    },
+    {
+      "source": "data103",
+      "pool": 55,
+      "controls": 374,
+      "observable": 55,
+      "path_positive": 1,
+      "functional_positive": 2,
+      "joint_positive": 1,
+      "counter_checks": 55,
+      "dijkstra_checks": 5,
+      "gt_sha256": "9ab7f62fb6f86e9387b297d72f641ea0d9b60d388645ae87ec78c3399d17bfa3"
+    },
+    {
+      "source": "data104",
+      "pool": 95,
+      "controls": 340,
+      "observable": 58,
+      "path_positive": 6,
+      "functional_positive": 13,
+      "joint_positive": 5,
+      "counter_checks": 95,
+      "dijkstra_checks": 5,
+      "gt_sha256": "7bc5c6fb610e1fee3d685a42a62cd81d6120eaaa7cbc61802ab983da9b1e183b"
+    }
+  ],
+  "joint_positive": 9,
+  "joint_positive_sources": 3,
+  "predeclared_expansion_gate_passed": false,
+  "new_model_trained": false,
+  "decision": "Do not change pilot sources or tolerances to obtain a passing gate",
+  "predictions_frozen_sha256": "d96472cfd0c9ae5a71ed11ac740e6f00ae067ed3f314b7da02c2f9391f9592e0",
+  "wall_seconds": 0.9060000000008586
+}
