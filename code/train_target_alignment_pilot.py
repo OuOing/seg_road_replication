@@ -30,15 +30,16 @@ def proposal_metrics(pairs,valid,labels,scores):
     return np.array([r[0] for r in groups.values()]),np.array([r[1] for r in groups.values()])
 
 
-def main():
-    started=time.monotonic();deadline=started+1200
+def main(*,seed=20261208,reuse_corpus=False,run_root=None,out_root=None,budget_seconds=1200,
+         plan_file='experiments/2026-12-08_target_alignment_pilot_plan.md'):
+    started=time.monotonic();deadline=started+budget_seconds
     os.environ.setdefault('MPLCONFIGDIR',str(Path('runs/matplotlib-cache').resolve()))
-    torch.set_num_threads(2);torch.manual_seed(20261208)
-    out=Path('experiments/results/2026-12-08/target_alignment');run=Path('runs/target_alignment')
+    torch.set_num_threads(2);torch.manual_seed(seed)
+    out=Path(out_root or 'experiments/results/2026-12-08/target_alignment');run=Path(run_root or 'runs/target_alignment')
     out.mkdir(parents=True,exist_ok=True);run.mkdir(parents=True,exist_ok=True)
     if (out/'summary.json').exists() or (run/'gt_bfs_best.pt').exists():raise FileExistsError('Target-alignment evidence exists')
     def budget():
-        if time.monotonic()>deadline:raise TimeoutError('Twenty-minute target-alignment execution budget')
+        if time.monotonic()>deadline:raise TimeoutError('Declared target-alignment execution budget')
     initial=json.loads(Path('experiments/results/2026-12-08/samroad_domain_decoder/summary.json').read_text())
     base=Path('runs/samroad_domain_decoder/best.pt')
     assert hashlib.file_digest(base.open('rb'),'sha256').hexdigest()==initial['best_checkpoint_sha256']
@@ -50,13 +51,26 @@ def main():
     assert len({signature(head) for head in heads.values()})==1
     for head in heads.values():
         for parameter in head.parameters():parameter.requires_grad=True
-    protocol={'base_checkpoint_sha256':initial['best_checkpoint_sha256'],'seed':20261208,'heads':list(NAMES),
+    protocol={'base_checkpoint_sha256':initial['best_checkpoint_sha256'],'seed':seed,'heads':list(NAMES),
               'max_epochs':2,'learning_rate':1e-4,'weight_decay':.01,'batch_size':1,'gradient_clip_norm':1.,
-              'encoder_sha256':encoder_before,'map_decoder_sha256':decoder_before,'budget_seconds':1200,
+              'encoder_sha256':encoder_before,'map_decoder_sha256':decoder_before,'budget_seconds':budget_seconds,
               'fit_sources':61,'selection_sources':9,'selection_event':'Four-meter corridor on all unique native proposals, source macro',
-              'plan_sha256_lf':hashlib.sha256(Path('experiments/2026-12-08_target_alignment_pilot_plan.md').read_bytes().replace(b'\r\n',b'\n')).hexdigest()}
+              'plan_sha256_lf':hashlib.sha256(Path(plan_file).read_bytes().replace(b'\r\n',b'\n')).hexdigest()}
     (out/'protocol.json').write_text(json.dumps(protocol,indent=2))
-    records=prepare_corpus(model,config,run,out,budget)
+    if reuse_corpus:
+        manifest=Path('experiments/results/2026-12-08/target_alignment/corpus.json')
+        records=json.loads(manifest.read_text())['records'];corpus_folder=Path('runs/target_alignment/corpus')
+        for record in records:
+            budget();file=corpus_folder/(record['stem']+'.npz')
+            assert hashlib.file_digest(file.open('rb'),'sha256').hexdigest()==record['corpus_sha256']
+        embeddings=json.loads(Path('experiments/results/2026-12-08/samroad_domain_decoder/embeddings.json').read_text())['records']
+        for record in embeddings:
+            budget();file=Path('runs/samroad_domain_decoder/embeddings')/(record['stem']+'.npy')
+            assert hashlib.file_digest(file.open('rb'),'sha256').hexdigest()==record['embedding_sha256']
+        protocol.update(corpus_seed=20261208,shared_frozen_corpus=True,corpus_manifest_sha256=hashlib.sha256(manifest.read_bytes().replace(b'\r\n',b'\n')).hexdigest())
+        (out/'corpus_reference.json').write_text(json.dumps({'manifest':str(manifest),'sha256_lf':protocol['corpus_manifest_sha256'],'records':len(records),'all_hashes_verified':True},indent=2))
+    else:
+        records=prepare_corpus(model,config,run,out,budget);corpus_folder=run/'corpus'
     train=[r for r in records if r['role']=='backbone_fit' and r['common_train_eligible']]
     selection=[r for r in records if r['role']=='backbone_select' and r['native_selection_eligible']]
     select_sources=sorted({r['source'] for r in records if r['role']=='backbone_select'})
@@ -66,7 +80,7 @@ def main():
     print(json.dumps({'corpus_complete':True,'train_patches':len(train),'selection_patches':len(selection),'seconds':time.monotonic()-started}),flush=True)
     embedding_root=Path('runs/samroad_domain_decoder/embeddings')
     def tensors(record,kind,training):
-        with np.load(run/'corpus'/(record['stem']+'.npz'),allow_pickle=False) as bundle:
+        with np.load(corpus_folder/(record['stem']+'.npz'),allow_pickle=False) as bundle:
             arrays={name:bundle[name] for name in bundle.files}
         prefix='native' if kind=='native_path' else 'gt'
         rows=arrays['native_train_rows'] if training and prefix=='native' else slice(None)
@@ -106,6 +120,9 @@ def main():
                     'head':name,'epoch':epoch,'selection':selection,'protocol':protocol},temporary);temporary.replace(target)
     baseline=evaluate(0)
     assert all(abs(baseline[name]['macro_brier']-baseline[NAMES[0]]['macro_brier'])<1e-7 for name in NAMES)
+    if reuse_corpus:
+        original=json.loads(Path('experiments/results/2026-12-08/target_alignment/summary.json').read_text())['initial_selection']
+        assert all(abs(baseline[name][key]-original[name][key])<1e-7 for name in NAMES for key in ('macro_ap','macro_brier'))
     best=copy.deepcopy(baseline);best_epochs={name:0 for name in NAMES}
     for name in NAMES:save(name,0,baseline[name])
     print(json.dumps({'initial_selection':baseline,'seconds':time.monotonic()-started}),flush=True)
@@ -115,10 +132,10 @@ def main():
         for epoch in (1,2):
             for head in heads.values():head.train()
             sums={name:0. for name in NAMES};valid_counts={name:0 for name in NAMES}
-            for step,index in enumerate(np.random.default_rng(20261208+epoch).permutation(len(train))):
+            for step,index in enumerate(np.random.default_rng(seed+epoch).permutation(len(train))):
                 budget();record=train[int(index)];image_features=features(record)
                 for name in NAMES:
-                    torch.manual_seed(20261208+epoch*10000+step)
+                    torch.manual_seed(seed+epoch*10000+step)
                     points,pairs,valid,labels,_=tensors(record,name,True);sampled=model.bilinear_sampler(image_features,points)
                     logits,_=heads[name](points,sampled,pairs,valid)
                     loss=(F.binary_cross_entropy_with_logits(logits.squeeze(-1),labels,reduction='none')*valid).sum()/valid.sum()
