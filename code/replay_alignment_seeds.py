@@ -50,6 +50,8 @@ def main():
     for head in heads.values():head.eval().to('cuda')
     cohorts={'development14':json.loads(Path('experiments/results/2026-12-08/samroad_fit_cohort/summary.json').read_text())['records'],
              'roleout11':json.loads(Path('experiments/results/2026-12-08/alignment_roleout/summary.json').read_text())['records']}
+    previous=json.loads((out/'progress.json').read_text())['records'] if (out/'progress.json').exists() else []
+    resumed_records={(r['cohort'],r['source']):r for r in previous}
     records=[];all_scores={};total_bytes=0;structural={};bridge_keys={}
     for cohort,source_records in cohorts.items():
         for record in source_records:
@@ -62,32 +64,44 @@ def main():
             with np.load(c0_file,allow_pickle=False) as bundle:c0_lookup={tuple(map(int,e)):float(p) for e,p in zip(bundle['query_edges'],bundle['edge_scores'])}
             image_file=Path(f'data/wildroad_train/raw/{source}.jpg');assert hashlib.file_digest(image_file.open('rb'),'sha256').hexdigest()==record['image_sha256']
             gh,gw=record['model_hw'];image=np.array(Image.open(image_file).convert('RGB').resize((gw,gh),Image.Resampling.BILINEAR))
-            tree=rtree.index.Index()
-            for i,(x,y) in enumerate(points):tree.insert(i,(x,y,x,y))
-            sums={name:defaultdict(float) for name in heads};counts=defaultdict(float)
-            for _,(x0,y0),(x1,y1) in rectangular_patch_info(0,(gh,gw),64,512,16):
-                if time.monotonic()-start>900 or time.monotonic()-begin>120:raise TimeoutError('Declared frozen seed replay budget')
-                indices=list(tree.intersection((x0,y0,x1,y1)));n=len(indices)
-                if not n:continue
-                local=points[indices]-np.asarray([x0,y0],dtype=points.dtype)
-                _,neighbors=scipy.spatial.KDTree(local).query(local,k=17,distance_upper_bound=64);neighbors=neighbors[:,1:]
-                src=np.tile(np.arange(n)[:,None],(1,16));valid=neighbors<n
-                if not valid.any():continue
-                pairs=np.stack([src,np.where(valid,neighbors,src)],axis=-1)
-                with torch.no_grad():
-                    rgb=torch.tensor(image[None,y0:y1,x0:x1],dtype=torch.float32,device='cuda');features=model.image_encoder((rgb.permute(0,3,1,2)-model.pixel_mean)/model.pixel_std)
-                    pts=torch.tensor(local[None],device='cuda');q=torch.tensor(pairs[None],device='cuda');v=torch.tensor(valid[None],device='cuda');sampled=model.bilinear_sampler(features,pts)
-                    values={name:head(pts,sampled,q,v)[1][0,:,:,0].cpu().numpy() for name,head in heads.items()}
-                assert all(np.isfinite(value[valid]).all() for value in values.values())
-                for i,j in np.argwhere(valid):
-                    a,b=pairs[i,j];key=(indices[a],indices[b]);counts[key]+=1.
-                    for name in heads:sums[name][key]+=values[name][i,j]
-            lookup={tuple(map(int,e)):float(p) for e,p in zip(old_edges,old_scores)};assert set(lookup)==set(counts)==set(c0_lookup)
-            arrays={name:np.asarray([sums[name][key]/counts[key] for key in lookup]) for name in heads};keys=np.asarray(list(lookup),dtype=int)
+            prior=resumed_records.get((cohort,source));resumed=prior is not None
+            if resumed:
+                saved=run/(source+'.npz')
+                assert hashlib.file_digest(saved.open('rb'),'sha256').hexdigest()==prior['cache_sha256']
+                with np.load(saved,allow_pickle=False) as bundle:
+                    keys=bundle['query_edges'];arrays={name:bundle[name] for name in heads}
+                lookup={tuple(map(int,e)):float(p) for e,p in zip(old_edges,old_scores)}
+                assert np.array_equal(keys,np.asarray(list(lookup),dtype=int)) and set(lookup)==set(c0_lookup)
+                assert all(np.isfinite(a).all() and len(a)==len(keys) for a in arrays.values())
+            else:
+                tree=rtree.index.Index()
+                for i,(x,y) in enumerate(points):tree.insert(i,(x,y,x,y))
+                sums={name:defaultdict(float) for name in heads};counts=defaultdict(float)
+                for _,(x0,y0),(x1,y1) in rectangular_patch_info(0,(gh,gw),64,512,16):
+                    if time.monotonic()-start>900 or time.monotonic()-begin>120:raise TimeoutError('Declared frozen seed replay budget')
+                    indices=list(tree.intersection((x0,y0,x1,y1)));n=len(indices)
+                    if not n:continue
+                    local=points[indices]-np.asarray([x0,y0],dtype=points.dtype)
+                    _,neighbors=scipy.spatial.KDTree(local).query(local,k=17,distance_upper_bound=64);neighbors=neighbors[:,1:]
+                    src=np.tile(np.arange(n)[:,None],(1,16));valid=neighbors<n
+                    if not valid.any():continue
+                    pairs=np.stack([src,np.where(valid,neighbors,src)],axis=-1)
+                    with torch.no_grad():
+                        rgb=torch.tensor(image[None,y0:y1,x0:x1],dtype=torch.float32,device='cuda');features=model.image_encoder((rgb.permute(0,3,1,2)-model.pixel_mean)/model.pixel_std)
+                        pts=torch.tensor(local[None],device='cuda');q=torch.tensor(pairs[None],device='cuda');v=torch.tensor(valid[None],device='cuda');sampled=model.bilinear_sampler(features,pts)
+                        values={name:head(pts,sampled,q,v)[1][0,:,:,0].cpu().numpy() for name,head in heads.items()}
+                    assert all(np.isfinite(value[valid]).all() for value in values.values())
+                    for i,j in np.argwhere(valid):
+                        a,b=pairs[i,j];key=(indices[a],indices[b]);counts[key]+=1.
+                        for name in heads:sums[name][key]+=values[name][i,j]
+                lookup={tuple(map(int,e)):float(p) for e,p in zip(old_edges,old_scores)};assert set(lookup)==set(counts)==set(c0_lookup)
+                arrays={name:np.asarray([sums[name][key]/counts[key] for key in lookup]) for name in heads};keys=np.asarray(list(lookup),dtype=int)
             errors={}
             for name,expected in (('baseline',np.asarray(list(lookup.values()))),('20261208',np.asarray([c0_lookup[key] for key in lookup]))):
                 errors[name]=float(np.max(np.abs(arrays[name]-expected))) if len(expected) else 0.;assert np.allclose(arrays[name],expected,atol=1e-6,rtol=1e-5)
-            file=run/(source+'.npz');np.savez_compressed(file,query_edges=keys,**arrays);total_bytes+=file.stat().st_size
+            file=run/(source+'.npz')
+            if not resumed:np.savez_compressed(file,query_edges=keys,**arrays)
+            total_bytes+=file.stat().st_size
             if total_bytes>100_000_000:raise ValueError('One hundred MB score cache cap exceeded')
             grouped={name:{} for name in heads}
             for index,(a,b) in enumerate(keys):
@@ -100,7 +114,7 @@ def main():
             for seed in (20261208,20261209,20261210):
                 ranked=sorted(grouped[str(seed)],key=lambda k:(-grouped[str(seed)][k],*k))[:len(base_edges)]
                 structural[source][str(seed)]=structural_change(len(points),base_edges,ranked)
-            item={'cohort':cohort,'source':source,'directed_queries':len(keys),'replay_max_errors':errors,'seconds':time.monotonic()-begin,'cache_sha256':hashlib.file_digest(file.open('rb'),'sha256').hexdigest()}
+            item={'cohort':cohort,'source':source,'directed_queries':len(keys),'replay_max_errors':errors,'seconds':prior['seconds'] if resumed else time.monotonic()-begin,'resumed_verified':resumed,'cache_sha256':hashlib.file_digest(file.open('rb'),'sha256').hexdigest()}
             records.append(item);(out/'progress.json').write_text(json.dumps({'records':records},indent=2));print(json.dumps(item),flush=True)
     assert len(records)==25
     reports={}
