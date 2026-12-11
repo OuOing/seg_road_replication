@@ -1,0 +1,133 @@
+{
+  "scope": "Seven preselected post-hoc witnesses, full original annotation sensitivity; not legal-turn truth",
+  "records": [
+    {
+      "cohort": "development14",
+      "source": "data84",
+      "candidate": [
+        365,
+        376
+      ],
+      "original_gt_controls": [
+        276,
+        309
+      ],
+      "clipped_reference_m": 1328.2622805900635,
+      "full_reference_m": 1328.2622805900635,
+      "same_reference": true,
+      "predicted_after_m": 54.613709006944944,
+      "full_reference_shortening": 0.9588833396799588,
+      "gt_sha256": "5f88b5c02180e82fd0c7df76e418b7df0265c17ce7e65967e8c28cf2ff191543"
+    },
+    {
+      "cohort": "development14",
+      "source": "data84",
+      "candidate": [
+        236,
+        360
+      ],
+      "original_gt_controls": [
+        248,
+        301
+      ],
+      "clipped_reference_m": 2998.3914791891193,
+      "full_reference_m": 2998.3914791891193,
+      "same_reference": true,
+      "predicted_after_m": 132.65678220181667,
+      "full_reference_shortening": 0.9557573508587704,
+      "gt_sha256": "5f88b5c02180e82fd0c7df76e418b7df0265c17ce7e65967e8c28cf2ff191543"
+    },
+    {
+      "cohort": "development14",
+      "source": "data43",
+      "candidate": [
+        417,
+        567
+      ],
+      "original_gt_controls": [
+        386,
+        61
+      ],
+      "clipped_reference_m": 1210.6989837116294,
+      "full_reference_m": 1210.6989837116294,
+      "same_reference": true,
+      "predicted_after_m": 699.1439980023174,
+      "full_reference_shortening": 0.42252863229557047,
+      "gt_sha256": "682a49e1e37494d7d6cfa630c4cc7641b9ef2c2c1ad4b4f615c14aa73c62a355"
+    },
+    {
+      "cohort": "development14",
+      "source": "data43",
+      "candidate": [
+        311,
+        567
+      ],
+      "original_gt_controls": [
+        383,
+        411
+      ],
+      "clipped_reference_m": null,
+      "full_reference_m": null,
+      "same_reference": true,
+      "predicted_after_m": 211.00201195779567,
+      "full_reference_shortening": null,
+      "gt_sha256": "682a49e1e37494d7d6cfa630c4cc7641b9ef2c2c1ad4b4f615c14aa73c62a355"
+    },
+    {
+      "cohort": "roleout11",
+      "source": "data23",
+      "candidate": [
+        97,
+        308
+      ],
+      "original_gt_controls": [
+        259,
+        112
+      ],
+      "clipped_reference_m": 497.9726440993842,
+      "full_reference_m": 497.9726440993842,
+      "same_reference": true,
+      "predicted_after_m": 167.39208944905823,
+      "full_reference_shortening": 0.6638528412503508,
+      "gt_sha256": "7c8c535770a246197c8e4938bbff86049dbd2d621764c14316fd2eaade5e585a"
+    },
+    {
+      "cohort": "roleout11",
+      "source": "data115",
+      "candidate": [
+        3,
+        50
+      ],
+      "original_gt_controls": [
+        150,
+        204
+      ],
+      "clipped_reference_m": 185.01724297034986,
+      "full_reference_m": 185.01724297034986,
+      "same_reference": true,
+      "predicted_after_m": 118.56198422488995,
+      "full_reference_shortening": 0.3591841369947868,
+      "gt_sha256": "7c778de8bfb9ba93854f03807619cab46e87f84935721d7692f4ab8d773846a0"
+    },
+    {
+      "cohort": "roleout11",
+      "source": "data78",
+      "candidate": [
+        230,
+        292
+      ],
+      "original_gt_controls": [
+        195,
+        239
+      ],
+      "clipped_reference_m": 174.68330510138537,
+      "full_reference_m": 174.68330510138537,
+      "same_reference": true,
+      "predicted_after_m": 168.65864042717502,
+      "full_reference_shortening": 0.034489069637843595,
+      "gt_sha256": "9271b238bf0e56e180777bab36084a90fb0d487808f39cd5c6fe6abe19bc97c2"
+    }
+  ],
+  "all_same_reference": true,
+  "plan_sha256_lf": "cc5c5c68db5613b015b686a0f93379b349de59850a7b976dd4a5ef8db1f9ed67"
+}

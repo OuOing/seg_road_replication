@@ -1,0 +1,27 @@
+{
+  "scope": "Post-hoc endpoint-assignment sensitivity, original labels retained; no new ground truth",
+  "cohorts": {
+    "development14": {
+      "original_positive": 78,
+      "nearest_only_positive": 76,
+      "multiple_edge_endpoints": 46,
+      "multiple_component_endpoints": 0,
+      "path_supported_harm": 26,
+      "supported_harm_surviving_nearest": 24,
+      "wrong_reach_candidates": 5,
+      "wrong_reach_surviving_nearest": 5
+    },
+    "roleout11": {
+      "original_positive": 19,
+      "nearest_only_positive": 19,
+      "multiple_edge_endpoints": 9,
+      "multiple_component_endpoints": 0,
+      "path_supported_harm": 11,
+      "supported_harm_surviving_nearest": 11,
+      "wrong_reach_candidates": 0,
+      "wrong_reach_surviving_nearest": 0
+    }
+  },
+  "wall_seconds": 0.9059999999990396,
+  "plan_sha256_lf": "5e91ec6fc0fe6bf34ca8d10aa5d52a6c8b07a4788e287935984086a17d4ee814"
+}

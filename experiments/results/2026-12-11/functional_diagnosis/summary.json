@@ -1,0 +1,190 @@
+{
+  "scope": "Post-hoc label conjunction and numeric replay; no refitting, threshold choice or new independent evaluation",
+  "cohorts": {
+    "development14": {
+      "all": 2914,
+      "observed": 1589,
+      "functional_positive": 364,
+      "functional_positive_rate_observed": 0.2290748898678414,
+      "functional_but_not_path_supported": 315,
+      "joint_positive": 49,
+      "joint_positive_sources": 14,
+      "path_positive_observed": 75,
+      "path_positive_wrong_reachable": 5,
+      "path_positive_shortening": 24,
+      "path_positive_no_recovery": 0,
+      "sources": {
+        "data110": {
+          "all": 79,
+          "observed": 64,
+          "functional": 51,
+          "joint": 7
+        },
+        "data128": {
+          "all": 20,
+          "observed": 11,
+          "functional": 2,
+          "joint": 1
+        },
+        "data132": {
+          "all": 1,
+          "observed": 1,
+          "functional": 1,
+          "joint": 1
+        },
+        "data153": {
+          "all": 25,
+          "observed": 25,
+          "functional": 4,
+          "joint": 2
+        },
+        "data30": {
+          "all": 7,
+          "observed": 6,
+          "functional": 6,
+          "joint": 2
+        },
+        "data42": {
+          "all": 31,
+          "observed": 31,
+          "functional": 12,
+          "joint": 2
+        },
+        "data43": {
+          "all": 477,
+          "observed": 289,
+          "functional": 64,
+          "joint": 19
+        },
+        "data54": {
+          "all": 48,
+          "observed": 48,
+          "functional": 2,
+          "joint": 1
+        },
+        "data57": {
+          "all": 1113,
+          "observed": 183,
+          "functional": 162,
+          "joint": 7
+        },
+        "data63": {
+          "all": 31,
+          "observed": 21,
+          "functional": 11,
+          "joint": 1
+        },
+        "data74": {
+          "all": 163,
+          "observed": 84,
+          "functional": 6,
+          "joint": 1
+        },
+        "data81": {
+          "all": 19,
+          "observed": 19,
+          "functional": 5,
+          "joint": 1
+        },
+        "data84": {
+          "all": 835,
+          "observed": 748,
+          "functional": 29,
+          "joint": 2
+        },
+        "data95": {
+          "all": 65,
+          "observed": 59,
+          "functional": 9,
+          "joint": 2
+        }
+      }
+    },
+    "roleout11": {
+      "all": 632,
+      "observed": 532,
+      "functional_positive": 29,
+      "functional_positive_rate_observed": 0.05451127819548872,
+      "functional_but_not_path_supported": 21,
+      "joint_positive": 8,
+      "joint_positive_sources": 5,
+      "path_positive_observed": 19,
+      "path_positive_wrong_reachable": 0,
+      "path_positive_shortening": 11,
+      "path_positive_no_recovery": 0,
+      "sources": {
+        "data109": {
+          "all": 28,
+          "observed": 22,
+          "functional": 0,
+          "joint": 0
+        },
+        "data115": {
+          "all": 65,
+          "observed": 60,
+          "functional": 8,
+          "joint": 2
+        },
+        "data138": {
+          "all": 81,
+          "observed": 81,
+          "functional": 0,
+          "joint": 0
+        },
+        "data149": {
+          "all": 34,
+          "observed": 34,
+          "functional": 9,
+          "joint": 2
+        },
+        "data15": {
+          "all": 69,
+          "observed": 30,
+          "functional": 2,
+          "joint": 1
+        },
+        "data21": {
+          "all": 59,
+          "observed": 59,
+          "functional": 0,
+          "joint": 0
+        },
+        "data22": {
+          "all": 72,
+          "observed": 71,
+          "functional": 0,
+          "joint": 0
+        },
+        "data23": {
+          "all": 78,
+          "observed": 48,
+          "functional": 1,
+          "joint": 0
+        },
+        "data78": {
+          "all": 106,
+          "observed": 103,
+          "functional": 2,
+          "joint": 2
+        },
+        "data89": {
+          "all": 24,
+          "observed": 24,
+          "functional": 7,
+          "joint": 1
+        },
+        "data96": {
+          "all": 16,
+          "observed": 0,
+          "functional": 0,
+          "joint": 0
+        }
+      }
+    }
+  },
+  "numeric_model_replay_max_error": {
+    "F1_path": 0.0,
+    "F2_local": 0.0,
+    "F3_graph": 0.0
+  }
+}
