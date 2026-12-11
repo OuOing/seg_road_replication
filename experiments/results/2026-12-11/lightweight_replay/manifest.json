@@ -1,0 +1,21 @@
+{
+  "scope": "Lightweight predicted graphs and candidate endpoints only; original GT required separately, no image or checkpoint needed for functional replay",
+  "sources": 25,
+  "candidates": 3546,
+  "input_tables_sha256": {
+    "single_bridge": "736269caa4e9445d75e8c1320651b04a0662e2964ebd6c93e036a1ba099c0f81",
+    "single_bridge_roleout": "d2f2c0f05d8e9f3eed0b1bfde990c5a3bffb624da0cccbb4d68ae13c70549f7c"
+  },
+  "files": {
+    "candidate_endpoints.csv.gz": {
+      "bytes": 89960,
+      "sha256": "787fb3218f299ab8470e70c16b742882ac0f5486e06ca89dd1b910a26f66b056"
+    },
+    "predicted_graphs.json.gz": {
+      "bytes": 148750,
+      "sha256": "33ace11697272722703bc94856b700a58035087c77412046471d9d4c24a7beaa"
+    }
+  },
+  "wall_seconds": 0.43699999999989814,
+  "plan_sha256_lf": "ec7d90a5f570d1c0de6ef9f04bf0c81d0e9b4b4cda847ca100682bca4ec7ab0e"
+}

@@ -1,0 +1,1632 @@
+{
+  "scope": "Bounded near-duplicate and overlap screening only; cannot establish geographic independence",
+  "source_count": 95,
+  "records": [
+    {
+      "source": "data0",
+      "role": "backbone_select",
+      "size_wh": [
+        8192,
+        4448
+      ],
+      "gps_exif_present": false,
+      "sha256": "360717c217c0365924a279ef7213ca0a299dabc22e82085e4e48afc8d48a7ed5",
+      "phashes": [
+        "c10e6c3966c593f3",
+        "8c60019e5b793ddb",
+        "ee3112d00df0c7fa",
+        "c95a90a960b1ad7f",
+        "e3e70d0ec61c1a5b"
+      ]
+    },
+    {
+      "source": "data10",
+      "role": "backbone_fit",
+      "size_wh": [
+        8192,
+        4867
+      ],
+      "gps_exif_present": false,
+      "sha256": "0d3acecfccce5e30a0b9cccc58484e550993d6f681024cfb697550e7a852fb97",
+      "phashes": [
+        "99d40b6f706193ba",
+        "a939c5cc4b3f203b",
+        "da6526e1a752393c",
+        "bb94406f4bc43d69",
+        "e6468b2dd26313b9"
+      ]
+    },
+    {
+      "source": "data103",
+      "role": "backbone_fit",
+      "size_wh": [
+        8192,
+        4448
+      ],
+      "gps_exif_present": false,
+      "sha256": "fbc5c63ddd8cea5a140066b2096e04ab0b4de3123a57bcc02e797f56a19a3b46",
+      "phashes": [
+        "b6e609d9a215f952",
+        "f63b29e0e02b2b2b",
+        "8fba9951e2e6b214",
+        "e4c4421fc6eb3e98",
+        "c584af4bb4723696"
+      ]
+    },
+    {
+      "source": "data104",
+      "role": "backbone_fit",
+      "size_wh": [
+        8192,
+        4448
+      ],
+      "gps_exif_present": false,
+      "sha256": "071aef7c38afa6b617f7c9e29e488495a3bac489f97eedae23bf091af7b3b69f",
+      "phashes": [
+        "a46774a1757a039d",
+        "91544c49cdeb33dc",
+        "9f11c1de7f421961",
+        "c39e2ae33c9f4584",
+        "a3b152f34eea248e"
+      ]
+    },
+    {
+      "source": "data106",
+      "role": "backbone_fit",
+      "size_wh": [
+        8192,
+        4448
+      ],
+      "gps_exif_present": false,
+      "sha256": "6153e932c8892481009ac164a9588b4cc97e26ab8e9f110c18afa092c9f6421b",
+      "phashes": [
+        "93268eb144bf619b",
+        "fd1112f9c021c57f",
+        "cfac1c30a116a9fb",
+        "ad4083b37187ee93",
+        "c6932bd219cd96c3"
+      ]
+    },
+    {
+      "source": "data109",
+      "role": "connection_calibration",
+      "size_wh": [
+        3840,
+        2160
+      ],
+      "gps_exif_present": false,
+      "sha256": "c142073f8a7c0debd6d5d3fee2be3e5b6f6d4edfb13e27725da7ce405e9fb6bc",
+      "phashes": [
+        "c663b0fcaba70709",
+        "92caf15ace43d916",
+        "fdb9a00067587e59",
+        "b69459d9924bc55a",
+        "dc23b19ecb986e24"
+      ]
+    },
+    {
+      "source": "data11",
+      "role": "backbone_fit",
+      "size_wh": [
+        8192,
+        4867
+      ],
+      "gps_exif_present": false,
+      "sha256": "0313de06967f26c77953ebabe3d109459b13e04a5748b8db556404989d4cab45",
+      "phashes": [
+        "e255e35bb1a3a2c1",
+        "cdcc498be3398e38",
+        "9966e78b49152b47",
+        "c021cd936638b3ef",
+        "a85b96740aedc6a9"
+      ]
+    },
+    {
+      "source": "data110",
+      "role": "connection_fit",
+      "size_wh": [
+        8192,
+        4448
+      ],
+      "gps_exif_present": false,
+      "sha256": "a14715f9e3811171d2149c6d6b4241dab29a9a7ed3472e8fa786f504acf3fd9e",
+      "phashes": [
+        "a1502e7f47c3b91a",
+        "c9665b4c9b09f649",
+        "bd2b24cbdc1473c4",
+        "ea4ba19682d7925d",
+        "b254c64e5cbe5aa8"
+      ]
+    },
+    {
+      "source": "data111",
+      "role": "backbone_fit",
+      "size_wh": [
+        8192,
+        4320
+      ],
+      "gps_exif_present": false,
+      "sha256": "a2cec044f5e27bc6f534b8540c62303a33798e3eac3f5fc1b41358b0db309ce8",
+      "phashes": [
+        "a44ee31c3cf5183e",
+        "a1166c6465a6765f",
+        "b56ebdc470c32f10",
+        "8b236df8a08999bb",
+        "9a6b3995a9b49325"
+      ]
+    },
+    {
+      "source": "data112",
+      "role": "backbone_fit",
+      "size_wh": [
+        8192,
+        4086
+      ],
+      "gps_exif_present": false,
+      "sha256": "09bb225279acd9192f23b300b7cb1282bfb6cffe4ab7857354b31d6d7a4c84f2",
+      "phashes": [
+        "916035b95b0ccafb",
+        "844060bffcb5fd48",
+        "d2117576ca9d0979",
+        "ab4f58329d4dea22",
+        "f3e662f43e580236"
+      ]
+    },
+    {
+      "source": "data114",
+      "role": "backbone_fit",
+      "size_wh": [
+        8192,
+        4389
+      ],
+      "gps_exif_present": false,
+      "sha256": "75cbf43a3e7f7c25dc904061fc095ea02887cb477be547b921e996867016834a",
+      "phashes": [
+        "94a9cdbe794604ba",
+        "abb0e0a65d69352e",
+        "dcb3520b4153b57c",
+        "ad6ecdf9930d0238",
+        "ccae51ac1d193733"
+      ]
+    },
+    {
+      "source": "data115",
+      "role": "connection_calibration",
+      "size_wh": [
+        8192,
+        4389
+      ],
+      "gps_exif_present": false,
+      "sha256": "4de09239ccd3b47a8d3e5a3c8dcd78df4a2d9a1abfed96ebc7885ce5d6c4251b",
+      "phashes": [
+        "9f7a6127c40c59f1",
+        "f75f93e84234b940",
+        "cc073d74f08a9f98",
+        "9b32c37c41b7a265",
+        "d1cd7a0de816cd64"
+      ]
+    },
+    {
+      "source": "data116",
+      "role": "backbone_fit",
+      "size_wh": [
+        8192,
+        4448
+      ],
+      "gps_exif_present": false,
+      "sha256": "0f81729dc599472586c039e988eabf40a975d67d985f1f51af704bc96cc839ea",
+      "phashes": [
+        "c9f73d543c280787",
+        "d3476d1c1d879e18",
+        "f55a29ad4a02fd68",
+        "919870ea6e46667e",
+        "f441d1f50bf100bf"
+      ]
+    },
+    {
+      "source": "data117",
+      "role": "backbone_fit",
+      "size_wh": [
+        8192,
+        4389
+      ],
+      "gps_exif_present": false,
+      "sha256": "79c0a046e2f9dd84f3236c26ef5309f512146f7d5f59f2b653bae7081cf3fe19",
+      "phashes": [
+        "9c5774a316370a5b",
+        "b351132bd1782db6",
+        "cd57cc6970866c63",
+        "a43c355bdc629792",
+        "b0ac4a57b51b5669"
+      ]
+    },
+    {
+      "source": "data119",
+      "role": "backbone_fit",
+      "size_wh": [
+        8192,
+        4389
+      ],
+      "gps_exif_present": false,
+      "sha256": "fbada9e5d382ee51d409249c5dac5907a611c4222666997fde8bb1934063148c",
+      "phashes": [
+        "ea6ca57a114f384b",
+        "f3de78430e33c432",
+        "ad3fe1700371643e",
+        "b2e07fb8e43b9884",
+        "e562926c2fc38d6a"
+      ]
+    },
+    {
+      "source": "data120",
+      "role": "backbone_fit",
+      "size_wh": [
+        8192,
+        4389
+      ],
+      "gps_exif_present": false,
+      "sha256": "a303a6249cc876fc7be68f7263cf369b3abe9b1aa3b749ee646b615ba5958290",
+      "phashes": [
+        "9cab4db17b08d92c",
+        "bc586d2321f97998",
+        "f21ee3f51c714807",
+        "adc7b11ce407b26c",
+        "de8124294fcff2a2"
+      ]
+    },
+    {
+      "source": "data122",
+      "role": "backbone_fit",
+      "size_wh": [
+        8192,
+        4448
+      ],
+      "gps_exif_present": false,
+      "sha256": "15c5b56ae8fd10dc34b5a1d6bbe33deb229736635b1c35005a5c8b88821acc8a",
+      "phashes": [
+        "d341c38719bf2e98",
+        "c3983c6e65cb9d18",
+        "ff2180aad636319d",
+        "935247e57cca9b24",
+        "c34f7dec96f24201"
+      ]
+    },
+    {
+      "source": "data124",
+      "role": "backbone_fit",
+      "size_wh": [
+        8192,
+        4389
+      ],
+      "gps_exif_present": false,
+      "sha256": "ce4dcdae2c246df7d7b715d6347f9837d38bb6cfb07178c40e4405c98b0a26dc",
+      "phashes": [
+        "a9e03258f8a51f4f",
+        "c842ed2b1f16f3a2",
+        "bf4fad1308ac9495",
+        "b6eecd094bd4845a",
+        "b26de315cd92156a"
+      ]
+    },
+    {
+      "source": "data125",
+      "role": "backbone_fit",
+      "size_wh": [
+        8192,
+        4448
+      ],
+      "gps_exif_present": false,
+      "sha256": "53b95a86e2db1857c43291e1b98f8aa69fd49871807c40dc484d3e8c0fd2509a",
+      "phashes": [
+        "9f7f30b887a5b500",
+        "b86c991e99f82c9c",
+        "d60a9c9abbf4e0a4",
+        "b2fc1301e9f09bca",
+        "fdf0d237443620d5"
+      ]
+    },
+    {
+      "source": "data126",
+      "role": "backbone_fit",
+      "size_wh": [
+        8192,
+        4389
+      ],
+      "gps_exif_present": false,
+      "sha256": "dfe13d0ec3927f755c96182ae870c94ec87c7e52be00bd2828b50fe93d592d80",
+      "phashes": [
+        "e69bce176454470e",
+        "d5903511736ee9c5",
+        "a2e15d57dab8c445",
+        "f37ac56d49b00e92",
+        "9dc8b1adc237905e"
+      ]
+    },
+    {
+      "source": "data128",
+      "role": "connection_fit",
+      "size_wh": [
+        8192,
+        4389
+      ],
+      "gps_exif_present": false,
+      "sha256": "633a06895de1fc925397bc510d48e7bd0141d09e6cc062ce7d977f584bf9448a",
+      "phashes": [
+        "fb6f071df0909485",
+        "f73cc186f8454a95",
+        "a51bcfd9e2c89960",
+        "e3e9c18176a22b6b",
+        "e3b6879781c259e4"
+      ]
+    },
+    {
+      "source": "data129",
+      "role": "backbone_fit",
+      "size_wh": [
+        8192,
+        4389
+      ],
+      "gps_exif_present": false,
+      "sha256": "388010b4f29720882e194e348333c613cd64d142a2cf9647c399a5d4cf9ab8ce",
+      "phashes": [
+        "e320b66edba33c05",
+        "8d57d106c6c1f2d5",
+        "b31ae5b94e4ab2c8",
+        "932c0d93f4ec8f16",
+        "e722e792e3b08996"
+      ]
+    },
+    {
+      "source": "data131",
+      "role": "backbone_fit",
+      "size_wh": [
+        8192,
+        4389
+      ],
+      "gps_exif_present": false,
+      "sha256": "6f73db54d27832cd18a355c63afe18262c4ebab905676383e1421092a91b66be",
+      "phashes": [
+        "9267279a9978e493",
+        "d11cebd73961843c",
+        "8c07f797d7027648",
+        "ada78368e18d5a78",
+        "cbe3b1e83c5d8710"
+      ]
+    },
+    {
+      "source": "data132",
+      "role": "connection_fit",
+      "size_wh": [
+        8192,
+        4389
+      ],
+      "gps_exif_present": false,
+      "sha256": "7b0bcbb4c68a0d8f77a46aaf71af6484ba079cf3626fdf2fb8b50fbeef367806",
+      "phashes": [
+        "af8d5c3869c21cd5",
+        "b36b0ce1798590f5",
+        "b91f264f443ec25a",
+        "f266a4d1b6c9528d",
+        "8e9f7cc041a8d375"
+      ]
+    },
+    {
+      "source": "data134",
+      "role": "backbone_fit",
+      "size_wh": [
+        8192,
+        4389
+      ],
+      "gps_exif_present": false,
+      "sha256": "bfb6ffeb52ef35f1f922008227732d9205b93805e8f6b065fd77e5181d7c47c5",
+      "phashes": [
+        "acf8e9762c3e1c41",
+        "c5c274641b9b3f07",
+        "b1a41fd17a92f146",
+        "b95c4f94602f3713",
+        "9b49ba21c7de3a28"
+      ]
+    },
+    {
+      "source": "data135",
+      "role": "backbone_fit",
+      "size_wh": [
+        8192,
+        4389
+      ],
+      "gps_exif_present": false,
+      "sha256": "ac585c715a0c84aafff03b693b199a086eb7c5c91aefd0a3678a79576483202a",
+      "phashes": [
+        "8530ca85dddfc788",
+        "a70db6bba14b6d40",
+        "d4f0d473cdc09b83",
+        "9002646ef8bf276d",
+        "d290b7adcdde8860"
+      ]
+    },
+    {
+      "source": "data137",
+      "role": "backbone_fit",
+      "size_wh": [
+        8192,
+        4389
+      ],
+      "gps_exif_present": false,
+      "sha256": "c09c2c178c4f7e99192d1f4f98a39f44709ec6e4d7c91fc867264633f11fbc8a",
+      "phashes": [
+        "8dd326337720353e",
+        "ab5c4d6b6892639c",
+        "d30e09d7f9a97602",
+        "adfbf2e09136a805",
+        "b6c74362496ae9e1"
+      ]
+    },
+    {
+      "source": "data138",
+      "role": "connection_calibration",
+      "size_wh": [
+        8192,
+        4389
+      ],
+      "gps_exif_present": false,
+      "sha256": "fa3163705ea5d1fad71d9a1782e5a03446e351403d8484418b88485ecaf89b43",
+      "phashes": [
+        "ada34f02a298efa6",
+        "909705f89fc19a1f",
+        "b42ea9b6cae19463",
+        "a84e11162ef9d5b5",
+        "ca88b39dedd09991"
+      ]
+    },
+    {
+      "source": "data14",
+      "role": "backbone_fit",
+      "size_wh": [
+        8192,
+        4867
+      ],
+      "gps_exif_present": false,
+      "sha256": "d90ace05bd91f82d394b09b4ca14f014978060bad7e788773565fa7bfbd3afde",
+      "phashes": [
+        "820d7a1729d5dbc6",
+        "9a7b0a8dd87c4785",
+        "8e4fd9c85a09a9e3",
+        "90186b9c78cb78f5",
+        "c6da2e5878d22f32"
+      ]
+    },
+    {
+      "source": "data140",
+      "role": "backbone_fit",
+      "size_wh": [
+        8192,
+        4448
+      ],
+      "gps_exif_present": false,
+      "sha256": "cf532cc552708791890f14d37579e453797a1aaada0aa58fa20b0f79d6368f97",
+      "phashes": [
+        "df4cdd923261641b",
+        "fdb74dc13690c312",
+        "dac0c536e873a5a6",
+        "fb2d7e1a84c76052",
+        "c1cd1ef03bd8a856"
+      ]
+    },
+    {
+      "source": "data141",
+      "role": "backbone_fit",
+      "size_wh": [
+        8192,
+        4389
+      ],
+      "gps_exif_present": false,
+      "sha256": "77aa236338db2843f4dbb6bab70bf00ffd0b2a14bd0c50256326588fe10019e5",
+      "phashes": [
+        "d696379839b96852",
+        "965c6a6d54f382b8",
+        "cdda6e2222232b3f",
+        "a08d5e5a3b2361d7",
+        "c4c811f1b71af55a"
+      ]
+    },
+    {
+      "source": "data142",
+      "role": "backbone_fit",
+      "size_wh": [
+        8192,
+        4389
+      ],
+      "gps_exif_present": false,
+      "sha256": "3c060ef929e0b942de4ad056db3611212102a5507590427f57bfdc5ced6bdf6b",
+      "phashes": [
+        "bb518cf2a3c4d46c",
+        "caeddfa361126903",
+        "e0df8cd84b5a1a87",
+        "f5454e3bca1f4131",
+        "a141babdea5609d5"
+      ]
+    },
+    {
+      "source": "data144",
+      "role": "backbone_fit",
+      "size_wh": [
+        8192,
+        4389
+      ],
+      "gps_exif_present": false,
+      "sha256": "5049f13c8eeb54519168df6b305209f5e915b0fb0aeda1ecc38ef2e3167f7db5",
+      "phashes": [
+        "be508320e3754abf",
+        "ed83482cfeff1840",
+        "ed03b04a37daa47a",
+        "f7e5da308c18829f",
+        "a35ae5957a953261"
+      ]
+    },
+    {
+      "source": "data147",
+      "role": "backbone_fit",
+      "size_wh": [
+        8192,
+        4448
+      ],
+      "gps_exif_present": false,
+      "sha256": "64fc4148eafbf252372444a205d9eb09f3629fc55927a0add0769db753ee7260",
+      "phashes": [
+        "ae472548d87fd20d",
+        "d303ef3ce4487698",
+        "8e136167cc379d46",
+        "e393aa71e462e1b8",
+        "b868ecb68a57ec12"
+      ]
+    },
+    {
+      "source": "data148",
+      "role": "backbone_fit",
+      "size_wh": [
+        8192,
+        4389
+      ],
+      "gps_exif_present": false,
+      "sha256": "263ac447c2e3fd7ff3833e673281d1c5352efd2b12d228354c65d3232702a98e",
+      "phashes": [
+        "b1a423f1f8e4e0d5",
+        "e8decfc1f1180e15",
+        "9ab4f459507f8a1a",
+        "cee2a81699cd6dc4",
+        "e1d286d5ec523d1a"
+      ]
+    },
+    {
+      "source": "data149",
+      "role": "connection_calibration",
+      "size_wh": [
+        8192,
+        4389
+      ],
+      "gps_exif_present": false,
+      "sha256": "d599a14c68ea30f376039e35c408ac1ec5ad36e5097a3f84ecb075934e16a580",
+      "phashes": [
+        "a09b4396dfc1b692",
+        "e11bd99de0e46c2c",
+        "b3ea4c8c4d3ea495",
+        "e5a9f283096bf047",
+        "8ac76175ca3a551e"
+      ]
+    },
+    {
+      "source": "data15",
+      "role": "connection_calibration",
+      "size_wh": [
+        8192,
+        4867
+      ],
+      "gps_exif_present": false,
+      "sha256": "adfdf67916791be2ebeb01d4701088903d755afa4bcab87d3e4d9597a879959c",
+      "phashes": [
+        "e7b84aca8b995d50",
+        "c92a9f6a9029b32f",
+        "99eda25758503be2",
+        "d2f61bcdb2532c12",
+        "8c9cde8c999593b1"
+      ]
+    },
+    {
+      "source": "data153",
+      "role": "connection_fit",
+      "size_wh": [
+        8192,
+        4389
+      ],
+      "gps_exif_present": false,
+      "sha256": "07fa1bf5288a44b17d0656583c400dc43771779348cf9268e033ea896dcbb2c5",
+      "phashes": [
+        "da3375e39164cf20",
+        "995c9fa504ea833e",
+        "e146de399173c259",
+        "a68dd2075ad09be9",
+        "eeadf204ab4331c5"
+      ]
+    },
+    {
+      "source": "data16",
+      "role": "backbone_fit",
+      "size_wh": [
+        8192,
+        4867
+      ],
+      "gps_exif_present": false,
+      "sha256": "089ee7953d06ad0caf1f0923914e8b35a1cd666be4d7c63a0e001ba395b535e9",
+      "phashes": [
+        "dc816f6a14aab6a5",
+        "aa136744d9a98f6c",
+        "df382987bd9aa160",
+        "f7ad0a8ed1c1b02d",
+        "e1c35530a3f3a74a"
+      ]
+    },
+    {
+      "source": "data17",
+      "role": "backbone_select",
+      "size_wh": [
+        8192,
+        4867
+      ],
+      "gps_exif_present": false,
+      "sha256": "64bdc3bef28b3cc016600f11e3b6acf53a7f5a4f46fe43d41d3022a2fdeb4396",
+      "phashes": [
+        "958f7401d90cb977",
+        "b0d1a970ffa21a1e",
+        "c058fca375796a54",
+        "cc9ffe108d308fe0",
+        "ddb0e102b902cffc"
+      ]
+    },
+    {
+      "source": "data19",
+      "role": "backbone_fit",
+      "size_wh": [
+        8192,
+        4867
+      ],
+      "gps_exif_present": false,
+      "sha256": "93eaabf38407ddddf99117bb89bf85916e61df328d4135303aa4ef2161e903ea",
+      "phashes": [
+        "d04b223ecabae2ae",
+        "c347e388a2ea5af2",
+        "e02baa8f0af70975",
+        "e3760daf901a1f49",
+        "d47359844abb738c"
+      ]
+    },
+    {
+      "source": "data2",
+      "role": "backbone_fit",
+      "size_wh": [
+        8192,
+        4389
+      ],
+      "gps_exif_present": false,
+      "sha256": "39b40fff4ea3b65ce85775777d764409b8748c2ac49d034ef1a2aedb4e429240",
+      "phashes": [
+        "f283b0cc0f0b4fba",
+        "9880327f7d6c10bf",
+        "c18e77e2ac23b855",
+        "c1b03b61dc27c63e",
+        "897947e018c67abb"
+      ]
+    },
+    {
+      "source": "data20",
+      "role": "backbone_select",
+      "size_wh": [
+        8192,
+        4867
+      ],
+      "gps_exif_present": false,
+      "sha256": "893b7b2c9658fbd96c9fd9e92f2681d3c8f8db0c3ca6259e2b4278baf1a8421f",
+      "phashes": [
+        "c6b91e68632167c7",
+        "946d4a1ed06f99a3",
+        "f567291a362d1cf0",
+        "96dcf0784c85b359",
+        "c8b8a4f11ee3a92e"
+      ]
+    },
+    {
+      "source": "data21",
+      "role": "connection_calibration",
+      "size_wh": [
+        8192,
+        4867
+      ],
+      "gps_exif_present": false,
+      "sha256": "9620df007de781111390c176acdf9f47e9d7f9453533332aad719f1b759e0a79",
+      "phashes": [
+        "a53d25bdb18e0ec1",
+        "bc206f32cd2fd291",
+        "9b9bc5b434939691",
+        "9e7348d97845b49c",
+        "dce685dd84939711"
+      ]
+    },
+    {
+      "source": "data22",
+      "role": "connection_calibration",
+      "size_wh": [
+        8192,
+        4867
+      ],
+      "gps_exif_present": false,
+      "sha256": "100406be6c33af6e8a94f4db78201d57f0a192444c007d4fe5f9db583aebf495",
+      "phashes": [
+        "bfa6731ac4c0172d",
+        "915a831cc33dea3d",
+        "9b2acca479c268f3",
+        "eb3a80c0ea60e4ff",
+        "f1df33300f8443b3"
+      ]
+    },
+    {
+      "source": "data23",
+      "role": "connection_calibration",
+      "size_wh": [
+        8192,
+        4867
+      ],
+      "gps_exif_present": false,
+      "sha256": "24f5fb933ab0e2c57844e2c68d870b8daf21e77d439355df734236c3b38347ab",
+      "phashes": [
+        "e2dd700dc87a63f0",
+        "df0891d2c54d72d9",
+        "df37b6488760906d",
+        "c0bfe0ec1d91be21",
+        "86f2c3cbe4e071d1"
+      ]
+    },
+    {
+      "source": "data24",
+      "role": "backbone_fit",
+      "size_wh": [
+        8192,
+        4867
+      ],
+      "gps_exif_present": false,
+      "sha256": "a1549c2176dfcc4d5aee8e4ec6f87e18a7d715c47d7a7e4ab372690e0b97308a",
+      "phashes": [
+        "bbedde55581018a9",
+        "fff7400348f69e80",
+        "e5525a9ca54af287",
+        "914fedd0c5e1ce84",
+        "c7153d1077bbc80b"
+      ]
+    },
+    {
+      "source": "data26",
+      "role": "backbone_fit",
+      "size_wh": [
+        8192,
+        4867
+      ],
+      "gps_exif_present": false,
+      "sha256": "ab758827e45a9765d8ca6bae9b96dd05374ae0da4100cd0be0f7ed3bab888e89",
+      "phashes": [
+        "eea07039385f930f",
+        "90426d1f3b928d3f",
+        "b40abfc0de4b8678",
+        "f80d433cf518e51e",
+        "f4a43f3f00f0d594"
+      ]
+    },
+    {
+      "source": "data27",
+      "role": "backbone_select",
+      "size_wh": [
+        8192,
+        4321
+      ],
+      "gps_exif_present": false,
+      "sha256": "cddf6aa4d8c3d079be44f90e6f2d8d7942cdc170f9de3c0b62fe998d8601a20c",
+      "phashes": [
+        "8d92b76dba88207e",
+        "bc59a720f364f905",
+        "c293aa8d1ff87710",
+        "b6aeebf589495204",
+        "b665ccd1c38c07ce"
+      ]
+    },
+    {
+      "source": "data28",
+      "role": "backbone_fit",
+      "size_wh": [
+        8192,
+        4321
+      ],
+      "gps_exif_present": false,
+      "sha256": "66d274fc66ec9b99d67065da923e4b00ce90919dd9074fa0a3cc43b1cdb6fa93",
+      "phashes": [
+        "f53322a1435dcbaa",
+        "df4fdea846c3010e",
+        "c0ad64ed84d2eb1d",
+        "b4d305475db8ce25",
+        "d5e06b0a141fd376"
+      ]
+    },
+    {
+      "source": "data29",
+      "role": "backbone_fit",
+      "size_wh": [
+        8192,
+        4867
+      ],
+      "gps_exif_present": false,
+      "sha256": "89b7eefc348cb1c80e6e0d73322096888b1fb549936a5c8c9170b4b3baec8273",
+      "phashes": [
+        "ca13ae529b1f3ce0",
+        "96923d21cf8e7c31",
+        "e607e01b401f1f7e",
+        "c7428dd8383c7a3d",
+        "ab73f0a8d0e1d2e1"
+      ]
+    },
+    {
+      "source": "data30",
+      "role": "connection_fit",
+      "size_wh": [
+        8192,
+        4867
+      ],
+      "gps_exif_present": false,
+      "sha256": "2121081bd88b6d3b85d8e46e1e7e3884e6ad470d3a7a10d1173c5e84ad332886",
+      "phashes": [
+        "c17435f1383985de",
+        "cc4868ad37939b65",
+        "e61ab891ec7d0a3a",
+        "87f637640b18bf82",
+        "e5677834658e8e54"
+      ]
+    },
+    {
+      "source": "data33",
+      "role": "backbone_fit",
+      "size_wh": [
+        8192,
+        4160
+      ],
+      "gps_exif_present": false,
+      "sha256": "ffa77357ae6d2e07f61e0eb462ce3dd71b5dbdb64564a4a9427c11b4d924101d",
+      "phashes": [
+        "f74438d793984635",
+        "d1e4aa0458a55faf",
+        "9347ce527a391ad4",
+        "d2920b6bc9b68ada",
+        "807eedd232793d22"
+      ]
+    },
+    {
+      "source": "data34",
+      "role": "backbone_fit",
+      "size_wh": [
+        8192,
+        4160
+      ],
+      "gps_exif_present": false,
+      "sha256": "7d6a1c6b25136e0480160bd4930112a2197b16399cb46fb407f2396c0f0292ff",
+      "phashes": [
+        "ed201ffc08c33557",
+        "c57aa75b4208339f",
+        "92c9e55b5b523474",
+        "f1c2259796c98f34",
+        "b11d276466067bcb"
+      ]
+    },
+    {
+      "source": "data35",
+      "role": "backbone_select",
+      "size_wh": [
+        8192,
+        4160
+      ],
+      "gps_exif_present": false,
+      "sha256": "078d88aa4e606eb877d173525a50d9a7cc568dd92f668a16253eeda5f6eb0b0e",
+      "phashes": [
+        "87b1764ee984ce49",
+        "98f58da3884b507f",
+        "98093c7e6db67192",
+        "95994e0cad247cbb",
+        "99f7a4e1eb808897"
+      ]
+    },
+    {
+      "source": "data36",
+      "role": "backbone_fit",
+      "size_wh": [
+        8192,
+        4160
+      ],
+      "gps_exif_present": false,
+      "sha256": "300bf5df176855834cd2788eeb927e89c0690190ea7c5beb470a6c3089a44032",
+      "phashes": [
+        "a8a356545dc8abab",
+        "ee5ca3b159a48a47",
+        "a54a7da61e599625",
+        "a5ce5ea8853a6ad4",
+        "d736b0fc16e415c8"
+      ]
+    },
+    {
+      "source": "data4",
+      "role": "backbone_fit",
+      "size_wh": [
+        8192,
+        4867
+      ],
+      "gps_exif_present": false,
+      "sha256": "f058318f13c96231bd5e31973b84527c63bb33d9ae31dd0a3a5a90a57ac9fbe7",
+      "phashes": [
+        "ee386ba51a6621f1",
+        "e0f03258a2175faf",
+        "afb0621eba0154fd",
+        "bc664ee2a3909d17",
+        "b59ee8424e389b4e"
+      ]
+    },
+    {
+      "source": "data41",
+      "role": "backbone_fit",
+      "size_wh": [
+        8192,
+        4160
+      ],
+      "gps_exif_present": false,
+      "sha256": "41277555c5ac06a8343abf717af0e79a2c2720b5db69e11b14f48c557d1cf229",
+      "phashes": [
+        "c61f28e63633d5d0",
+        "96e454cd0b3e94b5",
+        "c49a99d70f895a2e",
+        "93d335165a5b4aca",
+        "8c09e52523375f2f"
+      ]
+    },
+    {
+      "source": "data42",
+      "role": "connection_fit",
+      "size_wh": [
+        8192,
+        4160
+      ],
+      "gps_exif_present": false,
+      "sha256": "c3b41ff0bb1ef617cf3ba71fc0a33709675542774ad09ae5c7d89cf1029011e3",
+      "phashes": [
+        "a3de07427cb93a23",
+        "b61de07a38ad29ac",
+        "a0293fa38bfce087",
+        "c9e37618b3c0f0e3",
+        "986f19d8a993469d"
+      ]
+    },
+    {
+      "source": "data43",
+      "role": "connection_fit",
+      "size_wh": [
+        8192,
+        4160
+      ],
+      "gps_exif_present": false,
+      "sha256": "614848b7ad2407766133845f1bf930badaa034d11f030ea7c2a9f7b2bf54553c",
+      "phashes": [
+        "e3a199389a87da33",
+        "9269b4d27d845b36",
+        "a3a1e3e1c1ea4975",
+        "d642311b909bf3b3",
+        "c738c739ce091c73"
+      ]
+    },
+    {
+      "source": "data44",
+      "role": "backbone_select",
+      "size_wh": [
+        8192,
+        4160
+      ],
+      "gps_exif_present": false,
+      "sha256": "2138fa4bb18f0d40798030dc013d7c3aa8e2a2f5d514c767c5c4c416b374e866",
+      "phashes": [
+        "b40bd6a9c2158ff8",
+        "8b90892fc6dc9dd8",
+        "d2ea4bd3e87825b0",
+        "c124b3603e1f1ede",
+        "9c216f5992de31e4"
+      ]
+    },
+    {
+      "source": "data45",
+      "role": "backbone_select",
+      "size_wh": [
+        8192,
+        4448
+      ],
+      "gps_exif_present": false,
+      "sha256": "136facddf1bb4c4868c7d0022328b2713b8c0046883e0aa60ac7d1fc38b2fd91",
+      "phashes": [
+        "a18535aedaa5c995",
+        "851b97aba4674956",
+        "b0d82fb54f35141b",
+        "c9a1ec59e6575c05",
+        "a4e0e7842f6b32d3"
+      ]
+    },
+    {
+      "source": "data46",
+      "role": "backbone_select",
+      "size_wh": [
+        8192,
+        4160
+      ],
+      "gps_exif_present": false,
+      "sha256": "611e42eb9a52f89d6fc75f79686ac31fc8aa8b4a60351fce17743af21720f9e2",
+      "phashes": [
+        "e25cd5483258d0ff",
+        "a0fc63e0cc0fc8db",
+        "cd5b28cdb812b6d1",
+        "d92c517acbc5c0ea",
+        "a429873d8d383bce"
+      ]
+    },
+    {
+      "source": "data48",
+      "role": "backbone_fit",
+      "size_wh": [
+        8192,
+        4867
+      ],
+      "gps_exif_present": false,
+      "sha256": "a10e6dbe479c0312527fbb6ad23993233ea064762364a0e489ac11cf44d7f7b7",
+      "phashes": [
+        "a4eb343b22d4d971",
+        "956440eb48f711fe",
+        "a78123d470a3f6dc",
+        "c4d08b90b2ef5ce9",
+        "92e20e01f7aa6e5b"
+      ]
+    },
+    {
+      "source": "data5",
+      "role": "backbone_fit",
+      "size_wh": [
+        8192,
+        4867
+      ],
+      "gps_exif_present": false,
+      "sha256": "d63574f293b92677206a7bcc26d824e72880f8d93ea91245818ebb8b90b07b05",
+      "phashes": [
+        "be1f5d0d79c20b90",
+        "b43c750d7dd96281",
+        "8e3837e4e970e0ec",
+        "e3146ec55a17636c",
+        "979483cb66673195"
+      ]
+    },
+    {
+      "source": "data51",
+      "role": "backbone_fit",
+      "size_wh": [
+        8192,
+        4867
+      ],
+      "gps_exif_present": false,
+      "sha256": "9a5bc90d0466ca28f97ee3466d231464e5eb6b129f6ab56c4c75018c42177564",
+      "phashes": [
+        "d8be16c43652e999",
+        "ea26f02d2e566578",
+        "cb9a07ec912713b6",
+        "80bd7b185de229b9",
+        "e2b4afc11023aff1"
+      ]
+    },
+    {
+      "source": "data52",
+      "role": "backbone_fit",
+      "size_wh": [
+        8192,
+        4867
+      ],
+      "gps_exif_present": false,
+      "sha256": "315453580c1bd6d599c045c36ebda31be2e42de7398fe76798cb2b195a20030a",
+      "phashes": [
+        "c85317a0b65db497",
+        "804e6e7013d5feaa",
+        "f1819e969e231e53",
+        "85c9f63f64a28e49",
+        "b6ad887a34fe0325"
+      ]
+    },
+    {
+      "source": "data54",
+      "role": "connection_fit",
+      "size_wh": [
+        8192,
+        4867
+      ],
+      "gps_exif_present": false,
+      "sha256": "b789a91ccca1a221b9e5ede2294171c98788a62fc1f482157230904cf66ff1fa",
+      "phashes": [
+        "eb96e98c0b1c5758",
+        "d2923c6a937ca197",
+        "c3b5be4946d59426",
+        "fdb049243319f4d3",
+        "bc8f03a924b4f2ba"
+      ]
+    },
+    {
+      "source": "data55",
+      "role": "backbone_fit",
+      "size_wh": [
+        8192,
+        4160
+      ],
+      "gps_exif_present": false,
+      "sha256": "61ebc13b795761902da1ed57621db7f7845cb0008b3276335d0614bdc687493d",
+      "phashes": [
+        "f75ea854a918e7c0",
+        "f0882b9ba5d51733",
+        "d19cec22d3790a3e",
+        "c9bcdc85781643d3",
+        "954eb9f648672c92"
+      ]
+    },
+    {
+      "source": "data57",
+      "role": "connection_fit",
+      "size_wh": [
+        8192,
+        4160
+      ],
+      "gps_exif_present": false,
+      "sha256": "a432ad78713cf6543937df91a101ce0b559428631ea668a9a2d7cab9ecefdeb3",
+      "phashes": [
+        "ab3dc110a4fe73c4",
+        "fa00e1f503f807f3",
+        "af7b176a95215289",
+        "9f2947b60ac5951e",
+        "a7c6941eb9308737"
+      ]
+    },
+    {
+      "source": "data58",
+      "role": "backbone_fit",
+      "size_wh": [
+        8192,
+        4160
+      ],
+      "gps_exif_present": false,
+      "sha256": "6c42a8cac22555d0cda9bb8bbdf26a887802f65c54bb5d594961f98a42064f19",
+      "phashes": [
+        "ff03402b6299635f",
+        "9f00473251eb647f",
+        "a522a1526dfa65da",
+        "ff1f9624847828e3",
+        "8da149d2a267767a"
+      ]
+    },
+    {
+      "source": "data60",
+      "role": "backbone_fit",
+      "size_wh": [
+        8192,
+        4160
+      ],
+      "gps_exif_present": false,
+      "sha256": "ed14431c2f584fc3896d086d94e0f1c04d41918bc4ddb907893aef08bfe7f3f1",
+      "phashes": [
+        "e3959a4b82a9772a",
+        "e86e855221fd7a8c",
+        "d5c169a7bc914a74",
+        "d3d99d2606c9153e",
+        "a6398ba4d6d31d49"
+      ]
+    },
+    {
+      "source": "data63",
+      "role": "connection_fit",
+      "size_wh": [
+        8192,
+        4160
+      ],
+      "gps_exif_present": false,
+      "sha256": "27cc2fcf13f27514ce2df5a6e26ee5b5e2bf5cb296fceac82a2df00812e1aaa3",
+      "phashes": [
+        "82a52f692d2fe358",
+        "99077fd86607c361",
+        "8bb1381f64d9d316",
+        "89cd262633b971e5",
+        "cde282dcc6a03eb9"
+      ]
+    },
+    {
+      "source": "data64",
+      "role": "backbone_fit",
+      "size_wh": [
+        8192,
+        4867
+      ],
+      "gps_exif_present": false,
+      "sha256": "b40456dedbb3e3e838503533c321518df65543b47b27ffd461ac36374ab27c5f",
+      "phashes": [
+        "836a37dddd6861a0",
+        "88d2a2cd1ca3cfae",
+        "a57158299d4e56b9",
+        "89869ac5be706d3c",
+        "d06b65adb5411ef0"
+      ]
+    },
+    {
+      "source": "data66",
+      "role": "backbone_fit",
+      "size_wh": [
+        8192,
+        4867
+      ],
+      "gps_exif_present": false,
+      "sha256": "231382e66c10be71023ece28a77005722416ac299a2919b9b5dc164cd71ee2ca",
+      "phashes": [
+        "fa3fd895141701bc",
+        "f0bd297b595a2704",
+        "afd0dad8183b0f23",
+        "c33863735c67433c",
+        "b59633898d35959c"
+      ]
+    },
+    {
+      "source": "data67",
+      "role": "backbone_fit",
+      "size_wh": [
+        8192,
+        4867
+      ],
+      "gps_exif_present": false,
+      "sha256": "b5e9de7e933b29909c4ea8bdbaae48d298b86d2094cd54059022892a2bb85764",
+      "phashes": [
+        "8a19dfe71b396284",
+        "aafd710281c4f57a",
+        "ea97216057958b8f",
+        "95ca222a4e3f1add",
+        "ab18e7f86961601f"
+      ]
+    },
+    {
+      "source": "data7",
+      "role": "backbone_fit",
+      "size_wh": [
+        8192,
+        4867
+      ],
+      "gps_exif_present": false,
+      "sha256": "a71461932ba4c073ac7a9ff11a04eb87829b8b2bd2588982a2b517cbbd69e6d0",
+      "phashes": [
+        "c966d9897374cc62",
+        "a5c6c3c5a3a5c751",
+        "fc10433fcd7a0715",
+        "aa0a5555eaadfa88",
+        "f80f00070ffff8e0"
+      ]
+    },
+    {
+      "source": "data72",
+      "role": "backbone_fit",
+      "size_wh": [
+        8192,
+        4867
+      ],
+      "gps_exif_present": false,
+      "sha256": "98eb3aa59b2296be141096fe32a740550f91d3970f18eafda085037756bde788",
+      "phashes": [
+        "ac8634f4b3734d45",
+        "a863421cbd2aeb57",
+        "8c9ce95176564e4b",
+        "aba05e5297ad7b08",
+        "97009eaddea4936c"
+      ]
+    },
+    {
+      "source": "data73",
+      "role": "backbone_select",
+      "size_wh": [
+        8192,
+        4867
+      ],
+      "gps_exif_present": false,
+      "sha256": "ccf8e78a602fe550db0eb75341fa171f9dcb3238ad10d64202b219c0cea3585e",
+      "phashes": [
+        "81e2e0ab25e327eb",
+        "8a8c1c4d99f3e596",
+        "cca334037e5ac85f",
+        "8a3f2fc8d9d81361",
+        "956f9dec905055aa"
+      ]
+    },
+    {
+      "source": "data74",
+      "role": "connection_fit",
+      "size_wh": [
+        8192,
+        4867
+      ],
+      "gps_exif_present": false,
+      "sha256": "071d9f6c1bd4250aa4570ed92274ec5ab56a94d70ad9b797d6152e536dcd80f0",
+      "phashes": [
+        "d74a36f5093203e7",
+        "bb726b5d8c6426c8",
+        "ee70f807237013eb",
+        "f7932d6c240f4879",
+        "94f83f0e2790acb6"
+      ]
+    },
+    {
+      "source": "data75",
+      "role": "backbone_fit",
+      "size_wh": [
+        8192,
+        4867
+      ],
+      "gps_exif_present": false,
+      "sha256": "b0a026faf18ccde005ce5b83dd696618d9954aab412206da3ced5afb21950f23",
+      "phashes": [
+        "e6c5a539b99a6a30",
+        "965a696549959ab5",
+        "c435e52c69c31be3",
+        "d7605c29934eb64d",
+        "8c6cd88d3acc7f30"
+      ]
+    },
+    {
+      "source": "data77",
+      "role": "backbone_fit",
+      "size_wh": [
+        8192,
+        4389
+      ],
+      "gps_exif_present": false,
+      "sha256": "fe5d841f09d82fe1f3e6ccdb2ce8b9da05aedf10c23c76551edaaf74c2b326b5",
+      "phashes": [
+        "84b7d23b5a1e82b9",
+        "93eb248ccf13d196",
+        "d4cd6ca5f6232323",
+        "a67ac578823dd26a",
+        "bf3250455df4958c"
+      ]
+    },
+    {
+      "source": "data78",
+      "role": "connection_calibration",
+      "size_wh": [
+        8192,
+        4448
+      ],
+      "gps_exif_present": false,
+      "sha256": "7028a5532f1c3b08000285c40e8e02854291adf07f7053c66bb21961a165828e",
+      "phashes": [
+        "c9a156580fb3bba4",
+        "86543d5d26cee2c3",
+        "bc5b6d8936e0e834",
+        "a96ab295c925b61b",
+        "fcbeae8f0102dcd0"
+      ]
+    },
+    {
+      "source": "data8",
+      "role": "backbone_fit",
+      "size_wh": [
+        8192,
+        4867
+      ],
+      "gps_exif_present": false,
+      "sha256": "75e69f3f873e9a50790ef0bcbabe80eeff0fb80bd12eceecf95806e13aa32871",
+      "phashes": [
+        "d2bf52a45932553a",
+        "ff7a405e60617235",
+        "c4cc61461976f1db",
+        "d02d9a45aa55cbb6",
+        "e4be71a1837f8c90"
+      ]
+    },
+    {
+      "source": "data81",
+      "role": "connection_fit",
+      "size_wh": [
+        8192,
+        4867
+      ],
+      "gps_exif_present": false,
+      "sha256": "e25097335940b588e2e42fedbba53ed8acf1a8b108ed05779f59b8cb6ab5177e",
+      "phashes": [
+        "c4ac9bde0c5539c5",
+        "a63aa8ca1b4a5b6e",
+        "bfe34b56943a18a4",
+        "9bad2293c85d655a",
+        "c8bcb959a7668386"
+      ]
+    },
+    {
+      "source": "data84",
+      "role": "connection_fit",
+      "size_wh": [
+        8192,
+        4867
+      ],
+      "gps_exif_present": false,
+      "sha256": "798c0ca6e89311ad272ce50523673c7e410fd7da7640a9cc168a425c4b07984a",
+      "phashes": [
+        "d11c626dd08bdea9",
+        "a541d1b6cd53a54b",
+        "c13a39e6d383783c",
+        "c1338f5e2f789861",
+        "b5d2d0a9d9c1ed28"
+      ]
+    },
+    {
+      "source": "data85",
+      "role": "backbone_fit",
+      "size_wh": [
+        8192,
+        4867
+      ],
+      "gps_exif_present": false,
+      "sha256": "72a3f9cd9698badde32914590600fb6787b5963d061a9003af5d7497ba62c880",
+      "phashes": [
+        "fcba149b310236be",
+        "e43b5b342217fce0",
+        "8bd6b10d9e92ab34",
+        "aaf16ac0053f478f",
+        "daa0936669326f9a"
+      ]
+    },
+    {
+      "source": "data86",
+      "role": "backbone_fit",
+      "size_wh": [
+        8192,
+        4867
+      ],
+      "gps_exif_present": false,
+      "sha256": "8524af128b58ceac2ceede402525f2d5676282d8e5ccac6aabe1c3ca224c10c0",
+      "phashes": [
+        "9379892942f47fc1",
+        "d70164e199c96cdb",
+        "e0b006de38497ede",
+        "9e5614c763b459b1",
+        "882764d5373bc2ec"
+      ]
+    },
+    {
+      "source": "data87",
+      "role": "backbone_fit",
+      "size_wh": [
+        8192,
+        4448
+      ],
+      "gps_exif_present": false,
+      "sha256": "83a0561b5a896e526a44914404e2728aa6d57630c8ecd608f583e56f34553b23",
+      "phashes": [
+        "d5b279d48bc2d990",
+        "8de782a916075776",
+        "d3d33dea9bc44888",
+        "9e233b83f9056c17",
+        "f99de4863f238688"
+      ]
+    },
+    {
+      "source": "data88",
+      "role": "backbone_fit",
+      "size_wh": [
+        8192,
+        4867
+      ],
+      "gps_exif_present": false,
+      "sha256": "7ccec3a6bb52b1942417ff7c4b8534926db44e18741bf5e870218f508d16f039",
+      "phashes": [
+        "b6b4173e596b18c8",
+        "ef376820ab5b4a8c",
+        "91d32761e7f63818",
+        "f2e18edaf8171708",
+        "afafd82ead580588"
+      ]
+    },
+    {
+      "source": "data89",
+      "role": "connection_calibration",
+      "size_wh": [
+        8192,
+        4867
+      ],
+      "gps_exif_present": false,
+      "sha256": "e5daca413f73a1aa2aabc409091b94643abb4711daf0fc93d78576099b6c3c1d",
+      "phashes": [
+        "952e6254deb561cc",
+        "f754fecc94848594",
+        "9719d8b5bbc14c62",
+        "b0b6b7267fe74001",
+        "dbd9e38b23b06514"
+      ]
+    },
+    {
+      "source": "data94",
+      "role": "backbone_fit",
+      "size_wh": [
+        8192,
+        4867
+      ],
+      "gps_exif_present": false,
+      "sha256": "b22bcc0c4dde0a930b31eed807f9004a46558280bddd44fe540f06a7243cde81",
+      "phashes": [
+        "912c6892f89de4d7",
+        "ae0c6f8d95634693",
+        "bd21e833c03fcc1b",
+        "c8b9e43c312cfde0",
+        "c8c83cf09f3ccc1e"
+      ]
+    },
+    {
+      "source": "data95",
+      "role": "connection_fit",
+      "size_wh": [
+        8192,
+        4867
+      ],
+      "gps_exif_present": false,
+      "sha256": "b510d8050ee988df9442982f9520a1b87e216b671d44facf531ee688e4aabfdc",
+      "phashes": [
+        "f395646a9a1ca9f0",
+        "df432e6c7b06a291",
+        "d22461b74ff12bd0",
+        "deb89ca59e37a021",
+        "eee2e2d9b0f0a854"
+      ]
+    },
+    {
+      "source": "data96",
+      "role": "connection_calibration",
+      "size_wh": [
+        8192,
+        4867
+      ],
+      "gps_exif_present": false,
+      "sha256": "5c03f751fc9cfee01062db59cdab4126181497ec95d0bf9c9bf01fd5990cdcfa",
+      "phashes": [
+        "91e6234e5b238ceb",
+        "855c1e89c7b8739c",
+        "98277fa96913909e",
+        "ada54a5a53e58d46",
+        "f67def2000c01cfb"
+      ]
+    },
+    {
+      "source": "data98",
+      "role": "backbone_fit",
+      "size_wh": [
+        8192,
+        4867
+      ],
+      "gps_exif_present": false,
+      "sha256": "1def20641cde206758e050c702a874ddcacf36b5da3dfbbedcbba14860e4edf2",
+      "phashes": [
+        "f68022f51dd0f81f",
+        "815ce3a389b1f574",
+        "ca9dd1e8db22b063",
+        "feff3e00c601383c",
+        "8e9672cada339d11"
+      ]
+    }
+  ],
+  "exact_duplicates": [],
+  "all_pairs": 4465,
+  "retrieved_pairs": 0,
+  "verified_pairs": 0,
+  "retrieved_unverified": 0,
+  "verification": [],
+  "suspected_overlaps": [],
+  "gps_exif_sources": 0,
+  "roles_sha256": "0ef69b314e2d41550cdd6dc38465ae9e331bf6e4e24df8ac152daab786e2ee05",
+  "wall_seconds": 31.64099999999962,
+  "plan_sha256_lf": "0639146cdafc8d6a6639ff4dbf88fc9cc2be41d2e7a7c6ef1244b9931ce94b35"
+}

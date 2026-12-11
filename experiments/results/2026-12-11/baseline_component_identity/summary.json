@@ -1,0 +1,23 @@
+{
+  "scope": "GT-dependent post-hoc explanation only; none of these features may enter deployment predictors",
+  "cohorts": {
+    "development14": {
+      "path_positive_candidates": 78,
+      "with_mixed_base_component": 5,
+      "new_wrong_reachability_candidates": 5,
+      "wrong_reach_with_preexisting_mixture": 5,
+      "wrong_reach_with_nonproxy_controls": 5,
+      "empty_control_sides": 3
+    },
+    "roleout11": {
+      "path_positive_candidates": 19,
+      "with_mixed_base_component": 0,
+      "new_wrong_reachability_candidates": 0,
+      "wrong_reach_with_preexisting_mixture": 0,
+      "wrong_reach_with_nonproxy_controls": 0,
+      "empty_control_sides": 0
+    }
+  },
+  "wall_seconds": 0.8899999999994179,
+  "plan_sha256_lf": "8b8acf9676b1130d74f96ed60dce3de8187f30e19c6d2180180ec0c880bb39b7"
+}

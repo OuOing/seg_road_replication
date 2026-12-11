@@ -1,5 +1,13 @@
 # 道路提取复现与连接可靠性研究
 
+已新增[外部冻结迁移与来源核对](experiments/2026-12-11_external_and_provenance_results.md)：三图1256查询上路径头部AP/Brier为0.6309/0.1543，保留第三图AP未改善和地理独立性限制。约239KB[轻量复算包](experiments/results/2026-12-11/lightweight_replay/manifest.json)可在有原GT时、不加载图像/权重，复算全部3546条单边功能结果。
+
+```powershell
+python code/replay_lightweight_functional.py --gt-root data/wildroad_train/graphs_json
+```
+
+脚本验证原GT与预测资产哈希，缺少GT会明确报错；轻量包不包括原影像或原GT。
+
 最新[补桥功能反事实](experiments/2026-12-11_functional_counterfactual_results.md)：3546条候选逐条检查，功能模型的十四图OOF收益未在十一图得到支持。路径支持与“恢复通达且未检出损害”的交集仅49/8条。七个见证在完整GT与裁剪GT上参考距离一致，最近端点匹配也未解释大部分反例。下一步查原图已有错误如何经补桥传播，暂不扩大神经训练。
 
 2026-12-11：[三种子25图复核已全部完成](experiments/2026-12-11_seed_replication_results.md)，原分数重放误差均为零。十四/十一图AP三种子均值0.5049/0.5451，但同K替换均使原图严重断裂。[角色外评价、构图反例与补桥覆盖](experiments/2026-12-11_roleout_and_repair_results.md)还确认：保留原邻接的14条补桥仍有损害；保持旧匹配增加边投影控制后，几何排序新增错达对由3增至81。路径代理改善不能解释为安全修复成功。最新[交接](experiments/2026-12-11_research_handoff.md)。

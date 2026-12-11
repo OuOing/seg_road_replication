@@ -1,0 +1,14 @@
+{
+  "source": "https://github.com/earth-insights/samroadplus/blob/44c6e7bcdabf1abb0bcf84c75194dc9a48731bf2/dataset.py",
+  "commit": "44c6e7bcdabf1abb0bcf84c75194dc9a48731bf2",
+  "partition_function_ast_sha256": "de0e855d00cff2b6562b250ac896628ebb48d6394c9b8e83f13b866128d79e60",
+  "sample_ids": [
+    2500,
+    2501,
+    2502
+  ],
+  "declared_partition": "validation",
+  "training_loader_merges_train_and_validation": true,
+  "folder_26_is_geographic_region": false,
+  "role_claim": "previously viewed development pilot, not independent final test"
+}

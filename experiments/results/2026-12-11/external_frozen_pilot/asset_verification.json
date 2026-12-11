@@ -1,0 +1,29 @@
+{
+  "records": [
+    {
+      "file": "data\\global_scale_pilot\\region_2500_graph_gt.pickle",
+      "verified": true
+    },
+    {
+      "file": "data\\global_scale_pilot\\region_2500_sat.png",
+      "verified": true
+    },
+    {
+      "file": "data\\global_scale_pilot\\region_2501_graph_gt.pickle",
+      "verified": true
+    },
+    {
+      "file": "data\\global_scale_pilot\\region_2501_sat.png",
+      "verified": true
+    },
+    {
+      "file": "data\\global_scale_pilot\\region_2502_graph_gt.pickle",
+      "verified": true
+    },
+    {
+      "file": "data\\global_scale_pilot\\region_2502_sat.png",
+      "verified": true
+    }
+  ],
+  "acquisition_sha256": "0b65c4cbcfb1d4ba399a3c5c52fccf5a8afd5e25ee213e4666d5ad167ae2a8cd"
+}

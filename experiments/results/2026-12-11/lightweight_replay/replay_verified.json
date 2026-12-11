@@ -1,0 +1,107 @@
+{
+  "scope": "All 3546 frozen marginal effects replayed from lightweight predicted graphs and original GT; no image/checkpoint/cuda/dense probability cache loaded",
+  "records": [
+    {
+      "source": "data110",
+      "candidate_replays": 79
+    },
+    {
+      "source": "data128",
+      "candidate_replays": 20
+    },
+    {
+      "source": "data132",
+      "candidate_replays": 1
+    },
+    {
+      "source": "data153",
+      "candidate_replays": 25
+    },
+    {
+      "source": "data30",
+      "candidate_replays": 7
+    },
+    {
+      "source": "data42",
+      "candidate_replays": 31
+    },
+    {
+      "source": "data43",
+      "candidate_replays": 477
+    },
+    {
+      "source": "data54",
+      "candidate_replays": 48
+    },
+    {
+      "source": "data57",
+      "candidate_replays": 1113
+    },
+    {
+      "source": "data63",
+      "candidate_replays": 31
+    },
+    {
+      "source": "data74",
+      "candidate_replays": 163
+    },
+    {
+      "source": "data81",
+      "candidate_replays": 19
+    },
+    {
+      "source": "data84",
+      "candidate_replays": 835
+    },
+    {
+      "source": "data95",
+      "candidate_replays": 65
+    },
+    {
+      "source": "data109",
+      "candidate_replays": 28
+    },
+    {
+      "source": "data115",
+      "candidate_replays": 65
+    },
+    {
+      "source": "data138",
+      "candidate_replays": 81
+    },
+    {
+      "source": "data149",
+      "candidate_replays": 34
+    },
+    {
+      "source": "data15",
+      "candidate_replays": 69
+    },
+    {
+      "source": "data21",
+      "candidate_replays": 59
+    },
+    {
+      "source": "data22",
+      "candidate_replays": 72
+    },
+    {
+      "source": "data23",
+      "candidate_replays": 78
+    },
+    {
+      "source": "data78",
+      "candidate_replays": 106
+    },
+    {
+      "source": "data89",
+      "candidate_replays": 24
+    },
+    {
+      "source": "data96",
+      "candidate_replays": 16
+    }
+  ],
+  "all_passed": true,
+  "wall_seconds": 1.0
+}
