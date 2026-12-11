@@ -1,0 +1,35 @@
+# 论文草稿与构建
+
+英文研究稿已形成完整的初稿结构：摘要、问题与相关工作、事件定义、受控协议、正负结果、限制、复现与结论。当前不是可直接投稿版本，作者、单位与目标刊会尚未填写。
+
+- [英文 PDF](../output/pdf/event_semantics_draft.pdf)：8 页，逐页目视检查记录见 [visual_review.json](../output/pdf/visual_review.json)。
+- [可编辑 LaTeX](event_semantics_draft.tex) 与 [结构化正文](event_semantics_article_source.json)：由同一构建脚本导出。
+- [中文研究稿](road_graph_reliability_draft.md)：更完整的研究过程与证据边界。
+- [首次写论文与下一步门槛](../notes/17_first_paper_evidence_and_submission.md)：推荐先读，区分当前实证贡献与未来方法创新。
+
+PDF 由 ReportLab 直接排版，**不是由该 LaTeX 文件编译所得**。本机 Tectonic 的离线资源包未缓存，LaTeX 编译未验证；不要把源码存在写成排版编译成功。
+
+## 修改与重建
+
+正文与表格的生成入口是 `code/build_english_manuscript.py`；直接修改生成的 JSON 或 TeX，下一次构建会被覆盖。表格从已冻结结果读取，部分叙述中的统计数值为人工核对后写入，不应据此宣称全部正文数值自动验证。
+
+```powershell
+python code/build_english_manuscript.py
+pdftoppm -r 110 -png output/pdf/event_semantics_draft.pdf tmp/pdfs/english-review/page
+```
+
+需要 `reportlab`、`pypdf`、`Pillow` 与 Poppler。本次使用应用附带的 Python PDF 环境，与训练环境分开。图 2 的生成入口是 `code/plot_manuscript_witnesses.py`，重建该图需要本地原 GT 与预测缓存；已生成图片随仓库提交，重建 PDF 本身不需要影像、权重或 GPU。
+
+正文重建后必须重新检查所有页面，并重新记录 PDF SHA256；旧的 `visual_review.json` 只有在哈希一致时才适用。不要在生成脚本中自动写入“人工检查通过”。
+
+冻结分数与三张表的独立复算：
+
+```powershell
+python code/audit_manuscript_evidence.py
+```
+
+当前 [证据审查](../experiments/results/2026-12-11/manuscript_evidence/audit.json)重算 52 组 AP/Brier、核对 48 个表格数值，最大误差为零；同时核对两组候选的观测/未知角色和 49/8 联合正例。该检查不覆盖正文中的每一句数字叙述，不能代替科学审稿。
+
+## 正文范围
+
+初稿主线为“分数所指事件、原图状态与匹配覆盖如何影响连接可靠性的判断”，不是新骨干或已成功的安全修复算法。保留了 F3 角色外失败、直接替换碎图、来源独立性不足和 OOD 下载失败。13 个 OOD 编号与模型已冻结，但仍是 0 张新增影像、0 个标签和 0 项 OOD 结果；不能写成已完成外部测试。

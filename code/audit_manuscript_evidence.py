@@ -1,0 +1,189 @@
+"""Replay manuscript tables from versioned scores; never refit or read new GT."""
+import csv
+import gzip
+import hashlib
+import json
+import time
+from pathlib import Path
+
+import numpy as np
+from sklearn.metrics import average_precision_score
+
+ROOT = Path(__file__).resolve().parents[1]
+RESULTS = ROOT / 'experiments/results'
+
+
+def main():
+    started = time.monotonic()
+    inputs = {}
+    comparisons = []
+
+    def read(relative):
+        if time.monotonic() - started > 120:
+            raise TimeoutError('Manuscript replay exceeded 120-second CPU budget')
+        path = ROOT / relative
+        inputs[relative] = hashlib.sha256(path.read_bytes()).hexdigest()
+        if path.name.endswith('.csv.gz'):
+            with gzip.open(path, 'rt', encoding='utf-8', newline='') as stream:
+                return list(csv.DictReader(stream))
+        return json.loads(path.read_text(encoding='utf-8'))
+
+    def measures(rows, label, score):
+        y = np.asarray([int(row[label]) for row in rows])
+        p = np.asarray([float(row[score]) for row in rows])
+        if not len(y) or not np.isin(y, [0, 1]).all():
+            raise ValueError('Nonempty binary labels required')
+        if not np.isfinite(p).all() or not ((p >= 0) & (p <= 1)).all():
+            raise ValueError('Scores must be finite probabilities')
+        if len(np.unique(y)) != 2:
+            raise ValueError('AP is undefined for the planned replay population')
+        return {'n': len(y), 'positive': int(y.sum()),
+                'ap': float(average_precision_score(y, p)),
+                'brier': float(np.mean((p - y) ** 2))}
+
+    def compare(actual, expected, name):
+        for key in ('n', 'positive'):
+            if actual[key] != expected[key]:
+                raise ValueError(f'{name}: {key} denominator differs')
+        error = {key: abs(actual[key] - expected[key]) for key in ('ap', 'brier')}
+        if max(error.values()) > 1e-10:
+            raise ValueError(f'{name}: metric mismatch {error}')
+        comparisons.append({'condition': name, 'replayed': actual, 'absolute_error': error})
+
+    article = read('manuscripts/event_semantics_article_source.json')
+    tables = [value['rows'] for kind, value in article['blocks'] if kind == 'table']
+    if len(tables) != 3:
+        raise ValueError('Expected the three frozen manuscript tables')
+    path_models = ['baseline', 'matched_platt', 'matched_geometry', 'native_path']
+    path_results = []
+    path_sources = []
+    for group, directory, expected_sources in (
+            ('development', 'alignment_comparison', 14),
+            ('roleout', 'alignment_roleout_comparison', 11)):
+        prefix = f'experiments/results/2026-12-08/{directory}'
+        rows = read(prefix + '/predictions.csv.gz')
+        summary = read(prefix + '/summary.json')
+        raw_sha = hashlib.sha256(gzip.decompress(
+            (ROOT / prefix / 'predictions.csv.gz').read_bytes())).hexdigest()
+        if raw_sha != summary['raw_predictions_sha256']:
+            raise ValueError('Original prediction-table hash changed')
+        sources = {row['source'] for row in rows}
+        if len(sources) != expected_sources:
+            raise ValueError('Source count differs from manuscript')
+        path_sources.append(sources)
+        result = {}
+        for score in path_models:
+            for radius, label in [('strict', 'label4'), ('relaxed', 'label8')]:
+                actual = measures(rows, label, score)
+                compare(actual, summary['models'][score][radius], f'{group}/{score}/{radius}')
+                if radius == 'strict':
+                    result[score] = actual
+        path_results.append(result)
+    if path_sources[0] & path_sources[1]:
+        raise ValueError('Development and role-out source IDs overlap')
+    for index, score in enumerate(path_models, 1):
+        expected = [f'{result[score][metric]:.4f}' for result in path_results
+                    for metric in ('ap', 'brier')]
+        if tables[0][index][1:] != expected:
+            raise ValueError(f'Table 1 display mismatch: {score}')
+
+    functional_results = []
+    conjunction = []
+    for group, directory, bridge_directory, expected_sources in (
+            ('development', 'functional_oof', 'single_bridge', 14),
+            ('roleout', 'functional_roleout', 'single_bridge_roleout', 11)):
+        prefix = f'experiments/results/2026-12-11/{directory}'
+        predictions = read(prefix + '/predictions_features.csv.gz')
+        summary = read(prefix + '/summary.json')
+        bridge_prefix = f'experiments/results/2026-12-11/{bridge_directory}'
+        candidates = read(bridge_prefix + '/candidates.csv.gz')
+        bridge_summary = read(bridge_prefix + '/summary.json')
+        key = lambda row: (row['source'], int(row['first']), int(row['last']))
+        lookup = {key(row): row for row in candidates}
+        if len(lookup) != len(candidates) or len(predictions) != len(candidates):
+            raise ValueError('Candidate/prediction identities do not agree')
+        if len({row['source'] for row in candidates}) != expected_sources:
+            raise ValueError('Functional source count changed')
+        seen = set()
+        for prediction in predictions:
+            identity = key(prediction)
+            if identity in seen:
+                raise ValueError('Duplicate functional prediction')
+            seen.add(identity)
+            row = lookup[identity]
+            if row['observable'] != prediction['observable']:
+                raise ValueError('Observed/unknown role changed')
+            if row['observable'] == 'True':
+                if int(row['beneficial_strict']) != int(prediction['label']):
+                    raise ValueError('Functional labels changed')
+            elif row['beneficial_strict'] or prediction['label']:
+                raise ValueError('An unobservable candidate was assigned a binary label')
+        observed = [row for row in predictions if row['observable'] == 'True']
+        result = {}
+        for score in ('baseline', 'matched_geometry', 'native_path', 'F1_path', 'F2_local', 'F3_graph'):
+            actual = measures(observed, 'label', score)
+            compare(actual, summary['results'][score]['pooled'], f'{group}/functional/{score}')
+            result[score] = actual
+        functional_results.append(result)
+        count = {'group': group, 'all': len(candidates), 'observed': len(observed),
+                 'unknown': len(candidates) - len(observed),
+                 'functional_positive': sum(int(row['beneficial_strict'])
+                                            for row in candidates if row['observable'] == 'True'),
+                 'path_positive': sum(int(row['label4']) for row in candidates)}
+        joint_by_source = {}
+        for source in sorted({row['source'] for row in candidates}):
+            joint_by_source[source] = sum(row['observable'] == 'True'
+                and row['beneficial_strict'] == '1' and row['label4'] == '1'
+                for row in candidates if row['source'] == source)
+        count['joint_positive'] = sum(joint_by_source.values())
+        count['joint_by_source'] = joint_by_source
+        count['joint_positive_sources'] = sum(value > 0 for value in joint_by_source.values())
+        for field, original in [('all', 'candidate_count'), ('observed', 'observable'),
+                                ('unknown', 'unobservable'), ('functional_positive', 'beneficial_strict')]:
+            if count[field] != bridge_summary[original]:
+                raise ValueError(f'Bridge summary mismatch: {group}/{field}')
+        conjunction.append(count)
+    display_models = ['matched_geometry', 'native_path', 'F1_path', 'F2_local', 'F3_graph']
+    for index, score in enumerate(display_models, 1):
+        expected = [f'{result[score][metric]:.4f}' for result in functional_results
+                    for metric in ('ap', 'brier')]
+        if tables[1][index][1:] != expected:
+            raise ValueError(f'Table 2 display mismatch: {score}')
+    if [record['joint_positive'] for record in conjunction] != [49, 8]:
+        raise ValueError('The stated 49/8 conjunction does not replay')
+
+    prefix = 'experiments/results/2026-12-11/external_frozen_pilot'
+    rows = read(prefix + '/candidates.csv.gz')
+    summary = read(prefix + '/summary.json')
+    for index, record in enumerate(summary['records'], 1):
+        subset = [row for row in rows if row['source'] == record['source']]
+        strict = {}
+        for score in ('score_max', 'matched_platt', 'matched_geometry', 'native_path'):
+            for radius, label in [('strict', 'label4'), ('relaxed', 'label8')]:
+                actual = measures(subset, label, score)
+                compare(actual, record['metrics'][score][radius],
+                        f'external/{record["source"]}/{score}/{radius}')
+                if radius == 'strict':
+                    strict[score] = actual
+        expected = [f'{strict[score][metric]:.4f}' for score, metric in
+                    [('score_max', 'ap'), ('matched_geometry', 'ap'),
+                     ('native_path', 'ap'), ('native_path', 'brier')]]
+        if tables[2][index] != [f'{record["source"]} ({len(subset)})', *expected]:
+            raise ValueError('Table 3 display mismatch')
+    if len(rows) != 1256 or sum(int(row['label4']) for row in rows) != 425:
+        raise ValueError('External pooled population does not replay')
+    report = {'scope': 'Frozen-score replay only; no fitting, images, weights, new GT or OOD access',
+              'all_passed': True, 'metric_pairs_replayed': len(comparisons),
+              'numeric_table_cells_verified': 48, 'maximum_absolute_metric_error':
+                  max(max(item['absolute_error'].values()) for item in comparisons),
+              'bridge_populations': conjunction, 'comparisons': comparisons,
+              'inputs_sha256': inputs, 'wall_seconds': time.monotonic() - started}
+    out = RESULTS / '2026-12-11/manuscript_evidence'
+    out.mkdir(parents=True, exist_ok=True)
+    (out / 'audit.json').write_text(json.dumps(report, indent=2) + '\n', encoding='utf-8')
+    print(json.dumps({key: report[key] for key in ('all_passed', 'metric_pairs_replayed',
+          'numeric_table_cells_verified', 'maximum_absolute_metric_error', 'wall_seconds')}))
+
+
+if __name__ == '__main__':
+    main()

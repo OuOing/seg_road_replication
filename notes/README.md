@@ -115,6 +115,8 @@ Seg-Road v1：已完成阶段性 baseline 收口
 
 ## 记录规则
 
+[17_first_paper_evidence_and_submission.md](17_first_paper_evidence_and_submission.md)汇总已完成证据、入门概念、近期相关工作的创新边界与投稿前门槛；先读这一篇再看英文初稿。
+
 最新连接可靠性实验与论文缺口见 [10_connection_reliability_and_publication.md](10_connection_reliability_and_publication.md)。其中补充了 2026 年路径推理工作、路线可达与指定修复路径真实性的区别，以及当前证据能够支持的结论。
 
 经验误连比例、源图相关性与正式风险保证的区别见 [11_empirical_risk_is_not_a_guarantee.md](11_empirical_risk_is_not_a_guarantee.md)。该笔记给出假设明确的计算示例，不为现有候选补作统计保证。

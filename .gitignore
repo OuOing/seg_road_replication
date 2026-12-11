@@ -4,6 +4,7 @@ __pycache__/
 .venv/
 data/
 runs/
+tmp/pdfs/
 
 # Local papers / reference material
 docs/*.pdf

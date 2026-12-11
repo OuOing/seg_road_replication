@@ -1,0 +1,754 @@
+{
+  "scope": "Frozen-score replay only; no fitting, images, weights, new GT or OOD access",
+  "all_passed": true,
+  "metric_pairs_replayed": 52,
+  "numeric_table_cells_verified": 48,
+  "maximum_absolute_metric_error": 0.0,
+  "bridge_populations": [
+    {
+      "group": "development",
+      "all": 2914,
+      "observed": 1589,
+      "unknown": 1325,
+      "functional_positive": 364,
+      "path_positive": 78,
+      "joint_positive": 49,
+      "joint_by_source": {
+        "data110": 7,
+        "data128": 1,
+        "data132": 1,
+        "data153": 2,
+        "data30": 2,
+        "data42": 2,
+        "data43": 19,
+        "data54": 1,
+        "data57": 7,
+        "data63": 1,
+        "data74": 1,
+        "data81": 1,
+        "data84": 2,
+        "data95": 2
+      },
+      "joint_positive_sources": 14
+    },
+    {
+      "group": "roleout",
+      "all": 632,
+      "observed": 532,
+      "unknown": 100,
+      "functional_positive": 29,
+      "path_positive": 19,
+      "joint_positive": 8,
+      "joint_by_source": {
+        "data109": 0,
+        "data115": 2,
+        "data138": 0,
+        "data149": 2,
+        "data15": 1,
+        "data21": 0,
+        "data22": 0,
+        "data23": 0,
+        "data78": 2,
+        "data89": 1,
+        "data96": 0
+      },
+      "joint_positive_sources": 5
+    }
+  ],
+  "comparisons": [
+    {
+      "condition": "development/baseline/strict",
+      "replayed": {
+        "n": 18392,
+        "positive": 4959,
+        "ap": 0.41524608061188867,
+        "brier": 0.2882670942818278
+      },
+      "absolute_error": {
+        "ap": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "condition": "development/baseline/relaxed",
+      "replayed": {
+        "n": 18392,
+        "positive": 9846,
+        "ap": 0.7039502367925728,
+        "brier": 0.3586077428629607
+      },
+      "absolute_error": {
+        "ap": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "condition": "development/matched_platt/strict",
+      "replayed": {
+        "n": 18392,
+        "positive": 4959,
+        "ap": 0.41524608061188867,
+        "brier": 0.184113857491554
+      },
+      "absolute_error": {
+        "ap": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "condition": "development/matched_platt/relaxed",
+      "replayed": {
+        "n": 18392,
+        "positive": 9846,
+        "ap": 0.7039502367925728,
+        "brier": 0.29422123022597985
+      },
+      "absolute_error": {
+        "ap": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "condition": "development/matched_geometry/strict",
+      "replayed": {
+        "n": 18392,
+        "positive": 4959,
+        "ap": 0.4225462629942043,
+        "brier": 0.17429636536131377
+      },
+      "absolute_error": {
+        "ap": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "condition": "development/matched_geometry/relaxed",
+      "replayed": {
+        "n": 18392,
+        "positive": 9846,
+        "ap": 0.8074945120170596,
+        "brier": 0.25532378374534603
+      },
+      "absolute_error": {
+        "ap": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "condition": "development/native_path/strict",
+      "replayed": {
+        "n": 18392,
+        "positive": 4959,
+        "ap": 0.49639298463525483,
+        "brier": 0.15762405688079562
+      },
+      "absolute_error": {
+        "ap": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "condition": "development/native_path/relaxed",
+      "replayed": {
+        "n": 18392,
+        "positive": 9846,
+        "ap": 0.7752931098978451,
+        "brier": 0.23249500189986697
+      },
+      "absolute_error": {
+        "ap": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "condition": "roleout/baseline/strict",
+      "replayed": {
+        "n": 11628,
+        "positive": 3934,
+        "ap": 0.47320922911246843,
+        "brier": 0.32332912232137695
+      },
+      "absolute_error": {
+        "ap": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "condition": "roleout/baseline/relaxed",
+      "replayed": {
+        "n": 11628,
+        "positive": 7770,
+        "ap": 0.8061984263578781,
+        "brier": 0.4049323897686702
+      },
+      "absolute_error": {
+        "ap": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "condition": "roleout/matched_platt/strict",
+      "replayed": {
+        "n": 11628,
+        "positive": 3934,
+        "ap": 0.47320922911246843,
+        "brier": 0.21352724020488914
+      },
+      "absolute_error": {
+        "ap": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "condition": "roleout/matched_platt/relaxed",
+      "replayed": {
+        "n": 11628,
+        "positive": 7770,
+        "ap": 0.8061984263578781,
+        "brier": 0.3506072496042151
+      },
+      "absolute_error": {
+        "ap": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "condition": "roleout/matched_geometry/strict",
+      "replayed": {
+        "n": 11628,
+        "positive": 3934,
+        "ap": 0.4843024211615964,
+        "brier": 0.20018471618060374
+      },
+      "absolute_error": {
+        "ap": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "condition": "roleout/matched_geometry/relaxed",
+      "replayed": {
+        "n": 11628,
+        "positive": 7770,
+        "ap": 0.8825001098256928,
+        "brier": 0.3093699580566816
+      },
+      "absolute_error": {
+        "ap": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "condition": "roleout/native_path/strict",
+      "replayed": {
+        "n": 11628,
+        "positive": 3934,
+        "ap": 0.5444169013837507,
+        "brier": 0.18164804269955923
+      },
+      "absolute_error": {
+        "ap": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "condition": "roleout/native_path/relaxed",
+      "replayed": {
+        "n": 11628,
+        "positive": 7770,
+        "ap": 0.8854767883507588,
+        "brier": 0.2502413888149039
+      },
+      "absolute_error": {
+        "ap": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "condition": "development/functional/baseline",
+      "replayed": {
+        "n": 1589,
+        "positive": 364,
+        "ap": 0.3936404763060696,
+        "brier": 0.20984217338887381
+      },
+      "absolute_error": {
+        "ap": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "condition": "development/functional/matched_geometry",
+      "replayed": {
+        "n": 1589,
+        "positive": 364,
+        "ap": 0.4691206431712463,
+        "brier": 0.15476028150497548
+      },
+      "absolute_error": {
+        "ap": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "condition": "development/functional/native_path",
+      "replayed": {
+        "n": 1589,
+        "positive": 364,
+        "ap": 0.4462540969912156,
+        "brier": 0.20606688095001327
+      },
+      "absolute_error": {
+        "ap": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "condition": "development/functional/F1_path",
+      "replayed": {
+        "n": 1589,
+        "positive": 364,
+        "ap": 0.32014134371630754,
+        "brier": 0.18853586023706612
+      },
+      "absolute_error": {
+        "ap": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "condition": "development/functional/F2_local",
+      "replayed": {
+        "n": 1589,
+        "positive": 364,
+        "ap": 0.3649468057500376,
+        "brier": 0.1721452781690087
+      },
+      "absolute_error": {
+        "ap": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "condition": "development/functional/F3_graph",
+      "replayed": {
+        "n": 1589,
+        "positive": 364,
+        "ap": 0.5347537571634466,
+        "brier": 0.14202924711660872
+      },
+      "absolute_error": {
+        "ap": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "condition": "roleout/functional/baseline",
+      "replayed": {
+        "n": 532,
+        "positive": 29,
+        "ap": 0.2848321279936238,
+        "brier": 0.04600191090506367
+      },
+      "absolute_error": {
+        "ap": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "condition": "roleout/functional/matched_geometry",
+      "replayed": {
+        "n": 532,
+        "positive": 29,
+        "ap": 0.5444129009906498,
+        "brier": 0.04434770290488876
+      },
+      "absolute_error": {
+        "ap": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "condition": "roleout/functional/native_path",
+      "replayed": {
+        "n": 532,
+        "positive": 29,
+        "ap": 0.5036654839193627,
+        "brier": 0.03764569311600558
+      },
+      "absolute_error": {
+        "ap": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "condition": "roleout/functional/F1_path",
+      "replayed": {
+        "n": 532,
+        "positive": 29,
+        "ap": 0.5036654839193627,
+        "brier": 0.07627322296682541
+      },
+      "absolute_error": {
+        "ap": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "condition": "roleout/functional/F2_local",
+      "replayed": {
+        "n": 532,
+        "positive": 29,
+        "ap": 0.4910739169089127,
+        "brier": 0.054137927543180864
+      },
+      "absolute_error": {
+        "ap": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "condition": "roleout/functional/F3_graph",
+      "replayed": {
+        "n": 532,
+        "positive": 29,
+        "ap": 0.36448551599252854,
+        "brier": 0.05770554416618642
+      },
+      "absolute_error": {
+        "ap": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "condition": "external/2500/score_max/strict",
+      "replayed": {
+        "n": 263,
+        "positive": 111,
+        "ap": 0.48415414021348946,
+        "brier": 0.43147314041720886
+      },
+      "absolute_error": {
+        "ap": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "condition": "external/2500/score_max/relaxed",
+      "replayed": {
+        "n": 263,
+        "positive": 258,
+        "ap": 0.9838497702949718,
+        "brier": 0.5401654957562693
+      },
+      "absolute_error": {
+        "ap": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "condition": "external/2500/matched_platt/strict",
+      "replayed": {
+        "n": 263,
+        "positive": 111,
+        "ap": 0.48415414021348946,
+        "brier": 0.26245338597772466
+      },
+      "absolute_error": {
+        "ap": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "condition": "external/2500/matched_platt/relaxed",
+      "replayed": {
+        "n": 263,
+        "positive": 258,
+        "ap": 0.9838497702949718,
+        "brier": 0.49398409072931093
+      },
+      "absolute_error": {
+        "ap": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "condition": "external/2500/matched_geometry/strict",
+      "replayed": {
+        "n": 263,
+        "positive": 111,
+        "ap": 0.43539167373696525,
+        "brier": 0.26358875732211234
+      },
+      "absolute_error": {
+        "ap": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "condition": "external/2500/matched_geometry/relaxed",
+      "replayed": {
+        "n": 263,
+        "positive": 258,
+        "ap": 0.9890896078803115,
+        "brier": 0.4324702331697359
+      },
+      "absolute_error": {
+        "ap": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "condition": "external/2500/native_path/strict",
+      "replayed": {
+        "n": 263,
+        "positive": 111,
+        "ap": 0.6577420701588123,
+        "brier": 0.20019208788623566
+      },
+      "absolute_error": {
+        "ap": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "condition": "external/2500/native_path/relaxed",
+      "replayed": {
+        "n": 263,
+        "positive": 258,
+        "ap": 0.9825082307877961,
+        "brier": 0.3401452257042938
+      },
+      "absolute_error": {
+        "ap": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "condition": "external/2501/score_max/strict",
+      "replayed": {
+        "n": 962,
+        "positive": 305,
+        "ap": 0.5072992888482435,
+        "brier": 0.2639372571540341
+      },
+      "absolute_error": {
+        "ap": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "condition": "external/2501/score_max/relaxed",
+      "replayed": {
+        "n": 962,
+        "positive": 495,
+        "ap": 0.7643125247217553,
+        "brier": 0.3064851749221898
+      },
+      "absolute_error": {
+        "ap": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "condition": "external/2501/matched_platt/strict",
+      "replayed": {
+        "n": 962,
+        "positive": 305,
+        "ap": 0.5072992888482435,
+        "brier": 0.19694372162287882
+      },
+      "absolute_error": {
+        "ap": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "condition": "external/2501/matched_platt/relaxed",
+      "replayed": {
+        "n": 962,
+        "positive": 495,
+        "ap": 0.7643125247217553,
+        "brier": 0.27595636756302877
+      },
+      "absolute_error": {
+        "ap": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "condition": "external/2501/matched_geometry/strict",
+      "replayed": {
+        "n": 962,
+        "positive": 305,
+        "ap": 0.5597018943312042,
+        "brier": 0.17876570761261742
+      },
+      "absolute_error": {
+        "ap": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "condition": "external/2501/matched_geometry/relaxed",
+      "replayed": {
+        "n": 962,
+        "positive": 495,
+        "ap": 0.8470190983085597,
+        "brier": 0.24627442017000778
+      },
+      "absolute_error": {
+        "ap": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "condition": "external/2501/native_path/strict",
+      "replayed": {
+        "n": 962,
+        "positive": 305,
+        "ap": 0.645360112718407,
+        "brier": 0.1389905096998911
+      },
+      "absolute_error": {
+        "ap": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "condition": "external/2501/native_path/relaxed",
+      "replayed": {
+        "n": 962,
+        "positive": 495,
+        "ap": 0.9241854686234582,
+        "brier": 0.17651937850755045
+      },
+      "absolute_error": {
+        "ap": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "condition": "external/2502/score_max/strict",
+      "replayed": {
+        "n": 31,
+        "positive": 9,
+        "ap": 0.43475783475783475,
+        "brier": 0.48263715272618046
+      },
+      "absolute_error": {
+        "ap": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "condition": "external/2502/score_max/relaxed",
+      "replayed": {
+        "n": 31,
+        "positive": 17,
+        "ap": 0.630519446154121,
+        "brier": 0.41839196730005956
+      },
+      "absolute_error": {
+        "ap": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "condition": "external/2502/matched_platt/strict",
+      "replayed": {
+        "n": 31,
+        "positive": 9,
+        "ap": 0.43475783475783475,
+        "brier": 0.2109679812417282
+      },
+      "absolute_error": {
+        "ap": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "condition": "external/2502/matched_platt/relaxed",
+      "replayed": {
+        "n": 31,
+        "positive": 17,
+        "ap": 0.630519446154121,
+        "brier": 0.28829092796515354
+      },
+      "absolute_error": {
+        "ap": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "condition": "external/2502/matched_geometry/strict",
+      "replayed": {
+        "n": 31,
+        "positive": 9,
+        "ap": 0.3482527024632288,
+        "brier": 0.2175846491209425
+      },
+      "absolute_error": {
+        "ap": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "condition": "external/2502/matched_geometry/relaxed",
+      "replayed": {
+        "n": 31,
+        "positive": 17,
+        "ap": 0.6682849838499992,
+        "brier": 0.28935703316598516
+      },
+      "absolute_error": {
+        "ap": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "condition": "external/2502/native_path/strict",
+      "replayed": {
+        "n": 31,
+        "positive": 9,
+        "ap": 0.42820562153895486,
+        "brier": 0.24003877975113116
+      },
+      "absolute_error": {
+        "ap": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "condition": "external/2502/native_path/relaxed",
+      "replayed": {
+        "n": 31,
+        "positive": 17,
+        "ap": 0.5717047991096434,
+        "brier": 0.24263929387080238
+      },
+      "absolute_error": {
+        "ap": 0.0,
+        "brier": 0.0
+      }
+    }
+  ],
+  "inputs_sha256": {
+    "manuscripts/event_semantics_article_source.json": "21678f2d79e21a27606d86ef710e37f1640dcad4c571908f79585ee509f07a29",
+    "experiments/results/2026-12-08/alignment_comparison/predictions.csv.gz": "f7cf832414e8605427d8419ec6fb816cc87aa4d29e972f6f46bc4ee7f3073665",
+    "experiments/results/2026-12-08/alignment_comparison/summary.json": "41b4cb29f839240a26abc80ce5269613be87fbc1f4af2c9432736d406dab8b83",
+    "experiments/results/2026-12-08/alignment_roleout_comparison/predictions.csv.gz": "42d07fe7ec1e7ea68c44ee89dc4d7ecfa71fee7d1c85b3de781f8ed961d1f2c6",
+    "experiments/results/2026-12-08/alignment_roleout_comparison/summary.json": "063460e8fe2a7f2782d49ca6690142ba9f087e049119aea3f92329bb42f22c52",
+    "experiments/results/2026-12-11/functional_oof/predictions_features.csv.gz": "320d43b198100f704ef7ed629e985f590fbcc0b8b991954d905d83a7e148016d",
+    "experiments/results/2026-12-11/functional_oof/summary.json": "aba2ccb0d104dc0a38c663f6f94faeab2af5025637ffd284a4695197434fc010",
+    "experiments/results/2026-12-11/single_bridge/candidates.csv.gz": "736269caa4e9445d75e8c1320651b04a0662e2964ebd6c93e036a1ba099c0f81",
+    "experiments/results/2026-12-11/single_bridge/summary.json": "74cd5f4417113a1d4438e951fb0330d894bbefeac1503d6e84ba355d0b17af82",
+    "experiments/results/2026-12-11/functional_roleout/predictions_features.csv.gz": "8e8df735dfff45a31e03b11285477d06eb673c2984d3b37ba97cc268c35df5a9",
+    "experiments/results/2026-12-11/functional_roleout/summary.json": "afce7ac849ae27931729f90e95c3b6120432c89abce903fb6c0df5cca274b956",
+    "experiments/results/2026-12-11/single_bridge_roleout/candidates.csv.gz": "d2f2c0f05d8e9f3eed0b1bfde990c5a3bffb624da0cccbb4d68ae13c70549f7c",
+    "experiments/results/2026-12-11/single_bridge_roleout/summary.json": "844b3b0b14f49fe55c4972dfe98261f3a9456d06f40ccbbf9455e40c3079e1ad",
+    "experiments/results/2026-12-11/external_frozen_pilot/candidates.csv.gz": "d8b224c004ed02ce67009ebb00d54900ea5ee0f8d450a343dbc4b89a7036a0a4",
+    "experiments/results/2026-12-11/external_frozen_pilot/summary.json": "d3ec09047f085ef4cb0413ffcf75b52b4cb756aac281e4d5b406fb95d896626f"
+  },
+  "wall_seconds": 0.25
+}

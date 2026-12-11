@@ -1,5 +1,7 @@
 # 道路提取复现与连接可靠性研究
 
+2026-12-11 已完成 [8 页英文研究初稿](output/pdf/event_semantics_draft.pdf)、[可编辑 LaTeX](manuscripts/event_semantics_draft.tex) 与 [首次论文路线](notes/17_first_paper_evidence_and_submission.md)。三表两图及全部 8 页已检查；[构建说明](manuscripts/README.md)明确 PDF 由 ReportLab 生成、LaTeX 编译尚未验证。当前贡献是事件语义与图编辑后果的受控实证研究，不宣称已实现安全修复或新骨干。官方 OOD 13 图只冻结了协议，下载失败，0 项新 OOD 结果；暂不反复下载或追加无目的训练。
+
 已新增[外部冻结迁移与来源核对](experiments/2026-12-11_external_and_provenance_results.md)：三图1256查询上路径头部AP/Brier为0.6309/0.1543，保留第三图AP未改善和地理独立性限制。约239KB[轻量复算包](experiments/results/2026-12-11/lightweight_replay/manifest.json)可在有原GT时、不加载图像/权重，复算全部3546条单边功能结果。
 
 ```powershell
