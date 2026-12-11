@@ -1,0 +1,180 @@
+{
+  "revision": "b5636d6b44968ac811827713e56ce5ca0aafdb43",
+  "selection_rule": "13 equidistant ranks round(i*129/12), sorted original image ID",
+  "sample_ids": [
+    0,
+    11,
+    22,
+    32,
+    43,
+    54,
+    64,
+    75,
+    86,
+    97,
+    108,
+    118,
+    129
+  ],
+  "samples": [
+    {
+      "image": {
+        "path": "out_of_domain/1/region_0_sat.png",
+        "size": 9309619,
+        "sha256": "53010ddf11f2313f27ae34d2ef1350174c4dcf7ca259943bebed78b1e3cad180"
+      },
+      "graph": {
+        "path": "out_of_domain/1/region_0_graph_gt.pickle",
+        "size": 286086,
+        "sha256": "4c8ca21d9a53610d23bcb2447afeef78609a19c2043f851d0d48c515ed369634"
+      }
+    },
+    {
+      "image": {
+        "path": "out_of_domain/1/region_11_sat.png",
+        "size": 6338043,
+        "sha256": "900ae2179fcc7bb1cee59fd173740fa2e03b8ed0624b4d4321ed67d90b724f65"
+      },
+      "graph": {
+        "path": "out_of_domain/1/region_11_graph_gt.pickle",
+        "size": 77309,
+        "sha256": "b093a369fe9c32ce87dbcc86a2ce9e4ac1f16580c1adf2552b7d95049ea4f35a"
+      }
+    },
+    {
+      "image": {
+        "path": "out_of_domain/1/region_22_sat.png",
+        "size": 7637793,
+        "sha256": "67db83c54e972f8a3acae3fc4850a07bd2f9f862a509076e8fa840dc9aeb2105"
+      },
+      "graph": {
+        "path": "out_of_domain/1/region_22_graph_gt.pickle",
+        "size": 122544,
+        "sha256": "82c5e51a626b8f8a1ee5826a9e0c5dd6b44a8a22edae03fbfd9cfbbea4fcd67f"
+      }
+    },
+    {
+      "image": {
+        "path": "out_of_domain/1/region_32_sat.png",
+        "size": 6732300,
+        "sha256": "82c8dc6a3925bf831fc6c4fac7b3f3da5e352e6af84b281b1a781da10f4d9f6a"
+      },
+      "graph": {
+        "path": "out_of_domain/1/region_32_graph_gt.pickle",
+        "size": 93511,
+        "sha256": "cb488e4d6a393cdf9b9d3161d33f495137dfd82851dfb427b3030a983abc18dc"
+      }
+    },
+    {
+      "image": {
+        "path": "out_of_domain/1/region_43_sat.png",
+        "size": 8848616,
+        "sha256": "add271ccf5c3edd5e7293f28f6e6af4896a7a6f737d45abd4212226ddd362e1f"
+      },
+      "graph": {
+        "path": "out_of_domain/1/region_43_graph_gt.pickle",
+        "size": 238348,
+        "sha256": "b3b6061e98c5e11a3a538cb9d2188eb6bd94be48ff2af729966ac5724dca7133"
+      }
+    },
+    {
+      "image": {
+        "path": "out_of_domain/1/region_54_sat.png",
+        "size": 7847564,
+        "sha256": "587b83263c0bbd321f0be3c09720613e15862292675ec93c0ac50d17f7e821c2"
+      },
+      "graph": {
+        "path": "out_of_domain/1/region_54_graph_gt.pickle",
+        "size": 195101,
+        "sha256": "870370ad35ce419fbbf8453caa34073758dc8b4d641d54af0275ed9c48ce5c6c"
+      }
+    },
+    {
+      "image": {
+        "path": "out_of_domain/1/region_64_sat.png",
+        "size": 8733376,
+        "sha256": "bd4459bdd9ec3d221f3117600da7cfddb3961e2aaed1c76e8fa76c92853f5cc2"
+      },
+      "graph": {
+        "path": "out_of_domain/1/region_64_graph_gt.pickle",
+        "size": 183512,
+        "sha256": "19fdbf4d0acae7e543f2ccefda2e629bcc57855455fba7527ffa3f1c7d07403a"
+      }
+    },
+    {
+      "image": {
+        "path": "out_of_domain/1/region_75_sat.png",
+        "size": 8289008,
+        "sha256": "d99346a6ca486de4eff402f012d54f5d462cc155cf083c7fe6bbc47fc1788d16"
+      },
+      "graph": {
+        "path": "out_of_domain/1/region_75_graph_gt.pickle",
+        "size": 117636,
+        "sha256": "231c8780740a909730dea054c7bfe9e41bff2ed9a60f2cb33101355d361654eb"
+      }
+    },
+    {
+      "image": {
+        "path": "out_of_domain/1/region_86_sat.png",
+        "size": 8839104,
+        "sha256": "7db6b06ef3ca0e4919c5c208398be886c5a82a49db053e171a7e9746236db667"
+      },
+      "graph": {
+        "path": "out_of_domain/1/region_86_graph_gt.pickle",
+        "size": 167883,
+        "sha256": "c996242a3b1c46f90d49c73a447f177eb2ed3cf56e52c346b26985fcfbcab7b9"
+      }
+    },
+    {
+      "image": {
+        "path": "out_of_domain/1/region_97_sat.png",
+        "size": 8484638,
+        "sha256": "6858d361b820e3ae4db6e297fdc8dc22505077a4940f7402daaec8c46d1fd862"
+      },
+      "graph": {
+        "path": "out_of_domain/1/region_97_graph_gt.pickle",
+        "size": 160698,
+        "sha256": "bd1d06f7a4bff99b0f35a82ef06333d8d488edcb3de288cf1cfb947a79cd019a"
+      }
+    },
+    {
+      "image": {
+        "path": "out_of_domain/2/region_108_sat.png",
+        "size": 8444556,
+        "sha256": "5bdd7124d45faae2f9982832f2ab52e88f9f6335503d6630d9779f899be22677"
+      },
+      "graph": {
+        "path": "out_of_domain/2/region_108_graph_gt.pickle",
+        "size": 181255,
+        "sha256": "cb7e7d42465e2013b7a5ab51d30b3b687d62e5ed77aeb46359a0165188c6323c"
+      }
+    },
+    {
+      "image": {
+        "path": "out_of_domain/2/region_118_sat.png",
+        "size": 8136476,
+        "sha256": "a43d53c23187cb627e3445cac17fcb8322fe804de0f53e22aa43fb806d404b4f"
+      },
+      "graph": {
+        "path": "out_of_domain/2/region_118_graph_gt.pickle",
+        "size": 136093,
+        "sha256": "eefa680bd8c4f4a22bf749a0f617ea3e06833f0c1523083160f87945be8da768"
+      }
+    },
+    {
+      "image": {
+        "path": "out_of_domain/2/region_129_sat.png",
+        "size": 8285560,
+        "sha256": "6196fcccd4ae650dacaaaa220a099074ae1b2fbd81061d7a571b79bd239f414e"
+      },
+      "graph": {
+        "path": "out_of_domain/2/region_129_graph_gt.pickle",
+        "size": 255886,
+        "sha256": "3626d92d00309f932aadaeef024894e4295cd9e18081a995835959add11db523"
+      }
+    }
+  ],
+  "base_checkpoint_sha256": "4967d7b7a05463f0bbe4273af2c3403258c882aa31be21d9ff78385dfc6f61b9",
+  "selected_head_sha256": "be9c168064aa984dc793e0831a123975c2cacefc8fa2250a5f03cea7161b8500",
+  "plan_sha256_lf": "6ad85ba10dc2a3b7c5ed66b32cb8996dbecd402e73ee6d509177385d04886293"
+}

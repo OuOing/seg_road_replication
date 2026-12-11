@@ -1,0 +1,12 @@
+{
+  "status": "acquisition_stopped_before_prediction",
+  "phase": "images",
+  "reason": "Response-open stalls produced no body/cache files; external process watchdog stopped this attempt after allocated acquisition window. Request read timeouts alone did not cap response-open/worker shutdown.",
+  "verified_images": 0,
+  "gt_downloaded": 0,
+  "prediction_sources": 0,
+  "local_files_at_stop": [],
+  "stopped_local": "2026-12-11T13:41:37.479400+08:00",
+  "hard_deadline_guard_added_for_future": true,
+  "automatic_retry": false
+}
