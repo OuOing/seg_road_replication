@@ -1,8 +1,10 @@
 # 道路提取复现与连接可靠性研究
 
+最新[定义与指标诊断](experiments/2026-12-11_definition_and_metric_results.md)已纳入英文稿：364个旧有限可达恢复正例中90个没有截断距离收益；要求路径支持及正距离收益的交集为48/8。TOPO旧自比损失已定位为起始边反向采样的相位敏感性，原门槛与官方分数保留。英文稿更新为9页、四表两图；52组分数与63个表格数值复算一致。截止计时器新增写记录失败仍退出的保护，工作区隔离临时目录下完整184项测试通过。
+
 最新[联合监督可行性](experiments/2026-12-11_joint_supervision_results.md)：已核对61来源469图块，随后在固定3个训练来源完成全图先导。178条候选中120条功能可观测，联合正例9条，未达到预写的≥10扩张门槛；15次实际Dijkstra独立核对通过。保留停止规则，不换样本调容差追求通过。该批是训练来源诊断，不是独立测试或新模型成果。
 
-2026-12-11 已完成 [8 页英文研究初稿](output/pdf/event_semantics_draft.pdf)、[可编辑 LaTeX](manuscripts/event_semantics_draft.tex) 与 [首次论文路线](notes/17_first_paper_evidence_and_submission.md)。三表两图及全部 8 页已检查；[构建说明](manuscripts/README.md)明确 PDF 由 ReportLab 生成、LaTeX 编译尚未验证。当前贡献是事件语义与图编辑后果的受控实证研究，不宣称已实现安全修复或新骨干。官方 OOD 13 图只冻结了协议，下载失败，0 项新 OOD 结果；暂不反复下载或追加无目的训练。
+2026-12-11 已完成 [9 页英文研究初稿](output/pdf/event_semantics_draft.pdf)、[可编辑 LaTeX](manuscripts/event_semantics_draft.tex) 与 [首次论文路线](notes/17_first_paper_evidence_and_submission.md)。四表两图及全部 9 页已检查；[构建说明](manuscripts/README.md)明确 PDF 由 ReportLab 生成、LaTeX 编译尚未验证。当前贡献是事件语义与图编辑后果的受控实证研究，不宣称已实现安全修复或新骨干。官方 OOD 13 图只冻结了协议，下载失败，0 项新 OOD 结果；暂不反复下载或追加无目的训练。
 
 已新增[外部冻结迁移与来源核对](experiments/2026-12-11_external_and_provenance_results.md)：三图1256查询上路径头部AP/Brier为0.6309/0.1543，保留第三图AP未改善和地理独立性限制。约239KB[轻量复算包](experiments/results/2026-12-11/lightweight_replay/manifest.json)可在有原GT时、不加载图像/权重，复算全部3546条单边功能结果。
 

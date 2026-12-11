@@ -1,9 +1,11 @@
 {
   "pdf_sha256_verified": true,
-  "pages": 8,
+  "pdf_sha256": "d08bbb9aaecd15c2e8289b0a2f1e5ff39dae338b443393f7d84776ea93d1cd8d",
+  "pages": 9,
   "all_numeric_table_cells_found_in_pdf": true,
   "reference_and_citation_pairs": 9,
   "figure_assets_exist": true,
   "visual_review_hash_matches": true,
-  "latex_compiled": false
+  "latex_compiled": false,
+  "raw_score_replay": "52 AP/Brier pairs and 63 table values verified separately in manuscript_evidence/audit.json"
 }

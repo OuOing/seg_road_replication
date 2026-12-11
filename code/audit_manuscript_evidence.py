@@ -52,8 +52,8 @@ def main():
 
     article = read('manuscripts/event_semantics_article_source.json')
     tables = [value['rows'] for kind, value in article['blocks'] if kind == 'table']
-    if len(tables) != 3:
-        raise ValueError('Expected the three frozen manuscript tables')
+    if len(tables) != 4:
+        raise ValueError('Expected the four frozen manuscript tables')
     path_models = ['baseline', 'matched_platt', 'matched_geometry', 'native_path']
     path_results = []
     path_sources = []
@@ -172,9 +172,20 @@ def main():
             raise ValueError('Table 3 display mismatch')
     if len(rows) != 1256 or sum(int(row['label4']) for row in rows) != 425:
         raise ValueError('External pooled population does not replay')
+    for index, (directory, label) in enumerate([
+            ('single_bridge', 'beneficial_strict'), ('single_bridge_roleout', 'beneficial_strict'),
+            ('joint_native_pilot', 'functional')], 1):
+        rows = read(f'experiments/results/2026-12-11/{directory}/candidates.csv.gz')
+        observed = [row for row in rows if row['observable'] == 'True']
+        finite = [row for row in observed if row[label] == '1']
+        gain = [row for row in finite if float(row['positive_pair_error_reduction_sum']) > 1e-12]
+        values = [len(observed), len(finite), len(gain),
+                  sum(row['label4'] == '1' for row in finite), sum(row['label4'] == '1' for row in gain)]
+        if tables[3][index][1:] != [str(value) for value in values]:
+            raise ValueError(f'Table 4 event counts do not replay: {directory}')
     report = {'scope': 'Frozen-score replay only; no fitting, images, weights, new GT or OOD access',
               'all_passed': True, 'metric_pairs_replayed': len(comparisons),
-              'numeric_table_cells_verified': 48, 'maximum_absolute_metric_error':
+              'numeric_table_cells_verified': 63, 'maximum_absolute_metric_error':
                   max(max(item['absolute_error'].values()) for item in comparisons),
               'bridge_populations': conjunction, 'comparisons': comparisons,
               'inputs_sha256': inputs, 'wall_seconds': time.monotonic() - started}

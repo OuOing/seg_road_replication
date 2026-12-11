@@ -1,0 +1,29 @@
+{
+  "date_local": "2026-12-11",
+  "timezone": "Asia/Shanghai",
+  "command": ".venv/Scripts/python.exe -m unittest discover -s code -p test_*.py",
+  "tests_run": 184,
+  "result": "OK",
+  "errors": 0,
+  "failures": 0,
+  "wall_seconds_reported_by_unittest": 14.604,
+  "environment": {
+    "TEMP": "workspace/runs/test_tmp",
+    "TMP": "workspace/runs/test_tmp",
+    "MPLCONFIGDIR": "workspace/runs/matplotlib-cache",
+    "scope": "Process-local environment only; no global settings changed"
+  },
+  "initial_default_sandbox_temp_run": {
+    "tests_run": 183,
+    "errors": 4,
+    "atomic_rename_WinError650_cases": 3,
+    "blocked_download_worker_deadline_timeout_cases": 1,
+    "retained_interpretation": "The virtual sandbox Temp directory rejected atomic replacements; independent fault injection also confirmed that a failure-record rename exception could skip the old deadline exit"
+  },
+  "changes_before_passing_run": [
+    "Deadline process exit moved into finally; failure-record exceptions cannot skip exit(124)",
+    "Added real blocked-worker subprocess test with a simulated failure-record rename exception",
+    "Used an isolated writable workspace temporary directory; retained atomic checkpoint/archive replacements"
+  ],
+  "scientific_scope": "These tests do not establish geographic independence, successful repair, or an OOD result"
+}

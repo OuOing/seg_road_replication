@@ -16,5 +16,12 @@ class SingleBridgeTest(unittest.TestCase):
         r=cross_bridge_effect([[10.]],[[30.]])
         self.assertEqual(r['maximum_shortening_loss'],0.);self.assertEqual(r['positive_pair_error_reduction_sum'],0.)
 
+    def test_finite_recovery_is_distinct_from_route_error_improvement(self):
+        for distance,improvement in ((199.,.01),(200.,0.),(201.,0.)):
+            with self.subTest(after_m=distance):
+                r=cross_bridge_effect([[100.]],[[distance]])
+                self.assertEqual(r['recovered_positive_pairs'],1)
+                self.assertAlmostEqual(r['positive_pair_error_reduction_sum'],improvement)
+
 
 if __name__=='__main__':unittest.main()

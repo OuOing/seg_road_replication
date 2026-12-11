@@ -1,0 +1,397 @@
+{
+  "scope": "Observer-only replay of original data128 GT identity; no metric correction or model benchmark",
+  "seeds": 119,
+  "deficient_seeds": 10,
+  "duplicate_left_keys_explain_all_deficits": false,
+  "original_local_results_replayed_exactly": true,
+  "precision": 0.9996197574052246,
+  "recall": 0.9983013381398419,
+  "f1": 0.9989601127630219,
+  "deficient_details": [
+    {
+      "seed": 2,
+      "precision": 0.9743589743589743,
+      "recall": 0.9743589743589743,
+      "marbles": {
+        "seed": 2,
+        "kind": "marbles",
+        "samples": 39,
+        "unique_tuple_keys": 39,
+        "duplicates": []
+      },
+      "holes": {
+        "seed": 2,
+        "kind": "holes",
+        "samples": 39,
+        "unique_tuple_keys": 39,
+        "duplicates": []
+      },
+      "holes_bidirection": {
+        "seed": 2,
+        "kind": "holes_bidirection",
+        "samples": 78,
+        "unique_tuple_keys": 78,
+        "duplicates": []
+      },
+      "precision_matching": {
+        "seed": 2,
+        "unique_left_keys_with_neighbors": 38,
+        "matched_pairs": 38
+      },
+      "recall_matching": {
+        "seed": 2,
+        "unique_left_keys_with_neighbors": 39,
+        "matched_pairs": 38
+      },
+      "all_unique_left_keys_matched": false
+    },
+    {
+      "seed": 3,
+      "precision": 1.0,
+      "recall": 0.9743589743589743,
+      "marbles": {
+        "seed": 3,
+        "kind": "marbles",
+        "samples": 39,
+        "unique_tuple_keys": 39,
+        "duplicates": []
+      },
+      "holes": {
+        "seed": 3,
+        "kind": "holes",
+        "samples": 39,
+        "unique_tuple_keys": 39,
+        "duplicates": []
+      },
+      "holes_bidirection": {
+        "seed": 3,
+        "kind": "holes_bidirection",
+        "samples": 78,
+        "unique_tuple_keys": 78,
+        "duplicates": []
+      },
+      "precision_matching": {
+        "seed": 3,
+        "unique_left_keys_with_neighbors": 39,
+        "matched_pairs": 39
+      },
+      "recall_matching": {
+        "seed": 3,
+        "unique_left_keys_with_neighbors": 38,
+        "matched_pairs": 38
+      },
+      "all_unique_left_keys_matched": false
+    },
+    {
+      "seed": 5,
+      "precision": 1.0,
+      "recall": 0.9852941176470589,
+      "marbles": {
+        "seed": 5,
+        "kind": "marbles",
+        "samples": 68,
+        "unique_tuple_keys": 68,
+        "duplicates": []
+      },
+      "holes": {
+        "seed": 5,
+        "kind": "holes",
+        "samples": 68,
+        "unique_tuple_keys": 68,
+        "duplicates": []
+      },
+      "holes_bidirection": {
+        "seed": 5,
+        "kind": "holes_bidirection",
+        "samples": 136,
+        "unique_tuple_keys": 136,
+        "duplicates": []
+      },
+      "precision_matching": {
+        "seed": 5,
+        "unique_left_keys_with_neighbors": 68,
+        "matched_pairs": 68
+      },
+      "recall_matching": {
+        "seed": 5,
+        "unique_left_keys_with_neighbors": 67,
+        "matched_pairs": 67
+      },
+      "all_unique_left_keys_matched": false
+    },
+    {
+      "seed": 24,
+      "precision": 1.0,
+      "recall": 0.9821428571428571,
+      "marbles": {
+        "seed": 24,
+        "kind": "marbles",
+        "samples": 56,
+        "unique_tuple_keys": 56,
+        "duplicates": []
+      },
+      "holes": {
+        "seed": 24,
+        "kind": "holes",
+        "samples": 56,
+        "unique_tuple_keys": 56,
+        "duplicates": []
+      },
+      "holes_bidirection": {
+        "seed": 24,
+        "kind": "holes_bidirection",
+        "samples": 112,
+        "unique_tuple_keys": 112,
+        "duplicates": []
+      },
+      "precision_matching": {
+        "seed": 24,
+        "unique_left_keys_with_neighbors": 56,
+        "matched_pairs": 56
+      },
+      "recall_matching": {
+        "seed": 24,
+        "unique_left_keys_with_neighbors": 56,
+        "matched_pairs": 55
+      },
+      "all_unique_left_keys_matched": false
+    },
+    {
+      "seed": 70,
+      "precision": 1.0,
+      "recall": 0.975609756097561,
+      "marbles": {
+        "seed": 70,
+        "kind": "marbles",
+        "samples": 41,
+        "unique_tuple_keys": 41,
+        "duplicates": []
+      },
+      "holes": {
+        "seed": 70,
+        "kind": "holes",
+        "samples": 41,
+        "unique_tuple_keys": 41,
+        "duplicates": []
+      },
+      "holes_bidirection": {
+        "seed": 70,
+        "kind": "holes_bidirection",
+        "samples": 82,
+        "unique_tuple_keys": 82,
+        "duplicates": []
+      },
+      "precision_matching": {
+        "seed": 70,
+        "unique_left_keys_with_neighbors": 41,
+        "matched_pairs": 41
+      },
+      "recall_matching": {
+        "seed": 70,
+        "unique_left_keys_with_neighbors": 41,
+        "matched_pairs": 40
+      },
+      "all_unique_left_keys_matched": false
+    },
+    {
+      "seed": 80,
+      "precision": 1.0,
+      "recall": 0.9818181818181818,
+      "marbles": {
+        "seed": 80,
+        "kind": "marbles",
+        "samples": 55,
+        "unique_tuple_keys": 55,
+        "duplicates": []
+      },
+      "holes": {
+        "seed": 80,
+        "kind": "holes",
+        "samples": 55,
+        "unique_tuple_keys": 55,
+        "duplicates": []
+      },
+      "holes_bidirection": {
+        "seed": 80,
+        "kind": "holes_bidirection",
+        "samples": 110,
+        "unique_tuple_keys": 110,
+        "duplicates": []
+      },
+      "precision_matching": {
+        "seed": 80,
+        "unique_left_keys_with_neighbors": 55,
+        "matched_pairs": 55
+      },
+      "recall_matching": {
+        "seed": 80,
+        "unique_left_keys_with_neighbors": 54,
+        "matched_pairs": 54
+      },
+      "all_unique_left_keys_matched": false
+    },
+    {
+      "seed": 104,
+      "precision": 1.0,
+      "recall": 0.9857142857142858,
+      "marbles": {
+        "seed": 104,
+        "kind": "marbles",
+        "samples": 70,
+        "unique_tuple_keys": 70,
+        "duplicates": []
+      },
+      "holes": {
+        "seed": 104,
+        "kind": "holes",
+        "samples": 70,
+        "unique_tuple_keys": 70,
+        "duplicates": []
+      },
+      "holes_bidirection": {
+        "seed": 104,
+        "kind": "holes_bidirection",
+        "samples": 140,
+        "unique_tuple_keys": 140,
+        "duplicates": []
+      },
+      "precision_matching": {
+        "seed": 104,
+        "unique_left_keys_with_neighbors": 70,
+        "matched_pairs": 70
+      },
+      "recall_matching": {
+        "seed": 104,
+        "unique_left_keys_with_neighbors": 70,
+        "matched_pairs": 69
+      },
+      "all_unique_left_keys_matched": false
+    },
+    {
+      "seed": 107,
+      "precision": 1.0,
+      "recall": 0.9803921568627451,
+      "marbles": {
+        "seed": 107,
+        "kind": "marbles",
+        "samples": 51,
+        "unique_tuple_keys": 51,
+        "duplicates": []
+      },
+      "holes": {
+        "seed": 107,
+        "kind": "holes",
+        "samples": 51,
+        "unique_tuple_keys": 51,
+        "duplicates": []
+      },
+      "holes_bidirection": {
+        "seed": 107,
+        "kind": "holes_bidirection",
+        "samples": 102,
+        "unique_tuple_keys": 102,
+        "duplicates": []
+      },
+      "precision_matching": {
+        "seed": 107,
+        "unique_left_keys_with_neighbors": 51,
+        "matched_pairs": 51
+      },
+      "recall_matching": {
+        "seed": 107,
+        "unique_left_keys_with_neighbors": 51,
+        "matched_pairs": 50
+      },
+      "all_unique_left_keys_matched": false
+    },
+    {
+      "seed": 110,
+      "precision": 0.9803921568627451,
+      "recall": 0.9803921568627451,
+      "marbles": {
+        "seed": 110,
+        "kind": "marbles",
+        "samples": 51,
+        "unique_tuple_keys": 51,
+        "duplicates": []
+      },
+      "holes": {
+        "seed": 110,
+        "kind": "holes",
+        "samples": 51,
+        "unique_tuple_keys": 51,
+        "duplicates": []
+      },
+      "holes_bidirection": {
+        "seed": 110,
+        "kind": "holes_bidirection",
+        "samples": 102,
+        "unique_tuple_keys": 102,
+        "duplicates": []
+      },
+      "precision_matching": {
+        "seed": 110,
+        "unique_left_keys_with_neighbors": 50,
+        "matched_pairs": 50
+      },
+      "recall_matching": {
+        "seed": 110,
+        "unique_left_keys_with_neighbors": 51,
+        "matched_pairs": 50
+      },
+      "all_unique_left_keys_matched": false
+    },
+    {
+      "seed": 117,
+      "precision": 1.0,
+      "recall": 0.9777777777777777,
+      "marbles": {
+        "seed": 117,
+        "kind": "marbles",
+        "samples": 45,
+        "unique_tuple_keys": 45,
+        "duplicates": []
+      },
+      "holes": {
+        "seed": 117,
+        "kind": "holes",
+        "samples": 45,
+        "unique_tuple_keys": 45,
+        "duplicates": []
+      },
+      "holes_bidirection": {
+        "seed": 117,
+        "kind": "holes_bidirection",
+        "samples": 90,
+        "unique_tuple_keys": 90,
+        "duplicates": []
+      },
+      "precision_matching": {
+        "seed": 117,
+        "unique_left_keys_with_neighbors": 45,
+        "matched_pairs": 45
+      },
+      "recall_matching": {
+        "seed": 117,
+        "unique_left_keys_with_neighbors": 44,
+        "matched_pairs": 44
+      },
+      "all_unique_left_keys_matched": false
+    }
+  ],
+  "inputs_sha256": {
+    "gt.p": "6f7038e4fb4ffccdb4e91d0d0a3f1faf50eacdb60e8cc7894277d68846905a6d",
+    "original_topo_output": "7cf0fcc30a5e7329e34d47d45f6c0fb94e822c27c4eddbe8efe6bbc90ca8e697"
+  },
+  "vendor_source_sha256": {
+    "graph.py": "e85a669ff6f75612099a8ba421f9f5019323f91dcea885f29afc858c3f3b3740",
+    "main.py": "20e23d57d99ce6c2442a16c4fd6e3f4aa992bd0a9aec69249508bb725ed7f8f3",
+    "main_backup.py": "8cbdb2fb2a20f9f93661f43e239906a0df6c20cc344cd9b89c25f026aae6db5b",
+    "showTOPO.py": "012f77e4e7e11c0f4e386a490cb1ed927a9668131d8b1b1edfc3bd88955dad8d",
+    "topo.py": "9c1c82262e63ca376f529951bfeabfb0418d52567494b7b68a54604f9e41db5d",
+    "topo_backup.py": "9d2c81345640d3d711bdb7075a02c9eb6119b10d6d35275cfb03b5a99763152e"
+  },
+  "observer_code_sha256": "9626bcd9bae03c568208f7524dec0ba2813154448e3b663a40f227ed855fc222",
+  "vendor_files_unchanged": true,
+  "wall_seconds": 1.1090000000003783
+}

@@ -2,7 +2,7 @@
 
 英文研究稿已形成完整的初稿结构：摘要、问题与相关工作、事件定义、受控协议、正负结果、限制、复现与结论。当前不是可直接投稿版本，作者、单位与目标刊会尚未填写。
 
-- [英文 PDF](../output/pdf/event_semantics_draft.pdf)：8 页，逐页目视检查记录见 [visual_review.json](../output/pdf/visual_review.json)。
+- [英文 PDF](../output/pdf/event_semantics_draft.pdf)：9 页、四表两图，逐页目视检查记录见 [visual_review.json](../output/pdf/visual_review.json)。
 - [可编辑 LaTeX](event_semantics_draft.tex) 与 [结构化正文](event_semantics_article_source.json)：由同一构建脚本导出。
 - [中文研究稿](road_graph_reliability_draft.md)：更完整的研究过程与证据边界。
 - [首次写论文与下一步门槛](../notes/17_first_paper_evidence_and_submission.md)：推荐先读，区分当前实证贡献与未来方法创新。
@@ -28,10 +28,10 @@ pdftoppm -r 110 -png output/pdf/event_semantics_draft.pdf tmp/pdfs/english-revie
 python code/audit_manuscript_evidence.py
 ```
 
-当前 [证据审查](../experiments/results/2026-12-11/manuscript_evidence/audit.json)重算 52 组 AP/Brier、核对 48 个表格数值，最大误差为零；同时核对两组候选的观测/未知角色和 49/8 联合正例。该检查不覆盖正文中的每一句数字叙述，不能代替科学审稿。
+当前 [证据审查](../experiments/results/2026-12-11/manuscript_evidence/audit.json)重算 52 组 AP/Brier、核对 63 个表格数值，最大误差为零；同时核对观测/未知角色、旧有限恢复联合正例49/8和有正距离收益的48/8。该检查不覆盖正文中的每一句数字叙述，不能代替科学审稿。
 
 ## 正文范围
 
 初稿主线为“分数所指事件、原图状态与匹配覆盖如何影响连接可靠性的判断”，不是新骨干或已成功的安全修复算法。保留了 F3 角色外失败、直接替换碎图、来源独立性不足和 OOD 下载失败。13 个 OOD 编号与模型已冻结，但仍是 0 张新增影像、0 个标签和 0 项 OOD 结果；不能写成已完成外部测试。
 
-后续[训练监督先导](../experiments/2026-12-11_joint_supervision_results.md)尚未合入这版 PDF；其中新增三项阶段守卫测试单独通过，正文179项是初稿构建时已完成的完整测试记录。不要将两个不同阶段拼成一次未实际执行的完整测试成绩。
+本版已合入[训练监督先导](../experiments/2026-12-11_joint_supervision_results.md)与[定义/指标机制诊断](../experiments/2026-12-11_definition_and_metric_results.md)。旧模型标签与AP/Brier保留，明确区分有限恢复、正距离改善及不同预测图不可直接使用的TOPO同图oracle控制。最新完整测试在工作区隔离临时目录中通过184项，环境与首次失败记录见[验证记录](../experiments/results/2026-12-11/validation/full_suite.json)。

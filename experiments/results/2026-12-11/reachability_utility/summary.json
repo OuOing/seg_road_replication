@@ -1,0 +1,380 @@
+{
+  "scope": "Post-hoc definition audit; old labels, fitted models and selection gates unchanged",
+  "positive_gain_epsilon": 1e-12,
+  "groups": [
+    {
+      "group": "development",
+      "candidates": 2914,
+      "observable": 1589,
+      "legacy_positive": 364,
+      "positive_route_gain": 274,
+      "zero_route_gain": 90,
+      "legacy_path_joint": 49,
+      "positive_route_gain_path_joint": 48,
+      "sources": [
+        {
+          "source": "data110",
+          "candidates": 79,
+          "observable": 64,
+          "legacy_positive": 51,
+          "positive_route_gain": 51,
+          "zero_route_gain": 0,
+          "legacy_path_joint": 7,
+          "positive_route_gain_path_joint": 7,
+          "minimum_positive_gain": 6.246528458572156
+        },
+        {
+          "source": "data128",
+          "candidates": 20,
+          "observable": 11,
+          "legacy_positive": 2,
+          "positive_route_gain": 2,
+          "zero_route_gain": 0,
+          "legacy_path_joint": 1,
+          "positive_route_gain_path_joint": 1,
+          "minimum_positive_gain": 7.940873671149004
+        },
+        {
+          "source": "data132",
+          "candidates": 1,
+          "observable": 1,
+          "legacy_positive": 1,
+          "positive_route_gain": 1,
+          "zero_route_gain": 0,
+          "legacy_path_joint": 1,
+          "positive_route_gain_path_joint": 1,
+          "minimum_positive_gain": 7.661666321138045
+        },
+        {
+          "source": "data153",
+          "candidates": 25,
+          "observable": 25,
+          "legacy_positive": 4,
+          "positive_route_gain": 4,
+          "zero_route_gain": 0,
+          "legacy_path_joint": 2,
+          "positive_route_gain_path_joint": 2,
+          "minimum_positive_gain": 1051.2122423473675
+        },
+        {
+          "source": "data30",
+          "candidates": 7,
+          "observable": 6,
+          "legacy_positive": 6,
+          "positive_route_gain": 6,
+          "zero_route_gain": 0,
+          "legacy_path_joint": 2,
+          "positive_route_gain_path_joint": 2,
+          "minimum_positive_gain": 2.8060031231437623
+        },
+        {
+          "source": "data42",
+          "candidates": 31,
+          "observable": 31,
+          "legacy_positive": 12,
+          "positive_route_gain": 12,
+          "zero_route_gain": 0,
+          "legacy_path_joint": 2,
+          "positive_route_gain_path_joint": 2,
+          "minimum_positive_gain": 1.9295483545784504
+        },
+        {
+          "source": "data43",
+          "candidates": 477,
+          "observable": 289,
+          "legacy_positive": 64,
+          "positive_route_gain": 64,
+          "zero_route_gain": 0,
+          "legacy_path_joint": 19,
+          "positive_route_gain_path_joint": 19,
+          "minimum_positive_gain": 0.9671822761337427
+        },
+        {
+          "source": "data54",
+          "candidates": 48,
+          "observable": 48,
+          "legacy_positive": 2,
+          "positive_route_gain": 2,
+          "zero_route_gain": 0,
+          "legacy_path_joint": 1,
+          "positive_route_gain_path_joint": 1,
+          "minimum_positive_gain": 3.4224354125016188
+        },
+        {
+          "source": "data57",
+          "candidates": 1113,
+          "observable": 183,
+          "legacy_positive": 162,
+          "positive_route_gain": 72,
+          "zero_route_gain": 90,
+          "legacy_path_joint": 7,
+          "positive_route_gain_path_joint": 6,
+          "minimum_positive_gain": 0.005987660201282052
+        },
+        {
+          "source": "data63",
+          "candidates": 31,
+          "observable": 21,
+          "legacy_positive": 11,
+          "positive_route_gain": 11,
+          "zero_route_gain": 0,
+          "legacy_path_joint": 1,
+          "positive_route_gain_path_joint": 1,
+          "minimum_positive_gain": 36.933811993652256
+        },
+        {
+          "source": "data74",
+          "candidates": 163,
+          "observable": 84,
+          "legacy_positive": 6,
+          "positive_route_gain": 6,
+          "zero_route_gain": 0,
+          "legacy_path_joint": 1,
+          "positive_route_gain_path_joint": 1,
+          "minimum_positive_gain": 45.11676300589235
+        },
+        {
+          "source": "data81",
+          "candidates": 19,
+          "observable": 19,
+          "legacy_positive": 5,
+          "positive_route_gain": 5,
+          "zero_route_gain": 0,
+          "legacy_path_joint": 1,
+          "positive_route_gain_path_joint": 1,
+          "minimum_positive_gain": 227.9415583995965
+        },
+        {
+          "source": "data84",
+          "candidates": 835,
+          "observable": 748,
+          "legacy_positive": 29,
+          "positive_route_gain": 29,
+          "zero_route_gain": 0,
+          "legacy_path_joint": 2,
+          "positive_route_gain_path_joint": 2,
+          "minimum_positive_gain": 7.412990976657173
+        },
+        {
+          "source": "data95",
+          "candidates": 65,
+          "observable": 59,
+          "legacy_positive": 9,
+          "positive_route_gain": 9,
+          "zero_route_gain": 0,
+          "legacy_path_joint": 2,
+          "positive_route_gain_path_joint": 2,
+          "minimum_positive_gain": 2223.589240108761
+        }
+      ],
+      "minimum_positive_gain": 0.005987660201282052
+    },
+    {
+      "group": "roleout",
+      "candidates": 632,
+      "observable": 532,
+      "legacy_positive": 29,
+      "positive_route_gain": 29,
+      "zero_route_gain": 0,
+      "legacy_path_joint": 8,
+      "positive_route_gain_path_joint": 8,
+      "sources": [
+        {
+          "source": "data109",
+          "candidates": 28,
+          "observable": 22,
+          "legacy_positive": 0,
+          "positive_route_gain": 0,
+          "zero_route_gain": 0,
+          "legacy_path_joint": 0,
+          "positive_route_gain_path_joint": 0,
+          "minimum_positive_gain": null
+        },
+        {
+          "source": "data115",
+          "candidates": 65,
+          "observable": 60,
+          "legacy_positive": 8,
+          "positive_route_gain": 8,
+          "zero_route_gain": 0,
+          "legacy_path_joint": 2,
+          "positive_route_gain_path_joint": 2,
+          "minimum_positive_gain": 8.844287364800962
+        },
+        {
+          "source": "data138",
+          "candidates": 81,
+          "observable": 81,
+          "legacy_positive": 0,
+          "positive_route_gain": 0,
+          "zero_route_gain": 0,
+          "legacy_path_joint": 0,
+          "positive_route_gain_path_joint": 0,
+          "minimum_positive_gain": null
+        },
+        {
+          "source": "data149",
+          "candidates": 34,
+          "observable": 34,
+          "legacy_positive": 9,
+          "positive_route_gain": 9,
+          "zero_route_gain": 0,
+          "legacy_path_joint": 2,
+          "positive_route_gain_path_joint": 2,
+          "minimum_positive_gain": 36.22532141253352
+        },
+        {
+          "source": "data15",
+          "candidates": 69,
+          "observable": 30,
+          "legacy_positive": 2,
+          "positive_route_gain": 2,
+          "zero_route_gain": 0,
+          "legacy_path_joint": 1,
+          "positive_route_gain_path_joint": 1,
+          "minimum_positive_gain": 58.49775092293002
+        },
+        {
+          "source": "data21",
+          "candidates": 59,
+          "observable": 59,
+          "legacy_positive": 0,
+          "positive_route_gain": 0,
+          "zero_route_gain": 0,
+          "legacy_path_joint": 0,
+          "positive_route_gain_path_joint": 0,
+          "minimum_positive_gain": null
+        },
+        {
+          "source": "data22",
+          "candidates": 72,
+          "observable": 71,
+          "legacy_positive": 0,
+          "positive_route_gain": 0,
+          "zero_route_gain": 0,
+          "legacy_path_joint": 0,
+          "positive_route_gain_path_joint": 0,
+          "minimum_positive_gain": null
+        },
+        {
+          "source": "data23",
+          "candidates": 78,
+          "observable": 48,
+          "legacy_positive": 1,
+          "positive_route_gain": 1,
+          "zero_route_gain": 0,
+          "legacy_path_joint": 0,
+          "positive_route_gain_path_joint": 0,
+          "minimum_positive_gain": 4.2613675908417665
+        },
+        {
+          "source": "data78",
+          "candidates": 106,
+          "observable": 103,
+          "legacy_positive": 2,
+          "positive_route_gain": 2,
+          "zero_route_gain": 0,
+          "legacy_path_joint": 2,
+          "positive_route_gain_path_joint": 2,
+          "minimum_positive_gain": 377.58120531570273
+        },
+        {
+          "source": "data89",
+          "candidates": 24,
+          "observable": 24,
+          "legacy_positive": 7,
+          "positive_route_gain": 7,
+          "zero_route_gain": 0,
+          "legacy_path_joint": 1,
+          "positive_route_gain_path_joint": 1,
+          "minimum_positive_gain": 51.83887147121009
+        },
+        {
+          "source": "data96",
+          "candidates": 16,
+          "observable": 0,
+          "legacy_positive": 0,
+          "positive_route_gain": 0,
+          "zero_route_gain": 0,
+          "legacy_path_joint": 0,
+          "positive_route_gain_path_joint": 0,
+          "minimum_positive_gain": null
+        }
+      ],
+      "minimum_positive_gain": 4.2613675908417665
+    },
+    {
+      "group": "training_pilot",
+      "candidates": 178,
+      "observable": 120,
+      "legacy_positive": 18,
+      "positive_route_gain": 18,
+      "zero_route_gain": 0,
+      "legacy_path_joint": 9,
+      "positive_route_gain_path_joint": 9,
+      "sources": [
+        {
+          "source": "data10",
+          "candidates": 28,
+          "observable": 7,
+          "legacy_positive": 3,
+          "positive_route_gain": 3,
+          "zero_route_gain": 0,
+          "legacy_path_joint": 3,
+          "positive_route_gain_path_joint": 3,
+          "minimum_positive_gain": 65.69781482902769
+        },
+        {
+          "source": "data103",
+          "candidates": 55,
+          "observable": 55,
+          "legacy_positive": 2,
+          "positive_route_gain": 2,
+          "zero_route_gain": 0,
+          "legacy_path_joint": 1,
+          "positive_route_gain_path_joint": 1,
+          "minimum_positive_gain": 1086.2083641162665
+        },
+        {
+          "source": "data104",
+          "candidates": 95,
+          "observable": 58,
+          "legacy_positive": 13,
+          "positive_route_gain": 13,
+          "zero_route_gain": 0,
+          "legacy_path_joint": 5,
+          "positive_route_gain_path_joint": 5,
+          "minimum_positive_gain": 72.48808187451546
+        }
+      ],
+      "minimum_positive_gain": 65.69781482902769
+    }
+  ],
+  "controls": [
+    {
+      "reference_m": 100.0,
+      "after_m": 199.0,
+      "recovered_finite_pair": true,
+      "clipped_route_error_reduction": 0.010000000000000009
+    },
+    {
+      "reference_m": 100.0,
+      "after_m": 200.0,
+      "recovered_finite_pair": true,
+      "clipped_route_error_reduction": 0.0
+    },
+    {
+      "reference_m": 100.0,
+      "after_m": 201.0,
+      "recovered_finite_pair": true,
+      "clipped_route_error_reduction": 0.0
+    }
+  ],
+  "inputs_sha256": {
+    "experiments/results/2026-12-11/single_bridge/candidates.csv.gz": "736269caa4e9445d75e8c1320651b04a0662e2964ebd6c93e036a1ba099c0f81",
+    "experiments/results/2026-12-11/single_bridge_roleout/candidates.csv.gz": "d2f2c0f05d8e9f3eed0b1bfde990c5a3bffb624da0cccbb4d68ae13c70549f7c",
+    "experiments/results/2026-12-11/joint_native_pilot/candidates.csv.gz": "28e32482280c8b4d0071e65303e2e6f16340a2cc41bd52cf7b88539439c9c368"
+  },
+  "wall_seconds": 0.01599999999962165,
+  "interpretation": "Finite route recovery alone does not imply a reduction in clipped relative path-length error"
+}

@@ -1,0 +1,57 @@
+{
+  "scope": "Manual two-node sampler counterexample; not full official TOPO benchmark",
+  "step_degrees": 8e-05,
+  "threshold_degrees": 6e-05,
+  "edge_length_degrees": 0.000152,
+  "same_midpoint_seed_distances": [
+    7.6e-05,
+    7.6e-05
+  ],
+  "forward_samples": [
+    [
+      41.000152,
+      -71.0,
+      0.00015199999999992997,
+      0.0
+    ],
+    [
+      41.000072,
+      -71.0,
+      0.00015199999999992997,
+      0.0
+    ]
+  ],
+  "reverse_samples": [
+    [
+      41.0,
+      -71.0,
+      -0.00015199999999992997,
+      0.0
+    ],
+    [
+      41.00008,
+      -71.0,
+      -0.00015199999999992997,
+      0.0
+    ]
+  ],
+  "same_orientation_matching": 2,
+  "reversed_orientation_matching": 1,
+  "reverse_admissibility": [
+    [
+      false,
+      false
+    ],
+    [
+      false,
+      true
+    ]
+  ],
+  "independent_matching": "SciPy index-based maximum bipartite matching",
+  "interpretation": "The initial edge is sampled from an endpoint in fixed steps, so reversing endpoints changes sampling phase when edge length is not an integer multiple of step",
+  "vendor_sha256": {
+    "graph.py": "e85a669ff6f75612099a8ba421f9f5019323f91dcea885f29afc858c3f3b3740",
+    "topo.py": "9c1c82262e63ca376f529951bfeabfb0418d52567494b7b68a54604f9e41db5d"
+  },
+  "code_sha256": "a8c4c4549429d76778eafb31139fdb474ca39747ec59f32eacdff9b9752b1263"
+}
