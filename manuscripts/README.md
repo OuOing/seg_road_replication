@@ -9,7 +9,9 @@
 - [中文研究稿](road_graph_reliability_draft.md)：更完整的研究过程与证据边界。
 - [首次写论文与下一步门槛](../notes/17_first_paper_evidence_and_submission.md)：推荐先读，区分当前实证贡献与未来方法创新。
 
-PDF 由 ReportLab 直接排版，**不是由该 LaTeX 文件编译所得**。本机 Tectonic 的离线资源包未缓存，LaTeX 编译未验证；不要把源码存在写成排版编译成功。
+主PDF由ReportLab直接排版，**不是由LaTeX文件编译所得**。新增[12页实际LaTeX编译版](../output/pdf/event_semantics_latex.pdf)已通过离线字体补全生成并逐页检查，见[独立目视记录](../output/pdf/latex_visual_review.json)和[编译报告](../experiments/2026-12-12_latex_compile_results.md)。输入副本仅扩展两张既有图的搜索路径，正文和六表未改；89个表格数值逐行匹配。两种排版引擎和页数分别保留，不把通用article排版当作目标刊模板验证。
+
+模型与完整资产依赖见[交付说明](model_and_data_delivery.md)；仓库四篇已有论文的书目/写作对照见[来源核查](reference_and_writing_audit.md)。
 
 ## 修改与重建
 

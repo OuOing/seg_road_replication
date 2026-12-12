@@ -1,0 +1,22 @@
+{
+  "status": "compile_failed",
+  "exit_code": 1,
+  "original_tex_sha256": "c5036dcc64820222794a7d6f752e63870301a8cfed9336ec4e9213cd77c5c118",
+  "derived_tex_sha256": "be732793a6c0929fda6deb1dc502b4a31d4b25b488fec8ba090077bc236cb84e",
+  "only_tex_edit": "Graphic search path extended to find the same two frozen figures from the isolated input directory",
+  "font_source": "https://mirrors.tuna.tsinghua.edu.cn/CTAN/fonts/lm.zip",
+  "font_package": "Latin Modern 2.005; CTAN observed version",
+  "font_archive_bytes": 18709543,
+  "font_archive_sha256": "71c48809cb50fbfe09c8eddaa251398957c7b243acdf69f7f807268f0d42c939",
+  "selected_font_files": 723,
+  "selected_font_bytes": 14236889,
+  "license_files": [
+    "GUST-FONT-LICENSE.TXT"
+  ],
+  "network_disabled_by_only_cached": true,
+  "budget_seconds": 30,
+  "wall_seconds": 3.264999999999418,
+  "pdf_sha256": null,
+  "pdf_path": null,
+  "log_tail": " lines 228--229\nnote: Rerunning TeX because \"event_semantics_draft.aux\" changed ...\nwarning: event_semantics_draft.tex:228: Underfull \\hbox (badness 2865) in paragraph at lines 227--228\nwarning: event_semantics_draft.tex:229: Underfull \\hbox (badness 10000) in paragraph at lines 228--229\nwarning: event_semantics_draft.tex:229: Underfull \\hbox (badness 6741) in paragraph at lines 228--229\nwarning: event_semantics_draft.tex:229: Underfull \\hbox (badness 10000) in paragraph at lines 228--229\nwarning: warnings were issued by the TeX engine; use --print and/or --keep-logs for details.\nnote: Running xdvipdfmx ...\nwarning: Couldn't open font map file \"ckx.map\".\nwarning: Failed to load AGL file \"pdfglyphlist.txt\"...\nwarning: Failed to load AGL file \"glyphlist.txt\"...\nwarning: Tectonic unable to generate PK font \"cmr10.pfb\" (dpi 600) on-the-fly\nwarning: Could not locate a virtual/physical font for TFM \"cmr10\".\nwarning: >> This font is mapped to a physical font \"cmr10.pfb\".\nwarning: >> Please check if kpathsea library can find this font: cmr10.pfb\nnote: Writing `C:\\Users\\21373\\Documents\\Codex\\2026-08-16\\https-github-com-ouoing-seg-road\\seg_road_replication\\runs\\tex_font_route\\compiled\\event_semantics_draft.log` (12.333984375 KiB)\nerror: something bad happened inside xdvipdfmx; its output follows:\n\n===============================================================================\n\n===============================================================================\nerror: the xdvipdfmx engine had an unrecoverable error\ncaused by: Cannot proceed without .vf or \"physical\" font for PDF output...\n"
+}

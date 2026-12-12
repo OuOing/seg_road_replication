@@ -16,7 +16,10 @@
     "Post-hoc 13-source bridge diagnosis: 15,221 candidates, 751 original component pairs; original failed resource gate retained",
     "Additional 65 nonempty actual-graph Dijkstra checks and public saved-effect replay",
     "Eleven-page final manuscript visual review and two grouping boundary tests",
-    "37-file Git-byte reviewer export and guarded fresh-process public replay; 5 integrity tests"
+    "37-file Git-byte reviewer export and guarded fresh-process public replay; 5 integrity tests",
+    "3.45MB local delta reconstructs byte-exact A4/C0; all229 model and42 head state tensors equal; five delivery tests",
+    "Sixteen pinned vendor files freshly hash-verified;95-source roles and13-tile asset inventory",
+    "Independent CTAN font route and offline12-page LaTeX build; all89 table cells and all12 rendered pages checked"
   ],
   "external_confirmation": {
     "state": "completed_frozen_role_confirmation_geographic_independence_unknown",
@@ -55,5 +58,17 @@
     "zip_bytes": 9715036,
     "record": "clean_replay/validation.json",
     "remaining": "Full training/GT-distance reproduction and raw asset/model delivery; installed CPU dependencies were reused"
+  },
+  "model_delivery": {
+    "state": "byte_exact_local_delta_verified_not_publicly_released",
+    "record": "model_delivery/validation.json",
+    "package_bytes": 3445244,
+    "distribution_rights_confirmed": false
+  },
+  "latex_delivery": {
+    "state": "generic_article_compiled_and_visually_checked",
+    "pages": 12,
+    "record": "latex_offline_fonts_ams/pdf_content_check.json",
+    "venue_template_verified": false
   }
 }

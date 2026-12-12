@@ -1,0 +1,10 @@
+{
+  "identities": {
+    "base_sha256": "f1369a067d3cf3126324457fb80e499a74ea126dc23df94eef502e7c1fe51445",
+    "target_sha256": "4967d7b7a05463f0bbe4273af2c3403258c882aa31be21d9ff78385dfc6f61b9",
+    "head_sha256": "be9c168064aa984dc793e0831a123975c2cacefc8fa2250a5f03cea7161b8500"
+  },
+  "budget_seconds": 120,
+  "package_cap_bytes": 100000000,
+  "no_gpu_or_network": true
+}

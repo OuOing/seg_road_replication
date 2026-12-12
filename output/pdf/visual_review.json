@@ -22,8 +22,8 @@
   "tables": 6,
   "references": 11,
   "pdf_engine": "ReportLab; PDF was not compiled from exported LaTeX",
-  "latex_compile_verified": false,
-  "latex_limitation": "Tectonic offline bundle not cached; no repeat download attempted",
+  "latex_compile_verified": true,
+  "latex_limitation": "Source content compiled offline with local CTAN fonts; isolated copy extends only figure search paths; see latex_visual_review.json",
   "poppler_note": "Display-font configuration emitted Symbol/ArialUnicode warnings; no missing glyphs were observed in the English document",
   "scope": "Layout review of a research draft; does not certify scientific validity or submission readiness"
 }

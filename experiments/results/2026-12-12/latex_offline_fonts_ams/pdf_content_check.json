@@ -1,0 +1,14 @@
+{
+  "all_passed": true,
+  "pages": 12,
+  "table_count": 6,
+  "numeric_cells_checked": 89,
+  "figures": 2,
+  "reference_count": 11,
+  "key_denominators_present": true,
+  "missing_citation_markers": false,
+  "overfull_hbox": false,
+  "underfull_hbox_retained": true,
+  "pdf_sha256": "b9d2afd864af47a6bee0c14eab3d6bb2c2e53b4bef6e5fe50cd6ece773ea2d33",
+  "scope": "Compiled PDF table transcription, key-token and log checks; not a scientific re-evaluation or visual inspection"
+}

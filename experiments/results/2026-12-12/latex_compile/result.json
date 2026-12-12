@@ -1,0 +1,15 @@
+{
+  "tex_sha256": "c5036dcc64820222794a7d6f752e63870301a8cfed9336ec4e9213cd77c5c118",
+  "budget_seconds": 180,
+  "cache_cap_bytes": 150000000,
+  "existing_executable": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1210-742-0_26.1210.742.0_x64__3k8sg7r9htsxt\\dependencies\\native\\tectonic\\tectonic.EXE",
+  "cache": "runs\\latex_bundle_cache",
+  "proxy": "existing local system proxy; per-process environment only",
+  "status": "hard_process_timeout",
+  "exit_code": 1,
+  "wall_seconds": 180.26599999999962,
+  "cache_bytes": 12990424,
+  "log_tail": "ownloading loadhyph-kmr.tex\nnote: downloading hyph-kmr.tex\nnote: downloading loadhyph-la-x-classic.tex\nnote: downloading hyph-la-x-classic.tex\nnote: downloading loadhyph-la.tex\nnote: downloading hyph-la.tex\nnote: downloading loadhyph-la-x-liturgic.tex\nnote: downloading hyph-la-x-liturgic.tex\nnote: downloading loadhyph-lv.tex\nnote: downloading hyph-lv.tex\nnote: downloading loadhyph-lt.tex\nnote: downloading hyph-lt.tex\nnote: downloading loadhyph-mk.tex\nnote: downloading hyph-mk.tex\nnote: downloading loadhyph-mn-cyrl.tex\nnote: downloading hyph-mn-cyrl.tex\nnote: downloading loadhyph-mn-cyrl-x-lmc.tex\nnote: downloading hyph-mn-cyrl-x-lmc.tex\nnote: downloading loadhyph-nb.tex\nnote: downloading hyph-nb.tex\nnote: downloading hyph-no.tex\nnote: downloading loadhyph-nn.tex\nnote: downloading hyph-nn.tex\nnote: downloading loadhyph-oc.tex\nnote: downloading hyph-oc.tex\nnote: downloading hyph-quote-oc.tex\nnote: downloading loadhyph-pms.tex\nnote: downloading hyph-pms.tex\nnote: downloading hyph-quote-pms.tex\nnote: downloading loadhyph-pl.tex\nnote: downloading hyph-pl.tex\nnote: downloading loadhyph-pt.tex\nnote: downloading hyph-pt.tex\nnote: downloading loadhyph-ro.tex\nnote: downloading hyph-ro.tex\nnote: downloading loadhyph-rm.tex\nnote: downloading hyph-rm.tex\nnote: downloading hyph-quote-rm.tex\nnote: downloading loadhyph-ru.tex\nnote: downloading hyph-ru.tex\nnote: downloading loadhyph-sa.tex\nnote: downloading hyph-sa.tex\nnote: downloading loadhyph-sr-latn.tex\nnote: downloading hyph-sh-latn.tex\nnote: downloading hyph-sh-cyrl.tex\nnote: downloading loadhyph-sr-cyrl.tex\nnote: downloading loadhyph-sk.tex\nnote: downloading hyph-sk.tex\nnote: downloading loadhyph-sl.tex\nnote: downloading hyph-sl.tex\nnote: downloading loadhyph-es.tex\nnote: downloading hyph-es.tex\nnote: downloading loadhyph-sv.tex\n",
+  "pdf_sha256": null,
+  "pdf_path": null
+}

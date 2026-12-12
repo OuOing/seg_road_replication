@@ -6,7 +6,10 @@
   "references_and_citations": 11,
   "tables": 6,
   "raw_table_checks": "164 AP/Brier pairs and 89 numeric table entries; separate actual-data checks include 28 common-control and 52 OOD component counts",
-  "latex_compiled": false,
+  "latex_compiled": true,
   "ood_bridge_supplementary_ap_checks": 3,
-  "ood_bridge_nonempty_actual_graph_checks": 65
+  "ood_bridge_nonempty_actual_graph_checks": 65,
+  "latex_pdf_sha256": "b9d2afd864af47a6bee0c14eab3d6bb2c2e53b4bef6e5fe50cd6ece773ea2d33",
+  "latex_pdf_pages": 12,
+  "latex_pdf_visual_review_hash_matches": true
 }

@@ -1,0 +1,8 @@
+{
+  "tex_sha256": "c5036dcc64820222794a7d6f752e63870301a8cfed9336ec4e9213cd77c5c118",
+  "budget_seconds": 180,
+  "cache_cap_bytes": 150000000,
+  "existing_executable": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1210-742-0_26.1210.742.0_x64__3k8sg7r9htsxt\\dependencies\\native\\tectonic\\tectonic.EXE",
+  "cache": "runs\\latex_bundle_cache",
+  "proxy": "existing local system proxy; per-process environment only"
+}

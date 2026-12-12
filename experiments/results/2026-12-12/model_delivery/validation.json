@@ -1,0 +1,50 @@
+{
+  "all_passed": true,
+  "package": "runs/model_delivery/a4_c0_delta.zip",
+  "package_bytes": 3445244,
+  "package_sha256": "09deb292c1b5e0f50871bca840570cc66e0c71c53fbb12aa15111c51cd8361f3",
+  "target_bytes": 351340404,
+  "head_bytes": 1478549,
+  "reused_payload_bytes": 349115394,
+  "literal_target_bytes": 2225010,
+  "parts": 471,
+  "restored": {
+    "all_passed": true,
+    "target_sha256": "4967d7b7a05463f0bbe4273af2c3403258c882aa31be21d9ff78385dfc6f61b9",
+    "head_sha256": "be9c168064aa984dc793e0831a123975c2cacefc8fa2250a5f03cea7161b8500",
+    "target_bytes": 351340404,
+    "head_bytes": 1478549,
+    "restoration": "byte-exact; no torch import, quantization or serialization"
+  },
+  "base_initialization": {
+    "model_revision": "b9adfc81f144077ec025d6b7e62fe7a5d004f789",
+    "url": "https://hf-mirror.com/congrui/sam_road/resolve/b9adfc81f144077ec025d6b7e62fe7a5d004f789/cityscale_vitb_512_e10.ckpt",
+    "bytes": 1054078423,
+    "sha256": "f1369a067d3cf3126324457fb80e499a74ea126dc23df94eef502e7c1fe51445"
+  },
+  "frozen_identities": {
+    "base_sha256": "f1369a067d3cf3126324457fb80e499a74ea126dc23df94eef502e7c1fe51445",
+    "target_sha256": "4967d7b7a05463f0bbe4273af2c3403258c882aa31be21d9ff78385dfc6f61b9",
+    "head_sha256": "be9c168064aa984dc793e0831a123975c2cacefc8fa2250a5f03cea7161b8500"
+  },
+  "model_state_tensors": 229,
+  "model_state_elements": 87816547,
+  "changed_tensors_from_initialization": 52,
+  "changed_prefixes": [
+    "map_decoder",
+    "topo_net"
+  ],
+  "restored_all_tensors_equal": true,
+  "finite_model_state": true,
+  "model_state_sha256": "4f5d4bf2d455eaec886b96878bdf5f2f964efafe709d56de3bf626bcd52f57fc",
+  "restored_model_state_sha256": "4f5d4bf2d455eaec886b96878bdf5f2f964efafe709d56de3bf626bcd52f57fc",
+  "head_state_tensors": 42,
+  "head_state_sha256": "beb79f3a95fc607f076e3b49fd8dccc9ce834e79a774ecc18ef68de34b1b5221",
+  "torch_version": "2.11.0+cu128",
+  "gpu_jobs_started": 0,
+  "network_bytes_downloaded": 0,
+  "public_weight_package_uploaded": false,
+  "distribution_rights_confirmed": false,
+  "scope": "Local byte-exact checkpoint and CPU tensor reconstruction; not a new training/evaluation result or public model release",
+  "wall_seconds": 5.453000000001339
+}
