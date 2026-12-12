@@ -2,6 +2,8 @@
 
 英文研究稿已形成完整的初稿结构：摘要、问题与相关工作、事件定义、受控协议、正负结果、限制、复现与结论。当前不是可直接投稿版本，作者、单位与目标刊会尚未填写。
 
+新增[有限复算包指南](replay_artifact_guide.md)：固定Git提交的37文件独立解包后，公开分数/效果两条CPU命令在原仓库读取、torch及网络防护下均通过。它补的是交付核验，11页稿件与科学分数未改；不称为新安装环境、完整训练或GT复现。
+
 - [英文 PDF](../output/pdf/event_semantics_draft.pdf)：六表两图、11项参考，最终页数和逐页目视检查记录见 [visual_review.json](../output/pdf/visual_review.json)。
 - [可编辑 LaTeX](event_semantics_draft.tex) 与 [结构化正文](event_semantics_article_source.json)：由同一构建脚本导出。
 - [中文研究稿](road_graph_reliability_draft.md)：更完整的研究过程与证据边界。

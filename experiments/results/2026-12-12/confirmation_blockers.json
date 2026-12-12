@@ -15,7 +15,8 @@
     "Seven new download-guard and replay-boundary tests",
     "Post-hoc 13-source bridge diagnosis: 15,221 candidates, 751 original component pairs; original failed resource gate retained",
     "Additional 65 nonempty actual-graph Dijkstra checks and public saved-effect replay",
-    "Eleven-page final manuscript visual review and two grouping boundary tests"
+    "Eleven-page final manuscript visual review and two grouping boundary tests",
+    "37-file Git-byte reviewer export and guarded fresh-process public replay; 5 integrity tests"
   ],
   "external_confirmation": {
     "state": "completed_frozen_role_confirmation_geographic_independence_unknown",
@@ -46,5 +47,13 @@
     "Inventing human annotations",
     "More training merely to consume account allowance",
     "Unbounded retries of the same stalled transport"
-  ]
+  ],
+  "reproducibility_delivery": {
+    "state": "bounded_public_replay_bundle_verified",
+    "scientific_source_commit": "3872282f46c9b32653cc015ac05ce322e68913f5",
+    "files": 37,
+    "zip_bytes": 9715036,
+    "record": "clean_replay/validation.json",
+    "remaining": "Full training/GT-distance reproduction and raw asset/model delivery; installed CPU dependencies were reused"
+  }
 }

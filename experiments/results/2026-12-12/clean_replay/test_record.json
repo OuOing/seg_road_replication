@@ -1,0 +1,6 @@
+{
+  "tests": 5,
+  "passed": true,
+  "scope": "Manifest integrity and refusal of corrupted/missing/escaping assets",
+  "old_full_suite_rerun": false
+}

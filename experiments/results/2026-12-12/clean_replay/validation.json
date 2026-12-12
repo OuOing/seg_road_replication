@@ -1,0 +1,105 @@
+{
+  "all_passed": true,
+  "source_commit": "3872282f46c9b32653cc015ac05ce322e68913f5",
+  "artifact_sha256": "2dc8434f45d8e406e22155c7862cf0c4c22f7fb61a7730a90d52191be0d8adc1",
+  "artifact_bytes": 9715036,
+  "manifest_verification": {
+    "all_passed": true,
+    "source_commit": "3872282f46c9b32653cc015ac05ce322e68913f5",
+    "files_checked": 37,
+    "bytes_checked": 10357262,
+    "scope": "Byte integrity against the manifest; not scientific or source-trust validation"
+  },
+  "commands": [
+    {
+      "script": "replay_public_ood.py",
+      "result": {
+        "all_passed": true,
+        "sources": 13,
+        "queries": 99301,
+        "graph_conditions_checked": 39,
+        "maximum_metric_error": 0.0,
+        "scope": "Saved labels/scores and graph-construction replay; not independent GT validation",
+        "assets_read": [
+          "summary.json",
+          "candidates.csv.gz"
+        ],
+        "images_weights_gt_cuda_required": false,
+        "input_sha256": {
+          "summary.json": "c0e4a1f177c2beb0d7b4f5f763d2cba000abbd4cb34a9eebea7940c079299f0e",
+          "candidates.csv.gz": "139a3c8be2730ba08c97f4ea72119531d3eead9ed3a76f1804bcc81b45c45601"
+        },
+        "wall_seconds": 1.3279999999995198
+      },
+      "isolation": {
+        "guard_probes": [
+          "original_read_blocked",
+          "torch_import_blocked",
+          "network_audit_event_blocked"
+        ],
+        "fresh_python_process": true,
+        "isolated_python_flag": true,
+        "dependencies_reused": true,
+        "fresh_installation": false,
+        "os_security_sandbox": false,
+        "torch_loaded": false
+      },
+      "process_wall_seconds": 3.405999999999949
+    },
+    {
+      "script": "replay_public_ood_bridges.py",
+      "result": {
+        "all_passed": true,
+        "sources": 13,
+        "candidates": 15221,
+        "observable": 9955,
+        "unobservable": 5266,
+        "functional_positive": 181,
+        "positive_gain_functional": 180,
+        "path4_positive_all": 108,
+        "path4_positive_observed": 107,
+        "joint4_finite": 15,
+        "joint4_gain": 15,
+        "path4_new_false_candidates": 18,
+        "path4_shortening_candidates": 86,
+        "path4_false_candidates_with_mixed_side": 18,
+        "observed_path_harm_union": 92,
+        "functional_ranking_ap": {
+          "score_max": 0.04308229918725563,
+          "matched_geometry": 0.03530097167939081,
+          "native_path": 0.08186112792374396
+        },
+        "maximum_ap_error": 0.0,
+        "actual_nonempty_validation_record_checked": true,
+        "scope": "Saved effects/events/counts and score provenance replay; does not independently recompute GT distances",
+        "input_sha256": {
+          "summary.json": "e97f3adb34396ad56cf57af5ff4c677829b87a65745d1e0425279a0f8355bd07",
+          "candidates.csv.gz": "a6e864b370f1982330db62fa9cada85971cb91f9e895feba8d5b2d03d763a68a"
+        },
+        "wall_seconds": 0.5789999999997235
+      },
+      "isolation": {
+        "guard_probes": [
+          "original_read_blocked",
+          "torch_import_blocked",
+          "network_audit_event_blocked"
+        ],
+        "fresh_python_process": true,
+        "isolated_python_flag": true,
+        "dependencies_reused": true,
+        "fresh_installation": false,
+        "os_security_sandbox": false,
+        "torch_loaded": false
+      },
+      "process_wall_seconds": 2.657000000000153
+    }
+  ],
+  "scope": "Git-byte export and guarded fresh-process replay of saved scores/effects using existing installed CPU dependencies; not a new OS/environment, GT or retraining validation",
+  "archive_file_list_exact": true,
+  "network_access_during_replay": false,
+  "gpu_jobs_started": 0,
+  "unpacked_directory": "runs/reviewer_check_2dc8434f45d8/unpacked",
+  "wall_seconds": 6.344000000000051,
+  "paper_unchanged_and_review_hash_matches": true,
+  "paper_sha256": "8bd4ceb2971ed10c3145720d8fbf78f20f80b6675d7ebee875ee7b2fac4e6c11"
+}
