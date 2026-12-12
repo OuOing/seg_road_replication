@@ -1,0 +1,130 @@
+{
+  "scope": "Seven purposively selected existing witnesses; preparation only, not human validation",
+  "case_count": 7,
+  "human_reviews_completed": 0,
+  "all_annotation_fields_blank": true,
+  "selection_seed": 20261211,
+  "cases": [
+    {
+      "case_id": "R01",
+      "image_only": "runs/human_review_packet/R01_image.jpg",
+      "graph_context": "runs/human_review_packet/R01_graphs.jpg",
+      "image_only_sha256": "ffbe256abcc2486f2e8065bfc49565b6ba22a6fae40219a0ade380e299e1c1fe",
+      "graph_context_sha256": "5108e7228cec59b3413a85fb7131113a88e5105e7b94e868dceb3f5c938fb657",
+      "crop_bounds_original_pixels_xyxy": [
+        5303,
+        2049,
+        5985,
+        2780
+      ],
+      "coordinate_convention": "original pixel centers times 0.3 m; prediction actual GSD from frozen manifest"
+    },
+    {
+      "case_id": "R02",
+      "image_only": "runs/human_review_packet/R02_image.jpg",
+      "graph_context": "runs/human_review_packet/R02_graphs.jpg",
+      "image_only_sha256": "da6496a6f5fcdf4359af271f884640a9df5396e789a4331c9661a931696a73cb",
+      "graph_context_sha256": "6f38be5ea94b3cc32e2b9f649c42630efc288665202379a107d0d6f5025638e2",
+      "crop_bounds_original_pixels_xyxy": [
+        2530,
+        783,
+        3277,
+        1624
+      ],
+      "coordinate_convention": "original pixel centers times 0.3 m; prediction actual GSD from frozen manifest"
+    },
+    {
+      "case_id": "R03",
+      "image_only": "runs/human_review_packet/R03_image.jpg",
+      "graph_context": "runs/human_review_packet/R03_graphs.jpg",
+      "image_only_sha256": "97701b5be589b85a93e331753746ac7e169a0123aa8d375f582eb1b2a63c119e",
+      "graph_context_sha256": "2c428677b7252add1794bed88188dfcf3fef6deec3e9d8074524fd64047c099c",
+      "crop_bounds_original_pixels_xyxy": [
+        5232,
+        562,
+        6031,
+        1305
+      ],
+      "coordinate_convention": "original pixel centers times 0.3 m; prediction actual GSD from frozen manifest"
+    },
+    {
+      "case_id": "R04",
+      "image_only": "runs/human_review_packet/R04_image.jpg",
+      "graph_context": "runs/human_review_packet/R04_graphs.jpg",
+      "image_only_sha256": "f86566b0c3696940b026a14387ebea6f31ac9d6ef49639402e08efb341b8e6c8",
+      "graph_context_sha256": "daaae2ea419ae502f090a6a7f7a96607335937eabe5a735890d1c030ee4d67f4",
+      "crop_bounds_original_pixels_xyxy": [
+        939,
+        1186,
+        1673,
+        1888
+      ],
+      "coordinate_convention": "original pixel centers times 0.3 m; prediction actual GSD from frozen manifest"
+    },
+    {
+      "case_id": "R05",
+      "image_only": "runs/human_review_packet/R05_image.jpg",
+      "graph_context": "runs/human_review_packet/R05_graphs.jpg",
+      "image_only_sha256": "4623dec1209952c91bd0b43ddee82729d3ed7ef3866cb9d733a6b5ed6b55f508",
+      "graph_context_sha256": "705c725654526cb8c9eca6e2544e8d377303fbe979d8003f5d6a128ca0714784",
+      "crop_bounds_original_pixels_xyxy": [
+        4971,
+        1434,
+        5741,
+        2213
+      ],
+      "coordinate_convention": "original pixel centers times 0.3 m; prediction actual GSD from frozen manifest"
+    },
+    {
+      "case_id": "R06",
+      "image_only": "runs/human_review_packet/R06_image.jpg",
+      "graph_context": "runs/human_review_packet/R06_graphs.jpg",
+      "image_only_sha256": "7df23a410ba026324e5ebd40c4d64d570236ca4279e6bebe2082b10ef4469a5f",
+      "graph_context_sha256": "8e34e104f140492b9c8017e40cde1db42a5ff7c5e54a8c336723fd5a67e6d0f9",
+      "crop_bounds_original_pixels_xyxy": [
+        4877,
+        1366,
+        5601,
+        2086
+      ],
+      "coordinate_convention": "original pixel centers times 0.3 m; prediction actual GSD from frozen manifest"
+    },
+    {
+      "case_id": "R07",
+      "image_only": "runs/human_review_packet/R07_image.jpg",
+      "graph_context": "runs/human_review_packet/R07_graphs.jpg",
+      "image_only_sha256": "2aab81978b7b1867c320dcb19f5f7d54a4d32e7092c04dc888afbcf2dfc844e2",
+      "graph_context_sha256": "2faae7ac4a6461066b37a9f4b06b1e9c2864a2462ae5c1b28446632ecf3af6dc",
+      "crop_bounds_original_pixels_xyxy": [
+        867,
+        1180,
+        1673,
+        1888
+      ],
+      "coordinate_convention": "original pixel centers times 0.3 m; prediction actual GSD from frozen manifest"
+    }
+  ],
+  "input_sha256": {
+    "experiments/results/2026-12-11/bridge_witnesses/summary.json": "27d5ab55b7e0881d846499badf5fedf87ca5d7e35842690a1a0ef866837c0d25",
+    "runs/alignment_roleout/data23/baseline.npz": "38392824db0bda8933f1f2f4df951c2ef3a6f011ac9bc3bb1d4ee1b762bd2a29",
+    "data/wildroad_train/raw/data23.jpg": "24f5fb933ab0e2c57844e2c68d870b8daf21e77d439355df734236c3b38347ab",
+    "data/wildroad_train/graphs_json/data23.json": "7c8c535770a246197c8e4938bbff86049dbd2d621764c14316fd2eaade5e585a",
+    "runs/alignment_roleout/data78/baseline.npz": "a07166605260e5f17b0274a20ffa8817bebc81c690d16dc3e43d41ba7ece258e",
+    "data/wildroad_train/raw/data78.jpg": "7028a5532f1c3b08000285c40e8e02854291adf07f7053c66bb21961a165828e",
+    "data/wildroad_train/graphs_json/data78.json": "9271b238bf0e56e180777bab36084a90fb0d487808f39cd5c6fe6abe19bc97c2",
+    "runs/alignment_roleout/data115/baseline.npz": "400adc4e66dd931cf695781aba4ff0d100c5160b85996568078bd53b24a8d934",
+    "data/wildroad_train/raw/data115.jpg": "4de09239ccd3b47a8d3e5a3c8dcd78df4a2d9a1abfed96ebc7885ce5d6c4251b",
+    "data/wildroad_train/graphs_json/data115.json": "7c778de8bfb9ba93854f03807619cab46e87f84935721d7692f4ab8d773846a0",
+    "runs/samroad_fit_cohort/data43/prediction.npz": "741c8fd70bdd1651bc429e5e41e2846c23ebea5593d331e558f8434b5f868e0d",
+    "data/wildroad_train/raw/data43.jpg": "614848b7ad2407766133845f1bf930badaa034d11f030ea7c2a9f7b2bf54553c",
+    "data/wildroad_train/graphs_json/data43.json": "682a49e1e37494d7d6cfa630c4cc7641b9ef2c2c1ad4b4f615c14aa73c62a355",
+    "runs/samroad_fit_cohort/data84/prediction.npz": "4dec652d57c6cef6198229902865fcd79187875792c9d79412560222f3630ea1",
+    "data/wildroad_train/raw/data84.jpg": "798c0ca6e89311ad272ce50523673c7e410fd7da7640a9cc168a425c4b07984a",
+    "data/wildroad_train/graphs_json/data84.json": "5f88b5c02180e82fd0c7df76e418b7df0265c17ce7e65967e8c28cf2ff191543"
+  },
+  "third_party_imagery_uploaded_to_git": false,
+  "blinding_scope": "Hide model names, scores, distances and assigned witness kind; GT is visible only in graph phase. Researcher key remains separate.",
+  "population_error_rate_supported": false,
+  "wall_seconds": 4.5,
+  "distinct_source_files": 5
+}

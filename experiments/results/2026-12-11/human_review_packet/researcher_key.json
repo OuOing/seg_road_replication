@@ -1,0 +1,72 @@
+[
+  {
+    "case_id": "R01",
+    "source": "data23",
+    "cohort": "roleout11",
+    "candidate": [
+      97,
+      308
+    ],
+    "witness_record_index": 4
+  },
+  {
+    "case_id": "R02",
+    "source": "data78",
+    "cohort": "roleout11",
+    "candidate": [
+      230,
+      292
+    ],
+    "witness_record_index": 6
+  },
+  {
+    "case_id": "R03",
+    "source": "data115",
+    "cohort": "roleout11",
+    "candidate": [
+      3,
+      50
+    ],
+    "witness_record_index": 5
+  },
+  {
+    "case_id": "R04",
+    "source": "data43",
+    "cohort": "development14",
+    "candidate": [
+      417,
+      567
+    ],
+    "witness_record_index": 2
+  },
+  {
+    "case_id": "R05",
+    "source": "data84",
+    "cohort": "development14",
+    "candidate": [
+      365,
+      376
+    ],
+    "witness_record_index": 0
+  },
+  {
+    "case_id": "R06",
+    "source": "data84",
+    "cohort": "development14",
+    "candidate": [
+      236,
+      360
+    ],
+    "witness_record_index": 1
+  },
+  {
+    "case_id": "R07",
+    "source": "data43",
+    "cohort": "development14",
+    "candidate": [
+      311,
+      567
+    ],
+    "witness_record_index": 3
+  }
+]

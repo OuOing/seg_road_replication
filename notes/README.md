@@ -115,6 +115,8 @@ Seg-Road v1：已完成阶段性 baseline 收口
 
 ## 记录规则
 
+[18_submission_readiness.md](18_submission_readiness.md)区分实证研究和方法论文的投稿要求，列出独立确认、统一跨管线复算、人审、可复现资产与正式投稿材料的具体缺口。
+
 [17_first_paper_evidence_and_submission.md](17_first_paper_evidence_and_submission.md)汇总已完成证据、入门概念、近期相关工作的创新边界与投稿前门槛；先读这一篇再看英文初稿。
 
 最新连接可靠性实验与论文缺口见 [10_connection_reliability_and_publication.md](10_connection_reliability_and_publication.md)。其中补充了 2026 年路径推理工作、路线可达与指定修复路径真实性的区别，以及当前证据能够支持的结论。
