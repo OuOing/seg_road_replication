@@ -1,15 +1,17 @@
 {
   "pdf_sha256_verified": true,
-  "pdf_sha256": "8bd4ceb2971ed10c3145720d8fbf78f20f80b6675d7ebee875ee7b2fac4e6c11",
+  "pdf_sha256": "4d407330b2a783b500d265c196b8622e234add561bf05d6fa8d1ae6c52cb4249",
   "pages": 11,
   "visual_review_hash_matches": true,
-  "references_and_citations": 11,
+  "references_and_citations": 12,
   "tables": 6,
   "raw_table_checks": "164 AP/Brier pairs and 89 numeric table entries; separate actual-data checks include 28 common-control and 52 OOD component counts",
   "latex_compiled": true,
   "ood_bridge_supplementary_ap_checks": 3,
   "ood_bridge_nonempty_actual_graph_checks": 65,
-  "latex_pdf_sha256": "b9d2afd864af47a6bee0c14eab3d6bb2c2e53b4bef6e5fe50cd6ece773ea2d33",
+  "latex_pdf_sha256": "6401a82b95ca46cd9387af6e8c9068905194ec492f09d92dc1a5ab67f6cd4335",
   "latex_pdf_pages": 12,
-  "latex_pdf_visual_review_hash_matches": true
+  "latex_pdf_visual_review_hash_matches": true,
+  "isolated_prediction_arrays_exact": 8,
+  "isolated_public_score_values_exact": 25832
 }

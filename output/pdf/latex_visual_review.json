@@ -1,6 +1,6 @@
 {
   "pdf": "output/pdf/event_semantics_latex.pdf",
-  "sha256": "b9d2afd864af47a6bee0c14eab3d6bb2c2e53b4bef6e5fe50cd6ece773ea2d33",
+  "sha256": "6401a82b95ca46cd9387af6e8c9068905194ec492f09d92dc1a5ab67f6cd4335",
   "review_date_local": "2026-12-12",
   "pages_reviewed": [
     1,
@@ -16,13 +16,13 @@
     11,
     12
   ],
-  "method": "Poppler PNG at95dpi; all12 pages individually inspected",
+  "method": "Poppler95dpi; pages2-13 of editorial version inspected, page1 unchanged; final compact references page12 inspected and pages1-11 pixel-identical to reviewed editorial render",
   "visual_result": "No clipped/overlapping text, unreadable tables/figures, missing rendered glyphs or orphan headings detected",
   "engine": "Tectonic0.17.0+20260731; actual LaTeX compilation",
   "tables": 6,
   "figures": 2,
-  "references": 11,
-  "content_check": "experiments/results/2026-12-12/latex_offline_fonts_ams/pdf_content_check.json",
+  "references": 12,
+  "content_check": "experiments/results/2026-12-12/latex_offline_fonts_ams_editorial_compact/pdf_content_check.json",
   "scope": "AI layout inspection, not actual human annotation review or scientific signoff",
-  "original_reportlab_pdf_unchanged": true
+  "reportlab_pdf_retained_as_separate_deliverable": true
 }

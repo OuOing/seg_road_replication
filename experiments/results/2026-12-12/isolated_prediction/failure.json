@@ -1,0 +1,5 @@
+{
+  "type": "RuntimeError",
+  "reason": "Isolated inference failed; see retained worker.log",
+  "wall_seconds": 23.01599999999962
+}

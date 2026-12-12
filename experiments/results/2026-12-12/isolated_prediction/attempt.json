@@ -1,0 +1,8 @@
+{
+  "source": "ood_0",
+  "source_commit": "966f09aa28372f05bf0d16d111ada1adc3880c8c",
+  "subprocess_budget_seconds": 90,
+  "total_budget_seconds": 180,
+  "workspace_cap_bytes": 500000000,
+  "ground_truth_used": false
+}

@@ -1,0 +1,10 @@
+{
+  "tests": 3,
+  "all_passed": true,
+  "cases": [
+    "directional_max_without_GT_columns",
+    "modified_score_refused",
+    "missing_candidate_refused"
+  ],
+  "older_full_suite_rerun": false
+}

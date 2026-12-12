@@ -64,7 +64,21 @@ python code/prepare_wildroad_training.py --allow-incomplete-archive
 
 Global-Scale镜像固定revision `b5636d6b44968ac811827713e56ce5ca0aafdb43`。13个ID、每个影像/GT的路径、大小和发布哈希在`experiments/results/2026-12-11/ood_holdout/protocol.json`，交付清单也保留这些字段。该13图已经查看，今后不能视为新方法的未见测试。
 
-历史`acquire_ood_curl.py`和`run_ood_holdout.py`会因已有冻结清单/summary而拒绝覆盖；直接克隆仓库后，保护文件存在也可能阻止重新获取。不要删除已提交证据来强行重跑。新机器需要把输入获取和评价放到另建的复现工作区，并保留原始版本记录。当前交付未提供全流程新工作区编排，也未完成新机器推理；公开CPU复算是已验证入口。
+历史`acquire_ood_curl.py`和`run_ood_holdout.py`会因已有冻结清单/summary而拒绝覆盖；直接克隆仓库后，保护文件存在也可能阻止重新获取。不要删除已提交证据来强行重跑。新增单图独立工作区入口已验证；完整13图/训练的新机器流程仍未完成。
+
+## 单图独立工作区重放
+
+本地已完成两种独立目录验证，均使用恢复模型、原固定region0影像以及相同已装CPU/CUDA依赖。工作进程拒绝原仓库读取和网络；不向它提供旧预测或GT。严格模式的8个输出数组逐值一致；公开模式在父进程也拒绝读取旧NPZ后，25,832分数与公开表一致。
+
+输入前提是：恢复的模型位于runs/model_delivery/restored，region0影像位于data/global_scale_ood_holdout，固定作者源码位于runs/vendor/sam_road，rtree1.4.1安装于.venv/metric-tools。影像固定发布路径为`out_of_domain/1/region_0_sat.png`，完整URL由前述镜像revision拼接。该入口验证输入SHA，并复制到新目录，保留源码清单与相对路径；不是自动取得这些未打包资产的工具。
+
+```shell
+python code/reproduce_frozen_prediction.py --complete-inference-layout --public-scores-only
+```
+
+该模式为默认配置，不需要未公开旧NPZ；输出仍不包含新生成的GT标签。若需要严格数组核对且已有旧NPZ，使用`--strict-arrays`。两种模式各自拒绝覆盖已有目录，缺输入在准备/推理前明确报错。目录约392.7MB；完整验证分别48.453/46.750秒，模型工作进程26.110/24.625秒。前两次导出缺清单/rtree的失败保留，不是模型性能失败。
+
+如果只需将已有新预测与公开表比较，可使用`compare_prediction_to_public_scores.py --baseline 新baseline.npz --alternate 新alternate.npz`。严格的完全相同条件没有放宽；未验证其他硬件、依赖版本或新机器的逐值一致性，不能静默降低门槛后宣称精确复现。
 
 ## 原GT功能重放
 

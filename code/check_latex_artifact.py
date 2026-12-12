@@ -1,4 +1,5 @@
 """Check all six compiled tables against the canonical frozen article source."""
+import argparse
 import hashlib
 import json
 import logging
@@ -10,7 +11,9 @@ from pypdf import PdfReader
 
 def main():
     logging.getLogger('pypdf').setLevel(logging.ERROR)
-    root=Path(__file__).resolve().parents[1];pdf=root/'runs/tex_font_route/compiled_ams/event_semantics_draft.pdf'
+    parser=argparse.ArgumentParser(description=__doc__);parser.add_argument('--editorial-update',action='store_true');parser.add_argument('--compact-references',action='store_true');args=parser.parse_args()
+    suffix=('_editorial' if args.editorial_update else '')+('_compact' if args.compact_references else '')
+    root=Path(__file__).resolve().parents[1];pdf=root/('runs/tex_font_route/compiled_ams'+suffix+'/event_semantics_draft.pdf')
     article=json.loads((root/'manuscripts/event_semantics_article_source.json').read_text())
     reader=PdfReader(pdf);text='\n'.join(page.extract_text() or '' for page in reader.pages)
     compact=lambda s:re.sub(r'\s+','',unicodedata.normalize('NFKD',s))
@@ -33,7 +36,7 @@ def main():
         'overfull_hbox':False,'underfull_hbox_retained':'Underfull \\hbox' in log,
         'pdf_sha256':hashlib.sha256(pdf.read_bytes()).hexdigest(),
         'scope':'Compiled PDF table transcription, key-token and log checks; not a scientific re-evaluation or visual inspection'}
-    out=root/'experiments/results/2026-12-12/latex_offline_fonts_ams/pdf_content_check.json'
+    out=root/('experiments/results/2026-12-12/latex_offline_fonts_ams'+suffix+'/pdf_content_check.json')
     out.write_text(json.dumps(report,indent=2));print(json.dumps(report))
 
 

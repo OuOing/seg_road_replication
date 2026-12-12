@@ -40,6 +40,10 @@
       "MaGRoad aggregates visual evidence along candidate paths [10], and occlusion-aware refinement uses confidence-adaptive sampling and difficult-pair optimization within SAM-Road++ [11]. Path evidence and confidence-guided connectivity are therefore established directions. We study their event interpretation and graph-edit consequences; our empirical controls do not reproduce those newer models or claim superiority over their published results."
     ],
     [
+      "paragraph",
+      "Our in-repository SegRoad pixel pipeline follows a mask and pixel-connectivity design inspired by Seg-Road [12]. It serves as a second diagnostic pipeline. Its training recipe and scores are specific to this repository; we do not claim to reproduce the original paper's complete benchmarking protocol or published weights."
+    ],
+    [
       "heading",
       "3. Events and fixed-population diagnostics"
     ],
@@ -614,6 +618,10 @@
       "The artifact includes original-ID geometry controls, matching-prefix preservation, bridge-effect tests, a 676-case nonempty histogram property check, phase guards, and a blocked-thread hard-download-deadline subprocess test. Actual-data Dijkstra, frozen-score replay, route-error boundary controls, and a two-node TOPO sampling counterexample complement those tests. A separate CPU-only public replay verifies all 99,301 OOD score rows, per-source metrics, decisions, and 39 graph conditions using only the versioned summary and compressed score table, without imagery, checkpoints, GT files, or CUDA. It verifies stored labels and graph construction rather than independently validating the labels. Source availability and original data permissions remain requirements for a submission artifact."
     ],
     [
+      "paragraph",
+      "We additionally reconstruct the exact frozen A4 and C checkpoint files from a 3.45 MB local delta and the pinned published initialization. File hashes and all model state tensors match. A fresh-process isolated-workspace replay of one viewed OOD tile reproduces all eight prediction arrays. A separate public-score-only run checks 25,832 score values while blocking access to private old prediction caches. Both use the same installed libraries and GPU; these are local delivery checks, not new-machine or geographic tests. The delta has not been publicly released pending distribution-rights confirmation."
+    ],
+    [
       "heading",
       "8. Conclusion"
     ],
@@ -677,6 +685,11 @@
       "Lingxin Xu et al.",
       "Occlusion-Aware Topology Refinement for Robust Road Graph Extraction from Satellite Imagery. Remote Sensing 18(18):3173, 2026.",
       "https://doi.org/10.3390/rs18183173"
+    ],
+    [
+      "Jingjing Tao et al.",
+      "Seg-Road: A Segmentation Network for Road Extraction Based on Transformer and CNN with Connectivity Structures. Remote Sensing 15(6):1602, 2023.",
+      "https://doi.org/10.3390/rs15061602"
     ]
   ]
 }

@@ -11,13 +11,14 @@ import zipfile
 
 
 def main():
-    parser=argparse.ArgumentParser(description=__doc__);parser.add_argument('--with-ams',action='store_true');args=parser.parse_args()
-    root=Path(__file__).resolve().parents[1];folder=root/'runs/tex_font_route';out=root/('experiments/results/2026-12-12/latex_offline_fonts'+('_ams' if args.with_ams else ''));out.mkdir(exist_ok=True)
+    parser=argparse.ArgumentParser(description=__doc__);parser.add_argument('--with-ams',action='store_true');parser.add_argument('--editorial-update',action='store_true');parser.add_argument('--compact-references',action='store_true');args=parser.parse_args()
+    suffix=('_ams' if args.with_ams else '')+('_editorial' if args.editorial_update else '')+('_compact' if args.compact_references else '')
+    root=Path(__file__).resolve().parents[1];folder=root/'runs/tex_font_route';out=root/('experiments/results/2026-12-12/latex_offline_fonts'+suffix);out.mkdir(exist_ok=True)
     if (out/'result.json').exists():raise FileExistsError('Retain the original offline font check')
     archive=folder/'lm.zip';partial=folder/'lm.zip.part'
     if not archive.exists():partial.replace(archive)
     if archive.stat().st_size>25_000_000:raise ValueError('Font archive download cap exceeded')
-    document=folder/'document';compiled=folder/('compiled_ams' if args.with_ams else 'compiled');document.mkdir(exist_ok=True);compiled.mkdir(exist_ok=True)
+    document=folder/'document';compiled=folder/('compiled'+suffix);document.mkdir(exist_ok=True);compiled.mkdir(exist_ok=True)
     extracted=[];total=0
     archives=[archive]
     if args.with_ams:
@@ -55,7 +56,7 @@ def main():
         'font_source':'https://mirrors.tuna.tsinghua.edu.cn/CTAN/fonts/lm.zip','font_package':'Latin Modern 2.005; CTAN observed version',
         'font_archive_bytes':archive.stat().st_size,'font_archive_sha256':hashlib.sha256(archive.read_bytes()).hexdigest(),
         'additional_archives':{p.name:{'bytes':p.stat().st_size,'sha256':hashlib.sha256(p.read_bytes()).hexdigest()} for p in archives[1:]},
-        'selected_font_files':len(extracted),'selected_font_bytes':total,'license_files':[n for n in extracted if 'LICENSE' in n.upper()],
+        'selected_font_files':len(extracted),'selected_font_bytes':total,'license_files':[n for n in extracted if 'LICENSE' in n.upper() or n.upper()=='OFL.TXT'],
         'network_disabled_by_only_cached':True,'budget_seconds':30,'wall_seconds':time.monotonic()-begin,
         'pdf_sha256':hashlib.sha256(pdf.read_bytes()).hexdigest() if pdf.exists() else None,
         'pdf_path':str(pdf.relative_to(root)).replace('\\','/') if pdf.exists() else None,

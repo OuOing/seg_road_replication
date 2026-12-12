@@ -1,0 +1,122 @@
+{
+  "all_passed": true,
+  "source": "ood_0",
+  "source_commit": "966f09aa28372f05bf0d16d111ada1adc3880c8c",
+  "input_manifest": [
+    {
+      "file": "best.pt",
+      "sha256": "4967d7b7a05463f0bbe4273af2c3403258c882aa31be21d9ff78385dfc6f61b9",
+      "bytes": 351340404
+    },
+    {
+      "file": "native_path_best.pt",
+      "sha256": "be9c168064aa984dc793e0831a123975c2cacefc8fa2250a5f03cea7161b8500",
+      "bytes": 1478549
+    },
+    {
+      "file": "region_0_sat.png",
+      "sha256": "53010ddf11f2313f27ae34d2ef1350174c4dcf7ca259943bebed78b1e3cad180",
+      "bytes": 9309619
+    }
+  ],
+  "worker": {
+    "source": "ood_0",
+    "baseline_context_error": 0.0,
+    "nodes": 2094,
+    "baseline_edges": 2038,
+    "seconds": 26.110000000000582,
+    "network_blocked": true,
+    "original_repository_reads_blocked": true,
+    "isolated_python_flag": true
+  },
+  "array_comparisons": [
+    {
+      "cache": "baseline.npz",
+      "array": "query_edges",
+      "dtype": "int64",
+      "shape": [
+        24941,
+        2
+      ],
+      "exact_equal": true
+    },
+    {
+      "cache": "baseline.npz",
+      "array": "edge_scores",
+      "dtype": "float32",
+      "shape": [
+        24941
+      ],
+      "exact_equal": true
+    },
+    {
+      "cache": "baseline.npz",
+      "array": "covered",
+      "dtype": "bool",
+      "shape": [
+        2048,
+        2048
+      ],
+      "exact_equal": true
+    },
+    {
+      "cache": "baseline.npz",
+      "array": "probability",
+      "dtype": "float32",
+      "shape": [
+        2048,
+        2048,
+        2
+      ],
+      "exact_equal": true
+    },
+    {
+      "cache": "baseline.npz",
+      "array": "points_rc",
+      "dtype": "int64",
+      "shape": [
+        2094,
+        2
+      ],
+      "exact_equal": true
+    },
+    {
+      "cache": "baseline.npz",
+      "array": "accepted_undirected_edges",
+      "dtype": "int64",
+      "shape": [
+        2038,
+        2
+      ],
+      "exact_equal": true
+    },
+    {
+      "cache": "alternate.npz",
+      "array": "query_edges",
+      "dtype": "int64",
+      "shape": [
+        24941,
+        2
+      ],
+      "exact_equal": true
+    },
+    {
+      "cache": "alternate.npz",
+      "array": "edge_scores",
+      "dtype": "float32",
+      "shape": [
+        24941
+      ],
+      "exact_equal": true
+    }
+  ],
+  "array_count": 8,
+  "all_values_exactly_equal": true,
+  "gt_accessed": false,
+  "network_bytes_downloaded": 0,
+  "workspace_bytes": 392704474,
+  "vendor_files_checked": 16,
+  "explicit_inference_extension_files": 51,
+  "wall_seconds": 48.4529999999977,
+  "scope": "Single viewed tile local engineering replay; new process/workspace with restored models, same installed libraries/GPU; not a new machine, fresh test or full benchmark"
+}

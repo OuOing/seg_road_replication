@@ -1,5 +1,7 @@
 # 道路提取复现与连接可靠性研究
 
+追加[恢复模型的独立目录重放](experiments/2026-12-12_isolated_prediction_results.md)：修复导出清单/rtree/相对路径依赖后，单幅完整影像8个输出数组与冻结参考一致；另在禁止旧NPZ读取时与公开表核对25,832分数，误差0。不是新机器或新数据成绩。正文已补实际Seg-Road引用和交付范围，仍为六表两图，科学分数不变；新版11页阅读版/12页LaTeX版均已检查。
+
 最新交付：[模型增量恢复](experiments/2026-12-12_model_delivery_results.md)用本地3.45MB包逐字节恢复冻结A4/C0，全部模型状态一致；权重尚未公开分发。[LaTeX编译](experiments/2026-12-12_latex_compile_results.md)通过国内CTAN字体和本地缓存完成，新增[12页LaTeX版](output/pdf/event_semantics_latex.pdf)，六表两图、89个表格数值与原稿一致，已逐页检查。原11页ReportLab版和科学分数未变。实际获取/重放层级见[资产交付说明](manuscripts/model_and_data_delivery.md)，书目与已有论文对照见[引用核对](manuscripts/reference_and_writing_audit.md)。
 
 本轮新增：[独立目录复算](experiments/2026-12-12_clean_replay_results.md)已完成。从固定Git对象导出的37文件、约9.72MB有限包重新解压后，两条公开CPU命令在阻止原仓库数据读取、torch导入和联网的检查下均通过；不依赖本机影像/GT/权重。复用已安装CPU依赖，总核查6.344秒。构建与使用见[复算交付说明](manuscripts/replay_artifact_guide.md)，科学分数与11页PDF未变。

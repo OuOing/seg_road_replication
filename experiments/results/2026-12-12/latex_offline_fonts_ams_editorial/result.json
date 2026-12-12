@@ -1,0 +1,29 @@
+{
+  "status": "completed",
+  "exit_code": 0,
+  "original_tex_sha256": "10ae9cd7bb0805e02608cd03d277979a8bcf432958daa64eca604d057bb3b5ad",
+  "derived_tex_sha256": "b788340224bc7b37784f01b6f202d544db7f36037a3ec33f31512471f28e7245",
+  "only_tex_edit": "Graphic search path extended to find the same two frozen figures from the isolated input directory",
+  "font_source": "https://mirrors.tuna.tsinghua.edu.cn/CTAN/fonts/lm.zip",
+  "font_package": "Latin Modern 2.005; CTAN observed version",
+  "font_archive_bytes": 18709543,
+  "font_archive_sha256": "71c48809cb50fbfe09c8eddaa251398957c7b243acdf69f7f807268f0d42c939",
+  "additional_archives": {
+    "amsfonts.zip": {
+      "bytes": 5834307,
+      "sha256": "aaab3930b952128b7ed65260144493eb3d88cb063b50da1f90272e23c7e08ba2"
+    }
+  },
+  "selected_font_files": 957,
+  "selected_font_bytes": 18383317,
+  "license_files": [
+    "GUST-FONT-LICENSE.TXT",
+    "OFL.txt"
+  ],
+  "network_disabled_by_only_cached": true,
+  "budget_seconds": 30,
+  "wall_seconds": 2.9690000000009604,
+  "pdf_sha256": "bf9e0b1018ba7750079b2e3d60f10fa985b8a49158088696548fa9d106b21365",
+  "pdf_path": "runs/tex_font_route/compiled_ams_editorial/event_semantics_draft.pdf",
+  "log_tail": "draft.tex:233: Underfull \\hbox (badness 6741) in paragraph at lines 232--233\nwarning: event_semantics_draft.tex:233: Underfull \\hbox (badness 10000) in paragraph at lines 232--233\nnote: Rerunning TeX because \"event_semantics_draft.aux\" changed ...\nwarning: event_semantics_draft.tex:232: Underfull \\hbox (badness 2865) in paragraph at lines 231--232\nwarning: event_semantics_draft.tex:233: Underfull \\hbox (badness 10000) in paragraph at lines 232--233\nwarning: event_semantics_draft.tex:233: Underfull \\hbox (badness 6741) in paragraph at lines 232--233\nwarning: event_semantics_draft.tex:233: Underfull \\hbox (badness 10000) in paragraph at lines 232--233\nwarning: warnings were issued by the TeX engine; use --print and/or --keep-logs for details.\nnote: Running xdvipdfmx ...\nwarning: Couldn't open font map file \"ckx.map\".\nwarning: Failed to load AGL file \"pdfglyphlist.txt\"...\nwarning: Failed to load AGL file \"glyphlist.txt\"...\nnote: Writing `C:\\Users\\21373\\Documents\\Codex\\2026-08-16\\https-github-com-ouoing-seg-road\\seg_road_replication\\runs\\tex_font_route\\compiled_ams_editorial\\event_semantics_draft.pdf` (566.595703125 KiB)\nnote: Writing `C:\\Users\\21373\\Documents\\Codex\\2026-08-16\\https-github-com-ouoing-seg-road\\seg_road_replication\\runs\\tex_font_route\\compiled_ams_editorial\\event_semantics_draft.log` (12.3388671875 KiB)\nnote: Not writing `event_semantics_draft.out`: it would be empty.\nnote: Writing `C:\\Users\\21373\\Documents\\Codex\\2026-08-16\\https-github-com-ouoing-seg-road\\seg_road_replication\\runs\\tex_font_route\\compiled_ams_editorial\\event_semantics_draft.aux` (3.30078125 KiB)\n"
+}

@@ -19,7 +19,10 @@
     "37-file Git-byte reviewer export and guarded fresh-process public replay; 5 integrity tests",
     "3.45MB local delta reconstructs byte-exact A4/C0; all229 model and42 head state tensors equal; five delivery tests",
     "Sixteen pinned vendor files freshly hash-verified;95-source roles and13-tile asset inventory",
-    "Independent CTAN font route and offline12-page LaTeX build; all89 table cells and all12 rendered pages checked"
+    "Independent CTAN font route and offline12-page LaTeX build; all89 table cells and all12 rendered pages checked",
+    "Single viewed tile inference with restored A4/C0 in a new local directory and isolated process: eight arrays exactly equal",
+    "Separate public-score mode blocks private old NPZ reads: 12,916 queries and25,832 scores exactly equal; three comparator tests",
+    "Current 12-reference manuscript: Seg-Road source added; 11-page reading and12-page LaTeX final artifacts visually checked without changing six scientific tables"
   ],
   "external_confirmation": {
     "state": "completed_frozen_role_confirmation_geographic_independence_unknown",
@@ -57,7 +60,7 @@
     "files": 37,
     "zip_bytes": 9715036,
     "record": "clean_replay/validation.json",
-    "remaining": "Full training/GT-distance reproduction and raw asset/model delivery; installed CPU dependencies were reused"
+    "remaining": "Bundle remains frozen at3872282 rather than current editorial manuscript. Full training/GT-distance reproduction, new-machine validation and raw asset/model distribution remain; installed CPU dependencies were reused"
   },
   "model_delivery": {
     "state": "byte_exact_local_delta_verified_not_publicly_released",
@@ -68,7 +71,19 @@
   "latex_delivery": {
     "state": "generic_article_compiled_and_visually_checked",
     "pages": 12,
-    "record": "latex_offline_fonts_ams/pdf_content_check.json",
+    "record": "latex_offline_fonts_ams_editorial_compact/pdf_content_check.json",
+    "references": 12,
+    "pdf_sha256": "6401a82b95ca46cd9387af6e8c9068905194ec492f09d92dc1a5ab67f6cd4335",
     "venue_template_verified": false
+  },
+  "single_tile_inference_delivery": {
+    "state": "same_machine_isolated_workspace_and_process_verified",
+    "strict_array_record": "isolated_prediction_complete/validation.json",
+    "public_score_record": "isolated_prediction_complete_public/validation.json",
+    "exact_array_count": 8,
+    "exact_public_score_count": 25832,
+    "public_mode_private_prediction_reads_blocked": true,
+    "new_gt_or_training": false,
+    "remaining": "Uses existing local assets, installed libraries and GPU; not a new machine, complete13-tile replay or independent scientific test"
   }
 }

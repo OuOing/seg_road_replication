@@ -1,0 +1,10 @@
+{
+  "all_passed": true,
+  "source": "ood_0",
+  "public_queries_compared": 12916,
+  "score_values_compared": 25832,
+  "nodes": 2094,
+  "baseline_edges": 2038,
+  "maximum_absolute_score_error": 0.0,
+  "scope": "New edge scores against public frozen score rows; no GT event recomputation or private original NPZ required"
+}
