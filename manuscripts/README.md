@@ -2,7 +2,7 @@
 
 英文研究稿已形成完整的初稿结构：摘要、问题与相关工作、事件定义、受控协议、正负结果、限制、复现与结论。当前不是可直接投稿版本，作者、单位与目标刊会尚未填写。
 
-- [英文 PDF](../output/pdf/event_semantics_draft.pdf)：9 页、四表两图，逐页目视检查记录见 [visual_review.json](../output/pdf/visual_review.json)。
+- [英文 PDF](../output/pdf/event_semantics_draft.pdf)：10 页、五表两图、11项参考，逐页目视检查记录见 [visual_review.json](../output/pdf/visual_review.json)。
 - [可编辑 LaTeX](event_semantics_draft.tex) 与 [结构化正文](event_semantics_article_source.json)：由同一构建脚本导出。
 - [中文研究稿](road_graph_reliability_draft.md)：更完整的研究过程与证据边界。
 - [首次写论文与下一步门槛](../notes/17_first_paper_evidence_and_submission.md)：推荐先读，区分当前实证贡献与未来方法创新。
@@ -28,7 +28,7 @@ pdftoppm -r 110 -png output/pdf/event_semantics_draft.pdf tmp/pdfs/english-revie
 python code/audit_manuscript_evidence.py
 ```
 
-当前 [证据审查](../experiments/results/2026-12-11/manuscript_evidence/audit.json)重算 52 组 AP/Brier、核对 63 个表格数值，最大误差为零；同时核对观测/未知角色、旧有限恢复联合正例49/8和有正距离收益的48/8。该检查不覆盖正文中的每一句数字叙述，不能代替科学审稿。
+当前 [证据审查](../experiments/results/2026-12-11/manuscript_evidence/audit.json)重算 52 组 AP/Brier、核对 73 个表格数值，分数误差为零；同时核对观测/未知角色、旧有限恢复联合正例49/8、有正距离收益的48/8及新增共同控制表。共同控制距离与28组独立连通计数另有实际复算，不能把表格转写核对称作独立重算全部距离。该检查不覆盖正文中的每一句数字叙述，不能代替科学审稿。
 
 ## 正文范围
 

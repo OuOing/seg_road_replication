@@ -1,11 +1,10 @@
 {
   "pdf_sha256_verified": true,
-  "pdf_sha256": "d08bbb9aaecd15c2e8289b0a2f1e5ff39dae338b443393f7d84776ea93d1cd8d",
-  "pages": 9,
-  "all_numeric_table_cells_found_in_pdf": true,
-  "reference_and_citation_pairs": 9,
-  "figure_assets_exist": true,
+  "pdf_sha256": "c00a5a7e1261e5e398ced5fb2b55f7b41ae6fba21fb65f5c3c4c0d3d132ac4db",
+  "pages": 10,
   "visual_review_hash_matches": true,
-  "latex_compiled": false,
-  "raw_score_replay": "52 AP/Brier pairs and 63 table values verified separately in manuscript_evidence/audit.json"
+  "references_and_citations": 11,
+  "tables": 5,
+  "raw_table_checks": "52 AP/Brier pairs,73 numeric entries plus28 independent component counters",
+  "latex_compiled": false
 }

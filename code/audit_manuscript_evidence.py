@@ -52,8 +52,8 @@ def main():
 
     article = read('manuscripts/event_semantics_article_source.json')
     tables = [value['rows'] for kind, value in article['blocks'] if kind == 'table']
-    if len(tables) != 4:
-        raise ValueError('Expected the four frozen manuscript tables')
+    if len(tables) != 5:
+        raise ValueError('Expected the five frozen manuscript tables')
     path_models = ['baseline', 'matched_platt', 'matched_geometry', 'native_path']
     path_results = []
     path_sources = []
@@ -183,9 +183,18 @@ def main():
                   sum(row['label4'] == '1' for row in finite), sum(row['label4'] == '1' for row in gain)]
         if tables[3][index][1:] != [str(value) for value in values]:
             raise ValueError(f'Table 4 event counts do not replay: {directory}')
-    report = {'scope': 'Frozen-score replay only; no fitting, images, weights, new GT or OOD access',
+    shared = read('experiments/results/2026-12-12/common_control_context/summary.json')
+    assert shared['all_fourteen_completed'] and shared['previous_populations_selections_and_outcomes_replayed']
+    for index, model in enumerate(('SegRoad','SAM_Road'),1):
+        items = [r['outcomes'][model] for r in shared['records']]
+        expected = [f'{sum(r[key] for r in items)/14:.6f}' for key in
+                    ('baseline_mean_clipped_error','after_mean_clipped_error','mean_distance_error_improvement')]
+        expected += [str(sum(r['new_false_reachable_pairs'] for r in items)),str(sum(r['maximum_loss']>1e-8 for r in items))+'/14']
+        assert tables[4][index][1:] == expected
+        assert all(r['independent_component_counter_passed'] for r in items)
+    report = {'scope': 'Frozen-score replay and common-control table transcription; no fitting, images, weights, new GT or OOD access',
               'all_passed': True, 'metric_pairs_replayed': len(comparisons),
-              'numeric_table_cells_verified': 63, 'maximum_absolute_metric_error':
+              'numeric_table_cells_verified': 73, 'common_control_table_checks': True, 'maximum_absolute_metric_error':
                   max(max(item['absolute_error'].values()) for item in comparisons),
               'bridge_populations': conjunction, 'comparisons': comparisons,
               'inputs_sha256': inputs, 'wall_seconds': time.monotonic() - started}

@@ -1,0 +1,7 @@
+{
+  "phase": "HEAD",
+  "status": "hard_deadline_exceeded",
+  "budget_seconds": 12,
+  "verified_records": [],
+  "reason": "Acquisition process exceeded its budget, including response-open stalls"
+}

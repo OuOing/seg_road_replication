@@ -1,10 +1,9 @@
 {
   "pdf": "output\\pdf\\event_semantics_draft.pdf",
-  "pages": 9,
-  "characters": 28990,
-  "word_count_approx": 4033,
-  "status": "Text checks passed; separate nine-page visual review and SHA256 verification completed",
+  "pages": 10,
+  "characters": 32217,
+  "word_count_approx": 4466,
+  "status": "Text checks and all-ten-page visual review completed",
   "source": "manuscripts/event_semantics_article_source.json",
-  "review": "output/pdf/visual_review.json",
-  "artifact_checks": "output/pdf/artifact_checks.json"
+  "review": "output/pdf/visual_review.json"
 }

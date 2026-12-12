@@ -36,6 +36,10 @@
       "LineGraph2Road explicitly reasons about global connectivity and non-planar overpasses [8]; graph-level structural reasoning is not a new direction introduced by our graph-context control. Earlier work by Citraro and colleagues analyzes road-metric inconsistencies and error sensitivity [9]. Our focus is narrower: which event a connection score targets, how an edit interacts with a fixed baseline state, and which matched controls can observe that effect."
     ],
     [
+      "paragraph",
+      "MaGRoad aggregates visual evidence along candidate paths [10], and occlusion-aware refinement uses confidence-adaptive sampling and difficult-pair optimization within SAM-Road++ [11]. Path evidence and confidence-guided connectivity are therefore established directions. We study their event interpretation and graph-edit consequences; our empirical controls do not reproduce those newer models or claim superiority over their published results."
+    ],
+    [
       "heading",
       "3. Events and fixed-population diagnostics"
     ],
@@ -445,6 +449,62 @@
     ],
     [
       "heading",
+      "5.7. Two frozen pipelines on common reference controls"
+    ],
+    [
+      "paragraph",
+      "A later development diagnostic reuses SegRoad probability maps and stored routes, alongside SAM-Road native predictions. Both graphs are restricted to the same coverage rectangle and reference identities. SegRoad matches incident foreground pixels within four meters; SAM-Road retains node-first matching with edge fallback. Of 8,474 original reference nodes, 7,036 and 3,562 are matchable respectively, with 3,381 in common. Each pipeline retains its own fixed endpoint costs. The other 5,093 nodes remain outside this comparison, not certified safe."
+    ],
+    [
+      "paragraph",
+      "The source order and expansion gate are prewritten. Three sources pass population, identity and timing checks, allowing all fourteen already viewed sources. For each source, K is the minimum of twenty and the sizes of the two frozen candidate pools. SegRoad ranks its stored, originally disconnected routes by the existing ternary score; SAM-Road ranks originally rejected cross-component candidates by C. Both add their top K simultaneously, totaling 247 each. This forced-budget counterfactual is not the earlier confidence-threshold or forest policy. Candidate generators, path lengths, baseline graphs and training procedures differ, so it does not isolate an architecture or scoring-head effect."
+    ],
+    [
+      "table",
+      {
+        "caption": "Table 5. Common-control set additions on fourteen development sources. Error and gain are source-macro clipped relative route-length errors; positive gain can coexist with added harm.",
+        "rows": [
+          [
+            "Pipeline",
+            "Before error",
+            "After error",
+            "Net gain",
+            "New false pairs",
+            "Harm sources"
+          ],
+          [
+            "SegRoad pixels",
+            "0.812945",
+            "0.800042",
+            "0.012903",
+            "0",
+            "6/14"
+          ],
+          [
+            "SAM-Road native",
+            "0.678015",
+            "0.567630",
+            "0.110386",
+            "154",
+            "12/14"
+          ]
+        ],
+        "widths": [
+          110,
+          72,
+          72,
+          72,
+          85,
+          64
+        ]
+      }
+    ],
+    [
+      "paragraph",
+      "Finite reachable pairs recovered are 7,953 and 71,496. Both pipelines improve mean route error while introducing additional shortening on six and twelve sources respectively; SAM-Road also adds 154 false-reachable pairs. Only eight sources contain reference-disconnected pairs in this common population, so zero such errors for SegRoad is not a whole-network guarantee. All 28 pipeline/source false-pair counts agree with an independent component-histogram counter. Zero-addition, fixed-prefix, distance-symmetry and monotonicity checks pass. The context replay preserves the original selected paths and controls. This extends the observed failure mode across pipelines, but uses the same development sources and does not establish geographic generalization."
+    ],
+    [
+      "heading",
       "6. Limitations and practical implications"
     ],
     [
@@ -525,6 +585,16 @@
       "Leonardo Citraro, Mateusz Kozinski, and Pascal Fua.",
       "Towards Reliable Evaluation of Algorithms for Road Network Reconstruction from Aerial Images. ECCV, 2020.",
       "https://www.ecva.net/papers/eccv_2020/papers_ECCV/papers/123730698.pdf"
+    ],
+    [
+      "Wenfei Guan et al.",
+      "Beyond Endpoints: Path-Centric Reasoning for Vectorized Off-Road Network Extraction. arXiv:2512.10416, 2025; revised 2026.",
+      "https://arxiv.org/abs/2512.10416"
+    ],
+    [
+      "Lingxin Xu et al.",
+      "Occlusion-Aware Topology Refinement for Robust Road Graph Extraction from Satellite Imagery. Remote Sensing 18(18):3173, 2026.",
+      "https://doi.org/10.3390/rs18183173"
     ]
   ]
 }
