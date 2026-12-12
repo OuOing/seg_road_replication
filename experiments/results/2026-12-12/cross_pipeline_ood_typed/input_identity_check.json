@@ -1,0 +1,28 @@
+{
+  "all_passed": true,
+  "scientific_inputs_against_commit": "a51d4e75fa69c2ead98d6d09e2a67e93d703abac",
+  "entries": [
+    {
+      "file": "experiments/results/2026-12-07/tolerance_models/summary.json",
+      "sha256_actual_bytes": "39564d553a5497851edee61b024b1159a27266d6a747d88240c4a4a0366ec884",
+      "git_a51_content_identical": true
+    },
+    {
+      "file": "experiments/results/2026-12-11/ood_holdout/candidates.csv.gz",
+      "sha256_actual_bytes": "139a3c8be2730ba08c97f4ea72119531d3eead9ed3a76f1804bcc81b45c45601",
+      "git_a51_content_identical": true
+    },
+    {
+      "file": "experiments/results/2026-12-11/ood_holdout/summary.json",
+      "sha256_actual_bytes": "64bee1aef434a29c9ad0e32168af85ac4719b92659bbb0e84c4b32d9bf10003f",
+      "git_a51_content_identical": true
+    },
+    {
+      "file": "experiments/results/2026-12-11/ood_holdout/protocol.json",
+      "sha256_actual_bytes": "c8ee2de01d5bd0980b0de9913eaa2d152fb64ddf5eca3b6157cb02e54c217f4f",
+      "git_a51_content_identical": true
+    }
+  ],
+  "evaluation_helper_exact_hash_checked": true,
+  "note": "Final source/input identity verification, no new inference or fitted parameters"
+}

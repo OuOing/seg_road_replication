@@ -2,14 +2,14 @@
 
 英文研究稿已形成完整的初稿结构：摘要、问题与相关工作、事件定义、受控协议、正负结果、限制、复现与结论。当前不是可直接投稿版本，作者、单位与目标刊会尚未填写。
 
-新增[有限复算包指南](replay_artifact_guide.md)：固定Git提交的37文件独立解包后，公开分数/效果两条CPU命令在原仓库读取、torch及网络防护下均通过。它补的是交付核验，11页稿件与科学分数未改；不称为新安装环境、完整训练或GT复现。
+新增[有限复算包指南](replay_artifact_guide.md)：固定旧3872282提交的37文件独立解包后，公开分数/效果两条CPU命令在原仓库读取、torch及网络防护下均通过。该包保留当时稿件；本轮当前正文另已补5.10两管线13图诊断及三地来源限制，不将旧包称为最新正文。
 
-- [英文 PDF](../output/pdf/event_semantics_draft.pdf)：六表两图、11项参考，最终页数和逐页目视检查记录见 [visual_review.json](../output/pdf/visual_review.json)。
+- [英文 PDF](../output/pdf/event_semantics_draft.pdf)：六表两图、12项参考，最终页数和逐页目视检查记录见 [visual_review.json](../output/pdf/visual_review.json)。
 - [可编辑 LaTeX](event_semantics_draft.tex) 与 [结构化正文](event_semantics_article_source.json)：由同一构建脚本导出。
 - [中文研究稿](road_graph_reliability_draft.md)：更完整的研究过程与证据边界。
 - [首次写论文与下一步门槛](../notes/17_first_paper_evidence_and_submission.md)：推荐先读，区分当前实证贡献与未来方法创新。
 
-主PDF由ReportLab直接排版，**不是由LaTeX文件编译所得**。[12页实际LaTeX编译版](../output/pdf/event_semantics_latex.pdf)已通过离线字体补全生成并逐页检查，见[独立目视记录](../output/pdf/latex_visual_review.json)和[编译报告](../experiments/2026-12-12_latex_compile_results.md)。最新版共12项参考，补上Seg-Road实际来源并记录模型/预测交付核查；六表和科学分数未改，89个表格数值逐行匹配。两种排版引擎和页数分别保留，不把通用article排版当作目标刊模板验证。
+主PDF由ReportLab直接排版，**不是由LaTeX文件编译所得**。[13页实际LaTeX编译版](../output/pdf/event_semantics_latex.pdf)已通过离线字体补全生成并检查，见[独立目视记录](../output/pdf/latex_visual_review.json)和[编译报告](../experiments/2026-12-12_latex_compile_results.md)。最新版共12项参考，补上Seg-Road实际来源、模型交付和两管线13图补充诊断；六表89数值保持不变，新增234距离数值单独核验。11页阅读版仅收紧参考间距避免孤立末条。两种排版引擎和页数分别保留，不把通用article排版当作目标刊模板验证。
 
 模型与完整资产依赖见[交付说明](model_and_data_delivery.md)；仓库四篇已有论文的书目/写作对照见[来源核查](reference_and_writing_audit.md)。
 

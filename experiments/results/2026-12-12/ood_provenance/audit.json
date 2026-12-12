@@ -1,0 +1,92 @@
+{
+  "date_local": "2026-12-12",
+  "scientific_source_commit": "a51d4e75fa69c2ead98d6d09e2a67e93d703abac",
+  "retained_github_documents": [
+    {
+      "url": "https://raw.githubusercontent.com/earth-insights/samroadplus/44c6e7bcdabf1abb0bcf84c75194dc9a48731bf2/README.md",
+      "utf8_bytes": 5611,
+      "sha256": "789754adf6cb0dae5fa082ed164e3286445991dfe07fcaf077cd74881aaec547"
+    },
+    {
+      "url": "https://api.github.com/repos/earth-insights/samroadplus/git/trees/44c6e7bcdabf1abb0bcf84c75194dc9a48731bf2?recursive=1",
+      "utf8_bytes": 7111,
+      "sha256": "e7b898e812b339747a891f71665761662aacdaa98424f9da74a21fa82078be51"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/htcr/sam_road/04b67c503f120ecff2b2dc5a2041ea6d300e306a/README.md",
+      "utf8_bytes": 3584,
+      "sha256": "0898115b9f153e42200aa8f93027d4abd2267c581b0bc3329a125cf21e88ebcf"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/facebookresearch/segment-anything/main/README.md",
+      "utf8_bytes": 9621,
+      "sha256": "cab2c4900910c9e4afd64833f57d106b8fc1a27fca963d4439ae5b8f94cdbce1"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/xiaofei-guan/MaGRoad/765c8786d756e0b63d5385e3ddcc44f05e1dfa5f/README.md",
+      "utf8_bytes": 8168,
+      "sha256": "22c2d094d3be2ecc05b2d17c244a4f844b0237392c44d4fcf6cbed6b5cf08be0"
+    },
+    {
+      "url": "https://api.github.com/repos/xiaofei-guan/MaGRoad/git/trees/765c8786d756e0b63d5385e3ddcc44f05e1dfa5f?recursive=1",
+      "utf8_bytes": 41751,
+      "sha256": "f0a1fdcd31647227e50c2ea977f531a3b48ff72509f3a3c847a3d8dd63667fd0"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/facebookresearch/segment-anything/6fdee8f2727f4506cfbbe553e23b895e27956588/README.md",
+      "utf8_bytes": 8488,
+      "sha256": "233748215bfcbbe467d768f11ec3189415a2bea14364a05373b4cc00247e728e"
+    },
+    {
+      "url": "https://api.github.com/repos/earth-insights/samroadplus/contents/dataset.py?ref=44c6e7bcdabf1abb0bcf84c75194dc9a48731bf2",
+      "utf8_bytes": 17411,
+      "sha256": "9ca0df82cbf0f6a84b10ec448ada6623edcb56026e9aedeb4dccba99d1f2ec47"
+    }
+  ],
+  "raw_local_snapshot_bytes": 108760,
+  "raw_local_snapshot_sha256": "5aa7ef7080af7a7cc077782a677fec85967a975bbe7fae5ebef13fb373f9e542",
+  "publisher_reported_ood_city_set": [
+    "Hong Kong",
+    "Shenzhen",
+    "Lucerne"
+  ],
+  "city_set_reference": "https://arxiv.org/html/2411.16733v1#S3",
+  "publisher_role_excludes_own_globalscale_train": true,
+  "selected_tile_count": 13,
+  "verified_tile_city_count": 0,
+  "selected_tiles_cover_all_three_cities": null,
+  "wildroad_geographic_independence_verified": false,
+  "foundation_pretraining_exposure_verified": false,
+  "new_images_labels_models_or_training": 0,
+  "transport": {
+    "records": [
+      {
+        "url": "https://huggingface.co/datasets/gaetanbahl/Global-Scale-Road-Dataset/raw/b5636d6b44968ac811827713e56ce5ca0aafdb43/README.md",
+        "local_file": "runs/ood_provenance_audit/mirror_card.md",
+        "transport": "existing local proxy",
+        "returncode": 28,
+        "seconds": 1.063,
+        "stderr": "curl: (28) Failed to connect to huggingface.co:443 over proxy 127.0.0.1 after 1011 ms: Could not connect to server\r\n"
+      },
+      {
+        "url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Yin_Towards_Satellite_Image_Road_Graph_Extraction_A_Global-Scale_Dataset_and_CVPR_2025_paper.pdf",
+        "local_file": "runs/ood_provenance_audit/cvpr_paper.pdf",
+        "transport": "direct IPv4",
+        "returncode": 6,
+        "seconds": 0.063,
+        "stderr": "curl: (6) Could not resolve host: openaccess.thecvf.com\r\n"
+      },
+      {
+        "url": "https://openaccess.thecvf.com/content/CVPR2025/supplemental/Yin_Towards_Satellite_Image_CVPR_2025_supplemental.pdf",
+        "local_file": "runs/ood_provenance_audit/cvpr_supplement.pdf",
+        "transport": "direct IPv4",
+        "returncode": 6,
+        "seconds": 0.063,
+        "stderr": "curl: (6) Could not resolve host: openaccess.thecvf.com\r\n"
+      }
+    ],
+    "wall_seconds": 1.078,
+    "new_images_labels_or_models": 0
+  },
+  "scope": "Bounded published-provenance audit, not an exhaustive source crawl, zero-leakage proof or independent test"
+}

@@ -1,6 +1,6 @@
 {
   "pdf_sha256_verified": true,
-  "pdf_sha256": "4d407330b2a783b500d265c196b8622e234add561bf05d6fa8d1ae6c52cb4249",
+  "pdf_sha256": "857b20cd34981cdc1d5d58c2882a11c3492f066dff6624cd54cd390ccde05831",
   "pages": 11,
   "visual_review_hash_matches": true,
   "references_and_citations": 12,
@@ -9,9 +9,12 @@
   "latex_compiled": true,
   "ood_bridge_supplementary_ap_checks": 3,
   "ood_bridge_nonempty_actual_graph_checks": 65,
-  "latex_pdf_sha256": "6401a82b95ca46cd9387af6e8c9068905194ec492f09d92dc1a5ab67f6cd4335",
-  "latex_pdf_pages": 12,
+  "latex_pdf_sha256": "de6cb6768363e7e3a56a4095bdb38892ac30dc7ce84f49e0fe58708b74a138d0",
+  "latex_pdf_pages": 13,
   "latex_pdf_visual_review_hash_matches": true,
   "isolated_prediction_arrays_exact": 8,
-  "isolated_public_score_values_exact": 25832
+  "isolated_public_score_values_exact": 25832,
+  "posthoc_cross_pipeline_distance_values_verified": 234,
+  "posthoc_cross_pipeline_sam_path_labels_verified": 520,
+  "posthoc_cross_pipeline_component_counters_verified": 26
 }

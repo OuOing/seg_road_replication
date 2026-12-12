@@ -11,8 +11,8 @@ from pypdf import PdfReader
 
 def main():
     logging.getLogger('pypdf').setLevel(logging.ERROR)
-    parser=argparse.ArgumentParser(description=__doc__);parser.add_argument('--editorial-update',action='store_true');parser.add_argument('--compact-references',action='store_true');args=parser.parse_args()
-    suffix=('_editorial' if args.editorial_update else '')+('_compact' if args.compact_references else '')
+    parser=argparse.ArgumentParser(description=__doc__);parser.add_argument('--editorial-update',action='store_true');parser.add_argument('--compact-references',action='store_true');parser.add_argument('--cross-pipeline-update',action='store_true');args=parser.parse_args()
+    suffix=('_editorial' if args.editorial_update else '')+('_compact' if args.compact_references else '')+('_cross_pipeline' if args.cross_pipeline_update else '')
     root=Path(__file__).resolve().parents[1];pdf=root/('runs/tex_font_route/compiled_ams'+suffix+'/event_semantics_draft.pdf')
     article=json.loads((root/'manuscripts/event_semantics_article_source.json').read_text())
     reader=PdfReader(pdf);text='\n'.join(page.extract_text() or '' for page in reader.pages)
@@ -28,6 +28,9 @@ def main():
     assert cells==89 and all(f'Figure{i}:' in flat for i in (1,2))
     for token in ('99,301','15,221','9,955','5,266','0.4358','0.3666','1,057','6,355','3,546'):
         assert token in text
+    if args.cross_pipeline_update:
+        for token in ('2,807','26,943','0.963643','0.961065','0.583227','0.561921','20,236','10.4%'):
+            assert token in text
     assert '[?]' not in text and '\ufffd' not in text
     log=(pdf.parent/'event_semantics_draft.log').read_text(encoding='utf-8',errors='replace')
     assert 'undefined references' not in log.lower() and 'overfull \\hbox' not in log.lower()

@@ -64,6 +64,8 @@ python code/prepare_wildroad_training.py --allow-incomplete-archive
 
 Global-Scale镜像固定revision `b5636d6b44968ac811827713e56ce5ca0aafdb43`。13个ID、每个影像/GT的路径、大小和发布哈希在`experiments/results/2026-12-11/ood_holdout/protocol.json`，交付清单也保留这些字段。该13图已经查看，今后不能视为新方法的未见测试。
 
+原论文明确130图OOD整体来自香港、深圳、卢塞恩；当前没有所选13图的逐图城市/范围映射，也未排除与WildRoad和基础预训练的重叠。空缺字段清单在`experiments/results/2026-12-12/ood_provenance/tile_provenance.csv`；空字段是待核实，不是没有重叠的证据。[核查报告](../experiments/2026-12-12_ood_provenance_audit_results.md)限定已访问资料和失败通道。
+
 历史`acquire_ood_curl.py`和`run_ood_holdout.py`会因已有冻结清单/summary而拒绝覆盖；直接克隆仓库后，保护文件存在也可能阻止重新获取。不要删除已提交证据来强行重跑。新增单图独立工作区入口已验证；完整13图/训练的新机器流程仍未完成。
 
 ## 单图独立工作区重放

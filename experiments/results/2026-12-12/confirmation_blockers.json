@@ -22,7 +22,10 @@
     "Independent CTAN font route and offline12-page LaTeX build; all89 table cells and all12 rendered pages checked",
     "Single viewed tile inference with restored A4/C0 in a new local directory and isolated process: eight arrays exactly equal",
     "Separate public-score mode blocks private old NPZ reads: 12,916 queries and25,832 scores exactly equal; three comparator tests",
-    "Current 12-reference manuscript: Seg-Road source added; 11-page reading and12-page LaTeX final artifacts visually checked without changing six scientific tables"
+    "Current 12-reference manuscript: Seg-Road source added; 11-page reading and12-page LaTeX final artifacts visually checked without changing six scientific tables",
+    "Published-provenance audit identifies Hong Kong/Shenzhen/Lucerne OOD pool; no selected-tile city mapping or complete training-exposure proof obtained",
+    "Post-hoc13-tile two-pipeline fixed additions on2807 common controls:26 independent counters,234 distance values and520 SAM path labels checked",
+    "Updated manuscript5.10 and provenance limits; final11-page reading/13-page LaTeX PDFs visually checked"
   ],
   "external_confirmation": {
     "state": "completed_frozen_role_confirmation_geographic_independence_unknown",
@@ -35,7 +38,8 @@
     "source_count": 13,
     "primary_evaluation": "../2026-12-11/ood_holdout/summary.json",
     "replay": "ood_replay/summary.json",
-    "remaining_constraint": "Systematic 13/130 publisher OOD subset; geographic/pretraining independence unverified; viewed after this evaluation"
+    "remaining_constraint": "Systematic13/130 subset from publisher-described Hong Kong/Shenzhen/Lucerne pool; no verified selected-tile city mapping or WildRoad/foundation pretraining independence; viewed after evaluation",
+    "provenance_audit": "ood_provenance/audit.json"
   },
   "human_annotation_validity": {
     "state": "requires_actual_reviewers",
@@ -70,10 +74,10 @@
   },
   "latex_delivery": {
     "state": "generic_article_compiled_and_visually_checked",
-    "pages": 12,
-    "record": "latex_offline_fonts_ams_editorial_compact/pdf_content_check.json",
+    "pages": 13,
+    "record": "latex_offline_fonts_ams_editorial_compact_cross_pipeline/pdf_content_check.json",
     "references": 12,
-    "pdf_sha256": "6401a82b95ca46cd9387af6e8c9068905194ec492f09d92dc1a5ab67f6cd4335",
+    "pdf_sha256": "de6cb6768363e7e3a56a4095bdb38892ac30dc7ce84f49e0fe58708b74a138d0",
     "venue_template_verified": false
   },
   "single_tile_inference_delivery": {
@@ -85,5 +89,18 @@
     "public_mode_private_prediction_reads_blocked": true,
     "new_gt_or_training": false,
     "remaining": "Uses existing local assets, installed libraries and GPU; not a new machine, complete13-tile replay or independent scientific test"
+  },
+  "cross_pipeline_ood": {
+    "state": "all13_viewed_tiles_completed_posthoc_not_new_independent_test",
+    "record": "cross_pipeline_ood_typed/summary.json",
+    "verification": "cross_pipeline_ood_typed/verification.json",
+    "common_controls": 2807,
+    "clipped_original_controls": 26943,
+    "added_paths_each": 260,
+    "new_false_pairs": {
+      "SegRoad": 22,
+      "SAM_Road": 227
+    },
+    "remaining": "Only10.4% common coverage; no human validity review, geographic independence or architecture-only attribution"
   }
 }

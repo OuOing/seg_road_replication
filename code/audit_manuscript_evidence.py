@@ -224,12 +224,34 @@ def main():
     assert sum(r['label4']=='1' for r in observed)==107
     bridge_validation=read('experiments/results/2026-12-12/ood_bridge_grouped/nonempty_dijkstra_validation.json')
     assert bridge_validation['all_passed'] and bridge_validation['additional_nonempty_checks']==65
+    cross = read('experiments/results/2026-12-12/cross_pipeline_ood_typed/summary.json')
+    cross_check = read('experiments/results/2026-12-12/cross_pipeline_ood_typed/verification.json')
+    assert cross['all_thirteen_completed'] and cross_check['all_passed']
+    assert cross_check['functional_values_checked']==234 and cross_check['maximum_absolute_metric_error']==0
+    assert cross_check['selected_sam_path_labels_compared_to_frozen_public_csv']==520
+    assert sum(r['common_controls'] for r in cross['records'])==2807
+    assert sum(r['clipped_original_nodes'] for r in cross['records'])==26943
+    assert sum(r['accepted_each'] for r in cross['records'])==260
+    cross_text=' '.join(v for kind,v in article['blocks'] if kind=='paragraph' and
+                        ('2,807 common' in v or 'Only about 10.4%' in v))
+    for name,recovered,incorrect,shortened,damaged in [('SegRoad',1574,22,6,7),('SAM_Road',20236,227,9,10)]:
+        outcomes=[r['outcomes'][name] for r in cross['records']]
+        assert sum(r['recovered_positive_pairs'] for r in outcomes)==recovered
+        assert sum(r['new_false_reachable_pairs'] for r in outcomes)==incorrect
+        assert sum(r['maximum_shortening_loss']>1e-8 for r in outcomes)==shortened
+        assert sum(r['maximum_loss']>1e-8 for r in outcomes)==damaged
+        assert all(r['independent_component_counter_passed'] for r in outcomes)
+        for key in ('baseline_mean_clipped_error','after_mean_clipped_error'):
+            assert f'{np.mean([r[key] for r in outcomes]):.6f}' in cross_text
+    assert '10.4%' in cross_text and '1,574 and 20,236' in cross_text and '22 and 227' in cross_text
     report = {'scope': 'Frozen-score replay including completed OOD scores and common-control table transcription; no fitting, images, weights or GT access',
               'all_passed': True, 'metric_pairs_replayed': len(comparisons),
               'numeric_table_cells_verified': 89, 'common_control_table_checks': True, 'ood_table_checks': True, 'maximum_absolute_metric_error':
                   max(max(item['absolute_error'].values()) for item in comparisons),
               'bridge_populations': conjunction, 'ood_bridge_supplementary_ap_replayed': bridge_aps,
               'ood_bridge_nonempty_dijkstra_record_checked': True, 'comparisons': comparisons,
+              'posthoc_cross_pipeline_ood_paragraph_verified': True,
+              'posthoc_cross_pipeline_ood_cached_values_checked':234,
               'inputs_sha256': inputs, 'wall_seconds': time.monotonic() - started}
     out = RESULTS / '2026-12-11/manuscript_evidence'
     out.mkdir(parents=True, exist_ok=True)

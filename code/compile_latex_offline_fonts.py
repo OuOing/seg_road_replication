@@ -11,8 +11,8 @@ import zipfile
 
 
 def main():
-    parser=argparse.ArgumentParser(description=__doc__);parser.add_argument('--with-ams',action='store_true');parser.add_argument('--editorial-update',action='store_true');parser.add_argument('--compact-references',action='store_true');args=parser.parse_args()
-    suffix=('_ams' if args.with_ams else '')+('_editorial' if args.editorial_update else '')+('_compact' if args.compact_references else '')
+    parser=argparse.ArgumentParser(description=__doc__);parser.add_argument('--with-ams',action='store_true');parser.add_argument('--editorial-update',action='store_true');parser.add_argument('--compact-references',action='store_true');parser.add_argument('--cross-pipeline-update',action='store_true');args=parser.parse_args()
+    suffix=('_ams' if args.with_ams else '')+('_editorial' if args.editorial_update else '')+('_compact' if args.compact_references else '')+('_cross_pipeline' if args.cross_pipeline_update else '')
     root=Path(__file__).resolve().parents[1];folder=root/'runs/tex_font_route';out=root/('experiments/results/2026-12-12/latex_offline_fonts'+suffix);out.mkdir(exist_ok=True)
     if (out/'result.json').exists():raise FileExistsError('Retain the original offline font check')
     archive=folder/'lm.zip';partial=folder/'lm.zip.part'

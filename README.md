@@ -1,5 +1,9 @@
 # 道路提取复现与连接可靠性研究
 
+最新完成[两管线13图共同控制补充诊断](experiments/2026-12-12_cross_pipeline_ood_results.md)：2,807共同GT控制、两侧各260条路径；平均路线误差均改善，同时新增错误可达22/227对。26独立分量核对、234距离数值复算和520个既有SAM路径标签核对通过。共同控制仅覆盖约10.4%，这是已查看资料上的后加分析。本轮无训练。英文稿新增5.10与[三地来源核查](experiments/2026-12-12_ood_provenance_audit_results.md)限制，最终11页阅读版/13页LaTeX版、六表两图12参考均检查。当前人审0/7，无后台GPU/下载作业。
+
+以下保留同日各阶段记录；当前页数、状态以本段和[研究交接](experiments/2026-12-12_research_handoff.md)为准。
+
 追加[恢复模型的独立目录重放](experiments/2026-12-12_isolated_prediction_results.md)：修复导出清单/rtree/相对路径依赖后，单幅完整影像8个输出数组与冻结参考一致；另在禁止旧NPZ读取时与公开表核对25,832分数，误差0。不是新机器或新数据成绩。正文已补实际Seg-Road引用和交付范围，仍为六表两图，科学分数不变；新版11页阅读版/12页LaTeX版均已检查。
 
 最新交付：[模型增量恢复](experiments/2026-12-12_model_delivery_results.md)用本地3.45MB包逐字节恢复冻结A4/C0，全部模型状态一致；权重尚未公开分发。[LaTeX编译](experiments/2026-12-12_latex_compile_results.md)通过国内CTAN字体和本地缓存完成，新增[12页LaTeX版](output/pdf/event_semantics_latex.pdf)，六表两图、89个表格数值与原稿一致，已逐页检查。原11页ReportLab版和科学分数未变。实际获取/重放层级见[资产交付说明](manuscripts/model_and_data_delivery.md)，书目与已有论文对照见[引用核对](manuscripts/reference_and_writing_audit.md)。

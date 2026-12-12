@@ -1,0 +1,7 @@
+{
+  "phase": "predict",
+  "budget_seconds": 600,
+  "helper_sha256": "1f12ec5d5e7c8bfabac8d9e2cf724a2f1704bf56dfcc70fb89c0e7a135029a0f",
+  "post_hoc": true,
+  "new_training": false
+}

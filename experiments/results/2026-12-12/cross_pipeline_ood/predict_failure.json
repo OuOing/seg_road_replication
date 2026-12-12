@@ -1,0 +1,5 @@
+{
+  "type": "UFuncTypeError",
+  "reason": "ufunc 'subtract' did not contain a loop with signature matching types (dtype('<U18'), dtype('float64')) -> None",
+  "wall_seconds": 0.25
+}

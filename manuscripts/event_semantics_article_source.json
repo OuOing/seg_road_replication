@@ -591,7 +591,27 @@
     ],
     [
       "heading",
+      "5.10. Post-hoc second-pipeline OOD diagnosis"
+    ],
+    [
+      "paragraph",
+      "A separate bounded protocol applies the frozen local SegRoad model and its development-fitted ternary path ranker to the same viewed 13 tiles. Original one-meter images are rescaled to a 2,097-square grid at 2048/2097 meters per pixel, using 512-pixel inputs, 256-pixel cores, RGB/255, and the previously selected 0.7 mask threshold. Prediction-only endpoint pairs and widest-shortest paths are frozen before this diagnostic reads GT. There is no fitting or outcome-based source selection. This is a post-hoc extension, not another untouched test."
+    ],
+    [
+      "paragraph",
+      "On 2,807 common original GT controls out of 26,943 clipped originals, each pipeline adds 260 paths, 20 per tile. SegRoad mean clipped route error changes from 0.963643 to 0.961065; SAM-Road changes from 0.583227 to 0.561921. Recovered reference-reachable pairs total 1,574 and 20,236, while newly false-reachable pairs total 22 and 227. Additional shortening occurs on six and nine sources; any added damage occurs on seven and ten. Twelve sources have reference-disconnected pairs. Twenty-six independent component counters agree, 234 cached distance-derived values replay exactly, and all 520 selected SAM four/eight-meter labels match the frozen public table."
+    ],
+    [
+      "paragraph",
+      "Only about 10.4% of original controls enter this common population. SegRoad begins with particularly poor route error, and the pipelines differ in graphs, candidates, training, matching and ranking. Equal path counts do not equal equal unique edges or added length. The first CSV-type preflight failure is retained; corrected prediction takes 30.656 seconds and functional evaluation 10.891 seconds. The result extends the coexistence of mean gain and local harm across two pipelines on these tiles, without establishing architecture superiority, full-network coverage or a successful safe repair policy."
+    ],
+    [
+      "heading",
       "6. Limitations and practical implications"
+    ],
+    [
+      "paragraph",
+      "The Global-Scale authors describe the full 130-tile OOD pool as Hong Kong, Shenzhen and Lucerne [2]. We have not obtained a verified region-ID-to-city or footprint mapping for the selected 13 tiles, so they cannot be treated as 13 independent regions or as confirmed coverage of all three cities. Geographic overlap with WildRoad and exposure through foundation-model pretraining remain unknown."
     ],
     [
       "paragraph",

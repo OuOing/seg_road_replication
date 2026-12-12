@@ -1,0 +1,7 @@
+{
+  "phase": "evaluate",
+  "budget_seconds": 600,
+  "helper_sha256": "e58e6a6c9d1a1e2f690d337278ef2af6182e2e1abda175c759c7cc953d004990",
+  "post_hoc": true,
+  "new_training": false
+}

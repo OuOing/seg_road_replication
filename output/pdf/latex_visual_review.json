@@ -1,6 +1,6 @@
 {
   "pdf": "output/pdf/event_semantics_latex.pdf",
-  "sha256": "6401a82b95ca46cd9387af6e8c9068905194ec492f09d92dc1a5ab67f6cd4335",
+  "sha256": "de6cb6768363e7e3a56a4095bdb38892ac30dc7ce84f49e0fe58708b74a138d0",
   "review_date_local": "2026-12-12",
   "pages_reviewed": [
     1,
@@ -14,15 +14,16 @@
     9,
     10,
     11,
-    12
+    12,
+    13
   ],
-  "method": "Poppler95dpi; pages2-13 of editorial version inspected, page1 unchanged; final compact references page12 inspected and pages1-11 pixel-identical to reviewed editorial render",
-  "visual_result": "No clipped/overlapping text, unreadable tables/figures, missing rendered glyphs or orphan headings detected",
+  "method": "Poppler95dpi: final pages11-13 individually inspected; pages1-10 pixel-identical to previously reviewed a51d4e7 LaTeX PDF.",
+  "visual_result": "No clipped/overlapping text, unreadable figures/tables, missing English glyphs or orphan headings/references detected",
   "engine": "Tectonic0.17.0+20260731; actual LaTeX compilation",
   "tables": 6,
   "figures": 2,
   "references": 12,
-  "content_check": "experiments/results/2026-12-12/latex_offline_fonts_ams_editorial_compact/pdf_content_check.json",
+  "content_check": "experiments/results/2026-12-12/latex_offline_fonts_ams_editorial_compact_cross_pipeline/pdf_content_check.json",
   "scope": "AI layout inspection, not actual human annotation review or scientific signoff",
   "reportlab_pdf_retained_as_separate_deliverable": true
 }

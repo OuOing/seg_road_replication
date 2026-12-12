@@ -2189,8 +2189,10 @@
       }
     }
   ],
+  "posthoc_cross_pipeline_ood_paragraph_verified": true,
+  "posthoc_cross_pipeline_ood_cached_values_checked": 234,
   "inputs_sha256": {
-    "manuscripts/event_semantics_article_source.json": "766bf3ce1509f28579a652854a7cda1aa402bfb34d144e2d44b04fd649aa4517",
+    "manuscripts/event_semantics_article_source.json": "d8945c4d94dc94c72127f36395efbe22a539b73c95d7180d26c3694e85efafcf",
     "experiments/results/2026-12-08/alignment_comparison/predictions.csv.gz": "f7cf832414e8605427d8419ec6fb816cc87aa4d29e972f6f46bc4ee7f3073665",
     "experiments/results/2026-12-08/alignment_comparison/summary.json": "41b4cb29f839240a26abc80ce5269613be87fbc1f4af2c9432736d406dab8b83",
     "experiments/results/2026-12-08/alignment_roleout_comparison/predictions.csv.gz": "42d07fe7ec1e7ea68c44ee89dc4d7ecfa71fee7d1c85b3de781f8ed961d1f2c6",
@@ -2211,7 +2213,9 @@
     "experiments/results/2026-12-11/ood_holdout/candidates.csv.gz": "139a3c8be2730ba08c97f4ea72119531d3eead9ed3a76f1804bcc81b45c45601",
     "experiments/results/2026-12-12/ood_bridge_grouped/summary.json": "3acc45be9bfc15a218323ac49c4672220cd7e3a8f8d600e86b61630a45456f39",
     "experiments/results/2026-12-12/ood_bridge_grouped/candidates.csv.gz": "a6e864b370f1982330db62fa9cada85971cb91f9e895feba8d5b2d03d763a68a",
-    "experiments/results/2026-12-12/ood_bridge_grouped/nonempty_dijkstra_validation.json": "ff403cd7f0e2163a1f147493709575d3698027122d1d7087410e36b6cf64c8fd"
+    "experiments/results/2026-12-12/ood_bridge_grouped/nonempty_dijkstra_validation.json": "ff403cd7f0e2163a1f147493709575d3698027122d1d7087410e36b6cf64c8fd",
+    "experiments/results/2026-12-12/cross_pipeline_ood_typed/summary.json": "969421b0d80d615097ff49c0cb10e38c7aef87d9670ceb80d35fa9f879af1b44",
+    "experiments/results/2026-12-12/cross_pipeline_ood_typed/verification.json": "fb535a1b7c555ff5cb29f6db9f327536132af22956680da15470143f5ff6697d"
   },
-  "wall_seconds": 1.5319999999992433
+  "wall_seconds": 2.2810000000026776
 }
