@@ -1,0 +1,15 @@
+{
+  "python": "3.12.5",
+  "new_tests": 7,
+  "all_passed": true,
+  "unittest_wall_seconds": 0.437,
+  "pattern": "test_ood_*.py",
+  "older_full_suite_tests": 184,
+  "older_full_suite_rerun": false,
+  "raw_score_replay": "../ood_replay/summary.json",
+  "public_replay": "../ood_public_replay/summary.json",
+  "manuscript_metric_pairs": 164,
+  "table_cells": 89,
+  "metric_maximum_absolute_error": 0.0,
+  "scope": "Download phase guards, replay boundary controls, actual-data replay and final manuscript checks"
+}

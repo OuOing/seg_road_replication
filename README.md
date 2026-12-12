@@ -1,6 +1,14 @@
 # 道路提取复现与连接可靠性研究
 
-2026-12-12最新：[共同GT控制复算](experiments/2026-12-12_common_control_results.md)已完成14图，3381共同控制，两管线各加入247条路径，平均误差改善同时分别在6/12图检出额外损害。28组连通计数独立核验通过。英文稿已整合为10页、五表两图、11项参考，73个表格数值核对；未新增训练或OOD成绩。下一确认阶段的[外部阻塞记录](experiments/results/2026-12-12/confirmation_blockers.json)包含单次HEAD硬截止失败和实际人审0例，不能靠继续调旧开发图解除。
+2026-12-12最新：[13图冻结OOD确认](experiments/2026-12-12_ood_confirmation_results.md)已完成，替代传输使用系统现有代理，原ID/版本/模型不变。99,301候选上C四米AP/Brier为0.4358/0.1022，几何映射0.3666/0.1145；同K构图分量却由1,057增至6,355，八米AP仍由几何映射占优。全部预测先于标签冻结，不追加训练。英文稿已加入第六表，实际人审仍0/7，地理独立性未知；详见[剩余缺口](notes/18_submission_readiness.md)。
+
+仅凭仓库公开分数表，可在CPU上复算全部13图指标和39组构图条件，无需影像、GT文件、权重或CUDA：
+
+```powershell
+python code/replay_public_ood.py
+```
+
+此前[共同GT控制复算](experiments/2026-12-12_common_control_results.md)已完成14图，3381共同控制，两管线各加入247条路径，平均误差改善同时分别在6/12图检出额外损害。28组连通计数独立核验通过。旧网络失败记录保留，当前传输已恢复；不把这些结果解释为安全修复。
 
 2026-12-12：[第二管线资产审查](experiments/2026-12-12_cross_pipeline_inventory_results.md)确认旧SegRoad的2636条路径和14图概率缓存可复用，但与SAM控制总体不同，公平比较仍需统一复算。[人工复核材料](experiments/results/2026-12-11/human_review_packet/README.md)已备好7例与四份空表，实际人工完成0例；原影像上下文仅保留本地。投稿前缺口见[投稿清单](notes/18_submission_readiness.md)，当前没有新增外部测试成绩。
 

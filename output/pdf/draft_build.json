@@ -1,9 +1,8 @@
 {
   "pdf": "output\\pdf\\event_semantics_draft.pdf",
   "pages": 10,
-  "characters": 32217,
-  "word_count_approx": 4466,
-  "status": "Text checks and all-ten-page visual review completed",
-  "source": "manuscripts/event_semantics_article_source.json",
-  "review": "output/pdf/visual_review.json"
+  "characters": 36157,
+  "word_count_approx": 5023,
+  "status": "Text checks passed; visual page review required",
+  "source": "manuscripts/event_semantics_article_source.json"
 }

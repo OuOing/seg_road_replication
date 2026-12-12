@@ -2,7 +2,7 @@
   "review_date_local": "2026-12-12",
   "timezone": "Asia/Shanghai",
   "pdf": "output/pdf/event_semantics_draft.pdf",
-  "sha256": "c00a5a7e1261e5e398ced5fb2b55f7b41ae6fba21fb65f5c3c4c0d3d132ac4db",
+  "sha256": "6bc475e58c1818ae285872e83eb753fd633386c13a0d038fc237d82c588f065f",
   "pages_reviewed": [
     1,
     2,
@@ -15,10 +15,10 @@
     9,
     10
   ],
-  "method": "Poppler PNG rendering at 100 dpi; all ten final pages individually inspected",
-  "visual_result": "No clipped or overlapping text, broken tables, unreadable figure labels, missing English glyphs, or orphan final word detected",
+  "method": "Poppler 100 dpi: all ten pages inspected; after orphan-heading correction, pages 8-10 reinspected and pages 1-7 pixel-identical to reviewed renders",
+  "visual_result": "No clipping, overlap, broken tables, missing English glyphs or orphan section heading detected",
   "figures": 2,
-  "tables": 5,
+  "tables": 6,
   "references": 11,
   "pdf_engine": "ReportLab; PDF was not compiled from exported LaTeX",
   "latex_compile_verified": false,

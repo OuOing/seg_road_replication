@@ -1,0 +1,86 @@
+{
+  "phase": "graphs",
+  "records": [
+    {
+      "file": "data\\global_scale_ood_holdout\\region_22_graph_gt.pickle",
+      "sha256": "82c5e51a626b8f8a1ee5826a9e0c5dd6b44a8a22edae03fbfd9cfbbea4fcd67f",
+      "bytes": 122544,
+      "reused_verified": false
+    },
+    {
+      "file": "data\\global_scale_ood_holdout\\region_11_graph_gt.pickle",
+      "sha256": "b093a369fe9c32ce87dbcc86a2ce9e4ac1f16580c1adf2552b7d95049ea4f35a",
+      "bytes": 77309,
+      "reused_verified": false
+    },
+    {
+      "file": "data\\global_scale_ood_holdout\\region_0_graph_gt.pickle",
+      "sha256": "4c8ca21d9a53610d23bcb2447afeef78609a19c2043f851d0d48c515ed369634",
+      "bytes": 286086,
+      "reused_verified": false
+    },
+    {
+      "file": "data\\global_scale_ood_holdout\\region_32_graph_gt.pickle",
+      "sha256": "cb488e4d6a393cdf9b9d3161d33f495137dfd82851dfb427b3030a983abc18dc",
+      "bytes": 93511,
+      "reused_verified": false
+    },
+    {
+      "file": "data\\global_scale_ood_holdout\\region_54_graph_gt.pickle",
+      "sha256": "870370ad35ce419fbbf8453caa34073758dc8b4d641d54af0275ed9c48ce5c6c",
+      "bytes": 195101,
+      "reused_verified": false
+    },
+    {
+      "file": "data\\global_scale_ood_holdout\\region_43_graph_gt.pickle",
+      "sha256": "b3b6061e98c5e11a3a538cb9d2188eb6bd94be48ff2af729966ac5724dca7133",
+      "bytes": 238348,
+      "reused_verified": false
+    },
+    {
+      "file": "data\\global_scale_ood_holdout\\region_64_graph_gt.pickle",
+      "sha256": "19fdbf4d0acae7e543f2ccefda2e629bcc57855455fba7527ffa3f1c7d07403a",
+      "bytes": 183512,
+      "reused_verified": false
+    },
+    {
+      "file": "data\\global_scale_ood_holdout\\region_75_graph_gt.pickle",
+      "sha256": "231c8780740a909730dea054c7bfe9e41bff2ed9a60f2cb33101355d361654eb",
+      "bytes": 117636,
+      "reused_verified": false
+    },
+    {
+      "file": "data\\global_scale_ood_holdout\\region_97_graph_gt.pickle",
+      "sha256": "bd1d06f7a4bff99b0f35a82ef06333d8d488edcb3de288cf1cfb947a79cd019a",
+      "bytes": 160698,
+      "reused_verified": false
+    },
+    {
+      "file": "data\\global_scale_ood_holdout\\region_86_graph_gt.pickle",
+      "sha256": "c996242a3b1c46f90d49c73a447f177eb2ed3cf56e52c346b26985fcfbcab7b9",
+      "bytes": 167883,
+      "reused_verified": false
+    },
+    {
+      "file": "data\\global_scale_ood_holdout\\region_108_graph_gt.pickle",
+      "sha256": "cb7e7d42465e2013b7a5ab51d30b3b687d62e5ed77aeb46359a0165188c6323c",
+      "bytes": 181255,
+      "reused_verified": false
+    },
+    {
+      "file": "data\\global_scale_ood_holdout\\region_129_graph_gt.pickle",
+      "sha256": "3626d92d00309f932aadaeef024894e4295cd9e18081a995835959add11db523",
+      "bytes": 255886,
+      "reused_verified": false
+    },
+    {
+      "file": "data\\global_scale_ood_holdout\\region_118_graph_gt.pickle",
+      "sha256": "eefa680bd8c4f4a22bf749a0f617ea3e06833f0c1523083160f87945be8da768",
+      "bytes": 136093,
+      "reused_verified": false
+    }
+  ],
+  "wall_seconds": 4.264999999999873,
+  "protocol_sha256_lf": "57d807c856cab9de1461fd1d2d817a6d11b34133f1c128d5dc19d47410da3faf",
+  "transport": "curl through existing local proxy; publisher bytes and SHA verified"
+}

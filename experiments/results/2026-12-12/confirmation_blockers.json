@@ -7,16 +7,25 @@
     "Twenty-eight independent component-counter checks",
     "Ten-page manuscript integration and visual review",
     "Frozen score and seventy-three table-value checks",
-    "Sixteen relevant helper tests"
+    "Sixteen relevant helper tests",
+    "Thirteen fixed official OOD tiles acquired through existing system proxy; all predictions frozen before labels",
+    "Full 99,301-query frozen OOD evaluation, 112 metric-set replay and 52 independent component counts",
+    "CPU-only public artifact replay using two versioned files",
+    "164 manuscript AP/Brier comparisons and 89 table entries verified",
+    "Seven new download-guard and replay-boundary tests"
   ],
   "external_confirmation": {
-    "state": "blocked_by_transport",
-    "probe": "ood_transport_probe/HEAD_failure.json",
-    "operation": "One HEAD to the original frozen first OOD image; no GET or label request",
-    "hard_deadline_seconds": 12,
-    "new_images": 0,
-    "new_labels": 0,
-    "unblock_condition": "Usable transfer route for the same pinned assets or their publisher-hash-verified local copies; preserve prediction-before-label phase guards"
+    "state": "completed_frozen_role_confirmation_geographic_independence_unknown",
+    "historical_failed_probe": "ood_transport_probe/HEAD_failure.json",
+    "resolution": "Native curl through already configured system proxy; original pinned IDs/versions/hashes preserved",
+    "new_images": 13,
+    "new_labels": 13,
+    "frozen_predictions": 13,
+    "candidate_count": 99301,
+    "source_count": 13,
+    "primary_evaluation": "../2026-12-11/ood_holdout/summary.json",
+    "replay": "ood_replay/summary.json",
+    "remaining_constraint": "Systematic 13/130 publisher OOD subset; geographic/pretraining independence unverified; viewed after this evaluation"
   },
   "human_annotation_validity": {
     "state": "requires_actual_reviewers",

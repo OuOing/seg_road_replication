@@ -1,0 +1,6 @@
+{
+  "transport": "curl via existing system-configured local proxy",
+  "protocol_sha256_lf": "57d807c856cab9de1461fd1d2d817a6d11b34133f1c128d5dc19d47410da3faf",
+  "phase": "images",
+  "budget_seconds": 240
+}

@@ -1,0 +1,235 @@
+{
+  "scope": "Finite image duplicate retrieval only; not geographic independence or pretraining-exposure proof",
+  "ood_images": 13,
+  "old_fingerprint_sources": 95,
+  "source_pairs_compared": 1235,
+  "records": [
+    {
+      "tile_id": 0,
+      "sha256": "53010ddf11f2313f27ae34d2ef1350174c4dcf7ca259943bebed78b1e3cad180",
+      "phashes": [
+        "da62725c6c14573b",
+        "d96923315e132db9",
+        "ee671c11c4a471fa",
+        "a9b44416ad6575d3",
+        "eb72238e1b954d43"
+      ],
+      "closest_old_source": {
+        "tile_id": 0,
+        "old_source": "data11",
+        "old_role": "backbone_fit",
+        "minimum_hamming": 20
+      }
+    },
+    {
+      "tile_id": 11,
+      "sha256": "900ae2179fcc7bb1cee59fd173740fa2e03b8ed0624b4d4321ed67d90b724f65",
+      "phashes": [
+        "d84387da78a58ab3",
+        "82bdef1bae079130",
+        "fdc825a86b92b24e",
+        "e2686758b28f3cc5",
+        "ed6f5816315f610a"
+      ],
+      "closest_old_source": {
+        "tile_id": 11,
+        "old_source": "data112",
+        "old_role": "backbone_fit",
+        "minimum_hamming": 18
+      }
+    },
+    {
+      "tile_id": 22,
+      "sha256": "67db83c54e972f8a3acae3fc4850a07bd2f9f862a509076e8fa840dc9aeb2105",
+      "phashes": [
+        "d8d7881464aeadf1",
+        "b462958ccfa1d297",
+        "e3d91c9245e7b5a0",
+        "e95bc9d614744c8d",
+        "ae5f544d5d24033e"
+      ],
+      "closest_old_source": {
+        "tile_id": 22,
+        "old_source": "data149",
+        "old_role": "connection_calibration",
+        "minimum_hamming": 18
+      }
+    },
+    {
+      "tile_id": 32,
+      "sha256": "82c8dc6a3925bf831fc6c4fac7b3f3da5e352e6af84b281b1a781da10f4d9f6a",
+      "phashes": [
+        "d1317334283ed6da",
+        "ce4864e8b36699a7",
+        "d0502f6fe8a4a6b6",
+        "d743cb6cac3cf006",
+        "c095e52c1fc76d98"
+      ],
+      "closest_old_source": {
+        "tile_id": 32,
+        "old_source": "data30",
+        "old_role": "connection_fit",
+        "minimum_hamming": 18
+      }
+    },
+    {
+      "tile_id": 43,
+      "sha256": "add271ccf5c3edd5e7293f28f6e6af4896a7a6f737d45abd4212226ddd362e1f",
+      "phashes": [
+        "b4d59033a1bfc872",
+        "aa4f551261d65d9a",
+        "dcc791ef338120f1",
+        "ce78c67024f3acd2",
+        "8f30b8c7f6a33606"
+      ],
+      "closest_old_source": {
+        "tile_id": 43,
+        "old_source": "data103",
+        "old_role": "backbone_fit",
+        "minimum_hamming": 18
+      }
+    },
+    {
+      "tile_id": 54,
+      "sha256": "587b83263c0bbd321f0be3c09720613e15862292675ec93c0ac50d17f7e821c2",
+      "phashes": [
+        "9a7ebfd18160388b",
+        "e278c4603f1f59b2",
+        "e9dc5937e528344c",
+        "8265b486c36c4ebf",
+        "c642b696183917bf"
+      ],
+      "closest_old_source": {
+        "tile_id": 54,
+        "old_source": "data57",
+        "old_role": "connection_fit",
+        "minimum_hamming": 18
+      }
+    },
+    {
+      "tile_id": 64,
+      "sha256": "bd4459bdd9ec3d221f3117600da7cfddb3961e2aaed1c76e8fa76c92853f5cc2",
+      "phashes": [
+        "f8b9245e9e8e6464",
+        "e969b4b65b2d06a2",
+        "e31ee618c07d58e6",
+        "e8f36b0b1e011fe1",
+        "bd6682b2e54ab5d0"
+      ],
+      "closest_old_source": {
+        "tile_id": 64,
+        "old_source": "data11",
+        "old_role": "backbone_fit",
+        "minimum_hamming": 20
+      }
+    },
+    {
+      "tile_id": 75,
+      "sha256": "d99346a6ca486de4eff402f012d54f5d462cc155cf083c7fe6bbc47fc1788d16",
+      "phashes": [
+        "8b0b0876f8c86ede",
+        "af0baca7915be450",
+        "e208f72f5f98c524",
+        "b65141a49c77f6a1",
+        "e68359ec0e48e47e"
+      ],
+      "closest_old_source": {
+        "tile_id": 75,
+        "old_source": "data135",
+        "old_role": "backbone_fit",
+        "minimum_hamming": 16
+      }
+    },
+    {
+      "tile_id": 86,
+      "sha256": "7db6b06ef3ca0e4919c5c208398be886c5a82a49db053e171a7e9746236db667",
+      "phashes": [
+        "9f10cfa0b9c13ce5",
+        "b096cacf723d984c",
+        "c1bee23e38568e2a",
+        "f34c64da926d19d2",
+        "858f97746a7c1991"
+      ],
+      "closest_old_source": {
+        "tile_id": 86,
+        "old_source": "data22",
+        "old_role": "connection_calibration",
+        "minimum_hamming": 18
+      }
+    },
+    {
+      "tile_id": 97,
+      "sha256": "6858d361b820e3ae4db6e297fdc8dc22505077a4940f7402daaec8c46d1fd862",
+      "phashes": [
+        "c187e256b27a1ee8",
+        "958af3610a9566ed",
+        "b06d87619683ae6d",
+        "c73042e659d20ff5",
+        "f4db843cc21ff0c4"
+      ],
+      "closest_old_source": {
+        "tile_id": 97,
+        "old_source": "data19",
+        "old_role": "backbone_fit",
+        "minimum_hamming": 18
+      }
+    },
+    {
+      "tile_id": 108,
+      "sha256": "5bdd7124d45faae2f9982832f2ab52e88f9f6335503d6630d9779f899be22677",
+      "phashes": [
+        "fec2d91cf075c121",
+        "d2adcada450ca27e",
+        "cffcc7b0100be0d3",
+        "f662c550c8a7f1e1",
+        "e00be13c79bc075e"
+      ],
+      "closest_old_source": {
+        "tile_id": 108,
+        "old_source": "data26",
+        "old_role": "backbone_fit",
+        "minimum_hamming": 18
+      }
+    },
+    {
+      "tile_id": 118,
+      "sha256": "a43d53c23187cb627e3445cac17fcb8322fe804de0f53e22aa43fb806d404b4f",
+      "phashes": [
+        "934bda375c963c88",
+        "b81f75209ab09bb5",
+        "ed6490ee3d88f688",
+        "c919e4821fa3cf36",
+        "c3197ce74965341b"
+      ],
+      "closest_old_source": {
+        "tile_id": 118,
+        "old_source": "data87",
+        "old_role": "backbone_fit",
+        "minimum_hamming": 16
+      }
+    },
+    {
+      "tile_id": 129,
+      "sha256": "6196fcccd4ae650dacaaaa220a099074ae1b2fbd81061d7a571b79bd239f414e",
+      "phashes": [
+        "953948647fc0f4b3",
+        "aa4f7388948b74da",
+        "d43e71db999c81a4",
+        "bc6a742baa55b2a2",
+        "da9c75e03bf460e0"
+      ],
+      "closest_old_source": {
+        "tile_id": 129,
+        "old_source": "data22",
+        "old_role": "connection_calibration",
+        "minimum_hamming": 18
+      }
+    }
+  ],
+  "retrieved": [],
+  "geometrically_verified_overlaps": null,
+  "no_ood_labels_read": true,
+  "no_samples_removed": true,
+  "prior_sha256": "856456e5e43687a26c6d7155cd829df680dfad5619198ee407d69e8ced334d7b",
+  "wall_seconds": 1.2339999999999236
+}

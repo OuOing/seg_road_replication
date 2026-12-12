@@ -43,7 +43,7 @@ def main():
 
     def compare(actual, expected, name):
         for key in ('n', 'positive'):
-            if actual[key] != expected[key]:
+            if key in actual and actual[key] != expected[key]:
                 raise ValueError(f'{name}: {key} denominator differs')
         error = {key: abs(actual[key] - expected[key]) for key in ('ap', 'brier')}
         if max(error.values()) > 1e-10:
@@ -52,8 +52,8 @@ def main():
 
     article = read('manuscripts/event_semantics_article_source.json')
     tables = [value['rows'] for kind, value in article['blocks'] if kind == 'table']
-    if len(tables) != 5:
-        raise ValueError('Expected the five frozen manuscript tables')
+    if len(tables) != 6:
+        raise ValueError('Expected the six frozen manuscript tables')
     path_models = ['baseline', 'matched_platt', 'matched_geometry', 'native_path']
     path_results = []
     path_sources = []
@@ -192,9 +192,28 @@ def main():
         expected += [str(sum(r['new_false_reachable_pairs'] for r in items)),str(sum(r['maximum_loss']>1e-8 for r in items))+'/14']
         assert tables[4][index][1:] == expected
         assert all(r['independent_component_counter_passed'] for r in items)
-    report = {'scope': 'Frozen-score replay and common-control table transcription; no fitting, images, weights, new GT or OOD access',
+    ood = read('experiments/results/2026-12-11/ood_holdout/summary.json')
+    rows = read('experiments/results/2026-12-11/ood_holdout/candidates.csv.gz')
+    assert len(rows) == 99301 and sum(int(r['label4']) for r in rows) == 14933
+    assert len(ood['records']) == 13
+    source_measures = {name: [] for name in ('score_max','matched_platt','matched_geometry','native_path')}
+    for record in ood['records']:
+        selected = [r for r in rows if r['source'] == record['source']]
+        for name in source_measures:
+            for radius,label in [('strict','label4'),('relaxed','label8')]:
+                actual = measures(selected,label,name)
+                compare(actual, record['metrics'][name][radius], f'ood/{record["source"]}/{name}/{radius}')
+                if radius == 'strict':source_measures[name].append(actual)
+    for index,name in enumerate(source_measures,1):
+        pooled = measures(rows,'label4',name)
+        macro = {key:float(np.mean([r[key] for r in source_measures[name]])) for key in ('ap','brier')}
+        compare(pooled,ood['models'][name]['pooled'],f'ood/{name}/pooled')
+        compare(macro,ood['models'][name]['macro'],f'ood/{name}/macro')
+        expected = [f'{m[key]:.4f}' for m in (pooled,macro) for key in ('ap','brier')]
+        assert tables[5][index][1:] == expected
+    report = {'scope': 'Frozen-score replay including completed OOD scores and common-control table transcription; no fitting, images, weights or GT access',
               'all_passed': True, 'metric_pairs_replayed': len(comparisons),
-              'numeric_table_cells_verified': 73, 'common_control_table_checks': True, 'maximum_absolute_metric_error':
+              'numeric_table_cells_verified': 89, 'common_control_table_checks': True, 'ood_table_checks': True, 'maximum_absolute_metric_error':
                   max(max(item['absolute_error'].values()) for item in comparisons),
               'bridge_populations': conjunction, 'comparisons': comparisons,
               'inputs_sha256': inputs, 'wall_seconds': time.monotonic() - started}

@@ -2,7 +2,7 @@
 
 英文研究稿已形成完整的初稿结构：摘要、问题与相关工作、事件定义、受控协议、正负结果、限制、复现与结论。当前不是可直接投稿版本，作者、单位与目标刊会尚未填写。
 
-- [英文 PDF](../output/pdf/event_semantics_draft.pdf)：10 页、五表两图、11项参考，逐页目视检查记录见 [visual_review.json](../output/pdf/visual_review.json)。
+- [英文 PDF](../output/pdf/event_semantics_draft.pdf)：六表两图、11项参考，最终页数和逐页目视检查记录见 [visual_review.json](../output/pdf/visual_review.json)。
 - [可编辑 LaTeX](event_semantics_draft.tex) 与 [结构化正文](event_semantics_article_source.json)：由同一构建脚本导出。
 - [中文研究稿](road_graph_reliability_draft.md)：更完整的研究过程与证据边界。
 - [首次写论文与下一步门槛](../notes/17_first_paper_evidence_and_submission.md)：推荐先读，区分当前实证贡献与未来方法创新。
@@ -22,16 +22,18 @@ pdftoppm -r 110 -png output/pdf/event_semantics_draft.pdf tmp/pdfs/english-revie
 
 正文重建后必须重新检查所有页面，并重新记录 PDF SHA256；旧的 `visual_review.json` 只有在哈希一致时才适用。不要在生成脚本中自动写入“人工检查通过”。
 
-冻结分数与三张表的独立复算：
+冻结分数与六张表的独立复算：
 
 ```powershell
 python code/audit_manuscript_evidence.py
 ```
 
-当前 [证据审查](../experiments/results/2026-12-11/manuscript_evidence/audit.json)重算 52 组 AP/Brier、核对 73 个表格数值，分数误差为零；同时核对观测/未知角色、旧有限恢复联合正例49/8、有正距离收益的48/8及新增共同控制表。共同控制距离与28组独立连通计数另有实际复算，不能把表格转写核对称作独立重算全部距离。该检查不覆盖正文中的每一句数字叙述，不能代替科学审稿。
+当前[证据审查](../experiments/results/2026-12-11/manuscript_evidence/audit.json)覆盖六张表及完整13图OOD分数，164组AP/Brier与89个表格数值误差零；同时核对观测/未知角色、旧有限恢复联合正例49/8、有正距离收益的48/8及共同控制表。共同控制距离与28组独立连通计数另有实际复算，不能把表格转写核对称作独立重算全部距离。该检查不覆盖正文中的每一句数字叙述，不能代替科学审稿。
 
 ## 正文范围
 
-初稿主线为“分数所指事件、原图状态与匹配覆盖如何影响连接可靠性的判断”，不是新骨干或已成功的安全修复算法。保留了 F3 角色外失败、直接替换碎图、来源独立性不足和 OOD 下载失败。13 个 OOD 编号与模型已冻结，但仍是 0 张新增影像、0 个标签和 0 项 OOD 结果；不能写成已完成外部测试。
+初稿主线为“分数所指事件、原图状态与匹配覆盖如何影响连接可靠性的判断”，不是新骨干或已成功的安全修复算法。保留F3角色外失败、直接替换碎图、来源独立性不足及历史网络失败。新增13图官方OOD子集已按预测先于标签顺序完整确认：四米评分收益、同K断裂及八米AP逆转同时保留。它不是完整官方benchmark，地理/预训练独立性未知；这些图今后也不能再作新方法的未见测试。
+
+公开CPU复算：`python code/replay_public_ood.py`。仅读取公开summary及压缩分数表，验证13图指标、0.5决策和39组构图条件，不读取本地影像/GT/权重。保存的代理标签有效性仍需另行核查。
 
 本版已合入[训练监督先导](../experiments/2026-12-11_joint_supervision_results.md)与[定义/指标机制诊断](../experiments/2026-12-11_definition_and_metric_results.md)。旧模型标签与AP/Brier保留，明确区分有限恢复、正距离改善及不同预测图不可直接使用的TOPO同图oracle控制。最新完整测试在工作区隔离临时目录中通过184项，环境与首次失败记录见[验证记录](../experiments/results/2026-12-11/validation/full_suite.json)。

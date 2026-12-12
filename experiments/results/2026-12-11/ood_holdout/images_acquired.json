@@ -1,0 +1,86 @@
+{
+  "phase": "images",
+  "records": [
+    {
+      "file": "data\\global_scale_ood_holdout\\region_11_sat.png",
+      "sha256": "900ae2179fcc7bb1cee59fd173740fa2e03b8ed0624b4d4321ed67d90b724f65",
+      "bytes": 6338043,
+      "reused_verified": false
+    },
+    {
+      "file": "data\\global_scale_ood_holdout\\region_0_sat.png",
+      "sha256": "53010ddf11f2313f27ae34d2ef1350174c4dcf7ca259943bebed78b1e3cad180",
+      "bytes": 9309619,
+      "reused_verified": false
+    },
+    {
+      "file": "data\\global_scale_ood_holdout\\region_22_sat.png",
+      "sha256": "67db83c54e972f8a3acae3fc4850a07bd2f9f862a509076e8fa840dc9aeb2105",
+      "bytes": 7637793,
+      "reused_verified": false
+    },
+    {
+      "file": "data\\global_scale_ood_holdout\\region_32_sat.png",
+      "sha256": "82c8dc6a3925bf831fc6c4fac7b3f3da5e352e6af84b281b1a781da10f4d9f6a",
+      "bytes": 6732300,
+      "reused_verified": false
+    },
+    {
+      "file": "data\\global_scale_ood_holdout\\region_54_sat.png",
+      "sha256": "587b83263c0bbd321f0be3c09720613e15862292675ec93c0ac50d17f7e821c2",
+      "bytes": 7847564,
+      "reused_verified": false
+    },
+    {
+      "file": "data\\global_scale_ood_holdout\\region_43_sat.png",
+      "sha256": "add271ccf5c3edd5e7293f28f6e6af4896a7a6f737d45abd4212226ddd362e1f",
+      "bytes": 8848616,
+      "reused_verified": false
+    },
+    {
+      "file": "data\\global_scale_ood_holdout\\region_64_sat.png",
+      "sha256": "bd4459bdd9ec3d221f3117600da7cfddb3961e2aaed1c76e8fa76c92853f5cc2",
+      "bytes": 8733376,
+      "reused_verified": false
+    },
+    {
+      "file": "data\\global_scale_ood_holdout\\region_75_sat.png",
+      "sha256": "d99346a6ca486de4eff402f012d54f5d462cc155cf083c7fe6bbc47fc1788d16",
+      "bytes": 8289008,
+      "reused_verified": false
+    },
+    {
+      "file": "data\\global_scale_ood_holdout\\region_86_sat.png",
+      "sha256": "7db6b06ef3ca0e4919c5c208398be886c5a82a49db053e171a7e9746236db667",
+      "bytes": 8839104,
+      "reused_verified": false
+    },
+    {
+      "file": "data\\global_scale_ood_holdout\\region_97_sat.png",
+      "sha256": "6858d361b820e3ae4db6e297fdc8dc22505077a4940f7402daaec8c46d1fd862",
+      "bytes": 8484638,
+      "reused_verified": false
+    },
+    {
+      "file": "data\\global_scale_ood_holdout\\region_108_sat.png",
+      "sha256": "5bdd7124d45faae2f9982832f2ab52e88f9f6335503d6630d9779f899be22677",
+      "bytes": 8444556,
+      "reused_verified": false
+    },
+    {
+      "file": "data\\global_scale_ood_holdout\\region_118_sat.png",
+      "sha256": "a43d53c23187cb627e3445cac17fcb8322fe804de0f53e22aa43fb806d404b4f",
+      "bytes": 8136476,
+      "reused_verified": false
+    },
+    {
+      "file": "data\\global_scale_ood_holdout\\region_129_sat.png",
+      "sha256": "6196fcccd4ae650dacaaaa220a099074ae1b2fbd81061d7a571b79bd239f414e",
+      "bytes": 8285560,
+      "reused_verified": false
+    }
+  ],
+  "wall_seconds": 55.297000000000025,
+  "protocol_sha256_lf": "57d807c856cab9de1461fd1d2d817a6d11b34133f1c128d5dc19d47410da3faf",
+  "transport": "curl through existing local proxy; publisher bytes and SHA verified"
+}

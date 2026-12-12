@@ -89,6 +89,12 @@ def main():
         for name in ('score_max','matched_platt','matched_geometry','native_path'):
             y=np.asarray([r['label4'] for r in current]);p=np.asarray([r[name] for r in current]);accepted=p>.5
             record['metrics'][name]={'strict':metric(y,p),'relaxed':metric([r['label8'] for r in current],p),'accepted':int(accepted.sum()),'accepted_strict_negative':int(((y==0)&accepted).sum())}
+        parts=run/'evaluation_parts';parts.mkdir(exist_ok=True)
+        checkpoint={'protocol_sha256_lf':protocol_sha,'numeric_sha256':hashlib.sha256(numeric_file.read_bytes()).hexdigest(),
+                    'record':record,'rows':current}
+        (parts/(source+'.json.gz')).write_bytes(gzip.compress(json.dumps(checkpoint).encode('utf-8'),mtime=0))
+        (out/'evaluation_progress.json').write_text(json.dumps({'completed_sources':[r['source'] for r in records if 'metrics' in r]},indent=2))
+        print(json.dumps({'evaluated_source':source,'queries':len(current),'completed_sources':sum('metrics' in r for r in records)}),flush=True)
     if rows:
         stream=io.StringIO(newline='');writer=csv.DictWriter(stream,fieldnames=list(rows[0]));writer.writeheader();writer.writerows(rows);(out/'candidates.csv.gz').write_bytes(gzip.compress(stream.getvalue().encode('utf-8'),mtime=0))
     models={}

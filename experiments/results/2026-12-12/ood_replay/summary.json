@@ -1,0 +1,305 @@
+{
+  "scope": "Complete 13-source frozen score/structure replay; no fitting, inference, GT relabeling or sample selection",
+  "supplemental_interval_scope": "Post-hoc descriptive paired source bootstrap; systematic 13-tile sample is not a geographic probability sample",
+  "sources": 13,
+  "queries": 99301,
+  "positive4": 14933,
+  "positive8": 30960,
+  "metric_sets_replayed": 112,
+  "max_metric_error": 0.0,
+  "raw_score_max_error": 0.0,
+  "mapping_replay_passed": true,
+  "independent_component_counts_checked": 52,
+  "structure": [
+    {
+      "source": "ood_0",
+      "baseline_components": 120,
+      "k": 2038,
+      "nodes": 2094,
+      "native_path_same_k": 617,
+      "native_path_same_k_positive4": 841,
+      "native_path_same_k_positive8": 1569,
+      "matched_geometry_same_k": 488,
+      "matched_geometry_same_k_positive4": 737,
+      "matched_geometry_same_k_positive8": 1622,
+      "native_path_05": 858,
+      "native_path_05_positive4": 666,
+      "native_path_05_positive8": 1167
+    },
+    {
+      "source": "ood_11",
+      "baseline_components": 88,
+      "k": 566,
+      "nodes": 643,
+      "native_path_same_k": 218,
+      "native_path_same_k_positive4": 242,
+      "native_path_same_k_positive8": 367,
+      "matched_geometry_same_k": 169,
+      "matched_geometry_same_k_positive4": 198,
+      "matched_geometry_same_k_positive8": 386,
+      "native_path_05": 260,
+      "native_path_05_positive4": 208,
+      "native_path_05_positive8": 314
+    },
+    {
+      "source": "ood_22",
+      "baseline_components": 78,
+      "k": 1250,
+      "nodes": 1290,
+      "native_path_same_k": 405,
+      "native_path_same_k_positive4": 691,
+      "native_path_same_k_positive8": 944,
+      "matched_geometry_same_k": 379,
+      "matched_geometry_same_k_positive4": 575,
+      "matched_geometry_same_k_positive8": 987,
+      "native_path_05": 519,
+      "native_path_05_positive4": 575,
+      "native_path_05_positive8": 756
+    },
+    {
+      "source": "ood_32",
+      "baseline_components": 70,
+      "k": 1287,
+      "nodes": 1317,
+      "native_path_same_k": 397,
+      "native_path_same_k_positive4": 771,
+      "native_path_same_k_positive8": 961,
+      "matched_geometry_same_k": 379,
+      "matched_geometry_same_k_positive4": 727,
+      "matched_geometry_same_k_positive8": 980,
+      "native_path_05": 524,
+      "native_path_05_positive4": 591,
+      "native_path_05_positive8": 736
+    },
+    {
+      "source": "ood_43",
+      "baseline_components": 56,
+      "k": 2075,
+      "nodes": 2006,
+      "native_path_same_k": 603,
+      "native_path_same_k_positive4": 1266,
+      "native_path_same_k_positive8": 1833,
+      "matched_geometry_same_k": 537,
+      "matched_geometry_same_k_positive4": 981,
+      "matched_geometry_same_k_positive8": 1840,
+      "native_path_05": 751,
+      "native_path_05_positive4": 1089,
+      "native_path_05_positive8": 1523
+    },
+    {
+      "source": "ood_54",
+      "baseline_components": 92,
+      "k": 1734,
+      "nodes": 1770,
+      "native_path_same_k": 573,
+      "native_path_same_k_positive4": 788,
+      "native_path_same_k_positive8": 1197,
+      "matched_geometry_same_k": 511,
+      "matched_geometry_same_k_positive4": 610,
+      "matched_geometry_same_k_positive8": 1257,
+      "native_path_05": 599,
+      "native_path_05_positive4": 761,
+      "native_path_05_positive8": 1159
+    },
+    {
+      "source": "ood_64",
+      "baseline_components": 79,
+      "k": 1945,
+      "nodes": 1966,
+      "native_path_same_k": 615,
+      "native_path_same_k_positive4": 773,
+      "native_path_same_k_positive8": 1197,
+      "matched_geometry_same_k": 513,
+      "matched_geometry_same_k_positive4": 634,
+      "matched_geometry_same_k_positive8": 1257,
+      "native_path_05": 797,
+      "native_path_05_positive4": 627,
+      "native_path_05_positive8": 946
+    },
+    {
+      "source": "ood_75",
+      "baseline_components": 107,
+      "k": 1923,
+      "nodes": 1972,
+      "native_path_same_k": 638,
+      "native_path_same_k_positive4": 347,
+      "native_path_same_k_positive8": 705,
+      "matched_geometry_same_k": 564,
+      "matched_geometry_same_k_positive4": 352,
+      "matched_geometry_same_k_positive8": 808,
+      "native_path_05": 880,
+      "native_path_05_positive4": 270,
+      "native_path_05_positive8": 540
+    },
+    {
+      "source": "ood_86",
+      "baseline_components": 83,
+      "k": 2067,
+      "nodes": 2064,
+      "native_path_same_k": 622,
+      "native_path_same_k_positive4": 760,
+      "native_path_same_k_positive8": 1327,
+      "matched_geometry_same_k": 581,
+      "matched_geometry_same_k_positive4": 579,
+      "matched_geometry_same_k_positive8": 1380,
+      "native_path_05": 901,
+      "native_path_05_positive4": 587,
+      "native_path_05_positive8": 976
+    },
+    {
+      "source": "ood_97",
+      "baseline_components": 93,
+      "k": 1830,
+      "nodes": 1880,
+      "native_path_same_k": 601,
+      "native_path_same_k_positive4": 581,
+      "native_path_same_k_positive8": 1024,
+      "matched_geometry_same_k": 576,
+      "matched_geometry_same_k_positive4": 547,
+      "matched_geometry_same_k_positive8": 1133,
+      "native_path_05": 679,
+      "native_path_05_positive4": 532,
+      "native_path_05_positive8": 925
+    },
+    {
+      "source": "ood_108",
+      "baseline_components": 71,
+      "k": 1195,
+      "nodes": 1220,
+      "native_path_same_k": 366,
+      "native_path_same_k_positive4": 581,
+      "native_path_same_k_positive8": 993,
+      "matched_geometry_same_k": 295,
+      "matched_geometry_same_k_positive4": 427,
+      "matched_geometry_same_k_positive8": 962,
+      "native_path_05": 536,
+      "native_path_05_positive4": 434,
+      "native_path_05_positive8": 714
+    },
+    {
+      "source": "ood_118",
+      "baseline_components": 49,
+      "k": 1464,
+      "nodes": 1437,
+      "native_path_same_k": 428,
+      "native_path_same_k_positive4": 519,
+      "native_path_same_k_positive8": 891,
+      "matched_geometry_same_k": 387,
+      "matched_geometry_same_k_positive4": 494,
+      "matched_geometry_same_k_positive8": 1005,
+      "native_path_05": 453,
+      "native_path_05_positive4": 502,
+      "native_path_05_positive8": 862
+    },
+    {
+      "source": "ood_129",
+      "baseline_components": 71,
+      "k": 786,
+      "nodes": 839,
+      "native_path_same_k": 272,
+      "native_path_same_k_positive4": 353,
+      "native_path_same_k_positive8": 681,
+      "matched_geometry_same_k": 203,
+      "matched_geometry_same_k_positive4": 284,
+      "matched_geometry_same_k_positive8": 679,
+      "native_path_05": 336,
+      "native_path_05_positive4": 303,
+      "native_path_05_positive8": 561
+    }
+  ],
+  "decisions": {
+    "score_max": {
+      "accepted": 20160,
+      "accepted_strict_negative": 13423
+    },
+    "matched_platt": {
+      "accepted": 40,
+      "accepted_strict_negative": 28
+    },
+    "matched_geometry": {
+      "accepted": 7116,
+      "accepted_strict_negative": 4404
+    },
+    "native_path": {
+      "accepted": 16328,
+      "accepted_strict_negative": 9183
+    }
+  },
+  "relaxed_pooled": {
+    "score_max": {
+      "n": 99301,
+      "positive": 30960,
+      "ap": 0.5349002509037769,
+      "brier": 0.24670288365772391,
+      "ece10": 0.23798004509101983
+    },
+    "matched_platt": {
+      "n": 99301,
+      "positive": 30960,
+      "ap": 0.5349002509037769,
+      "brier": 0.19545129900298647,
+      "ece10": 0.06806331772120763
+    },
+    "matched_geometry": {
+      "n": 99301,
+      "positive": 30960,
+      "ap": 0.6989281846543501,
+      "brier": 0.15884318394064956,
+      "ece10": 0.131702578267875
+    },
+    "native_path": {
+      "n": 99301,
+      "positive": 30960,
+      "ap": 0.6802776092216423,
+      "brier": 0.14707861322133245,
+      "ece10": 0.11224902448588915
+    }
+  },
+  "source_wins_C_vs_geometry": {
+    "ap": 11,
+    "brier": 12
+  },
+  "paired_source_bootstrap_C_minus_geometry": {
+    "pooled_ap": {
+      "mean": 0.07029422632500772,
+      "ci95": [
+        0.04342144908091058,
+        0.0989338399855778
+      ],
+      "defined_draws": 1000
+    },
+    "pooled_brier": {
+      "mean": -0.01244089150415259,
+      "ci95": [
+        -0.01710616854580747,
+        -0.0073480018214016375
+      ],
+      "defined_draws": 1000
+    },
+    "macro_ap": {
+      "mean": 0.07727250656421993,
+      "ci95": [
+        0.04889605829599017,
+        0.10551515406293947
+      ],
+      "defined_draws": 1000
+    },
+    "macro_brier": {
+      "mean": -0.012378934550747435,
+      "ci95": [
+        -0.016653974578069983,
+        -0.007882157997073503
+      ],
+      "defined_draws": 1000
+    }
+  },
+  "bootstrap_seed": 20261212,
+  "bootstrap_repeats": 1000,
+  "inputs_sha256": {
+    "experiments\\results\\2026-12-11\\ood_holdout\\summary.json": "64bee1aef434a29c9ad0e32168af85ac4719b92659bbb0e84c4b32d9bf10003f",
+    "experiments\\results\\2026-12-11\\ood_holdout\\candidates.csv.gz": "139a3c8be2730ba08c97f4ea72119531d3eead9ed3a76f1804bcc81b45c45601",
+    "experiments\\results\\2026-12-11\\ood_holdout\\predictions_frozen.json": "c380b8301f5201bdc12ef5b2e97d745c07a605623bfdd1ff145568de01e8bb15",
+    "experiments\\results\\2026-12-08\\matched_calibration\\models_numeric.json": "1d8273a0dad8426f4fe89a9906a2e0e96e5a5ad3029f7afef79d1cd39c357839"
+  },
+  "wall_seconds": 6.391000000000531
+}

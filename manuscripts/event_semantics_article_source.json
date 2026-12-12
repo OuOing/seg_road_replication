@@ -1,7 +1,7 @@
 {
   "title": "Event Semantics, Baseline State, and Repair Utility in Road-Graph Confidence",
   "status": "Research draft; authors, venue, source-independent confirmation, and final submission editing pending",
-  "abstract": "Connection scores can refer to sampled-graph adjacency, support for a specified path, or the functional effect of adding that path to a network. These events are not interchangeable. We study them using frozen queries, original graph identities, source-role separation, and fixed matching populations. Three matched connection heads share image features and initialization. Path-aligned training improves path-proxy ranking across three optimization seeds, but replacing adjacency edges consistently fragments the graphs. A complete audit of 3,546 potential bridges identifies only 49 and 8 candidates satisfying both path support and finite-reachability recovery without detected harm in the development and role-out groups; additionally requiring positive route-length improvement leaves 48 and 8. A graph-context model improves source-held-out development metrics but does not retain an advantage in the role-out group. A component-count relation explains propagation of existing graph errors, while an isolated sampling diagnosis explains a failed TOPO identity check without revising official scores. A frozen external three-image pilot retains path-score gains without establishing repair safety. A compact replay bundle reproduces every marginal bridge effect without images or model checkpoints. The evidence motivates event-specific confidence and graph-state-aware assessment, rather than a deployment risk guarantee.",
+  "abstract": "Connection scores can refer to sampled-graph adjacency, support for a specified path, or the functional effect of adding that path to a network. These events are not interchangeable. We study them using frozen queries, original graph identities, source-role separation, and fixed matching populations. Three matched connection heads share image features and initialization. Path-aligned training improves path-proxy ranking across three optimization seeds, but replacing adjacency edges consistently fragments the graphs. A complete audit of 3,546 potential bridges identifies only 49 and 8 candidates satisfying both path support and finite-reachability recovery without detected harm in the development and role-out groups; additionally requiring positive route-length improvement leaves 48 and 8. A graph-context model improves source-held-out development metrics but does not retain an advantage in the role-out group. A component-count relation explains propagation of existing graph errors, while an isolated sampling diagnosis explains a failed TOPO identity check without revising official scores. A prediction-before-label evaluation of 13 fixed official OOD tiles confirms higher four-meter path AP than a matched-supervision geometry map (0.4358 versus 0.3666), while matched-count replacement increases graph components from 1,057 to 6,355. Geographic independence remains unverified. A compact replay bundle reproduces every marginal bridge effect without images or model checkpoints. The evidence motivates event-specific confidence and graph-state-aware assessment, rather than a deployment risk guarantee.",
   "blocks": [
     [
       "heading",
@@ -130,6 +130,10 @@
     [
       "paragraph",
       "AP, Brier, ten-bin ECE, source-macro metrics, and their applicable denominators are reported. Source bootstraps resample frozen predictions 1,000 times and do not refit the models; their intervals are conditional on the completed training. Author-style graph metrics require actual-reference identity checks at tolerance 1e-3. Failed or undefined conditions are retained rather than replaced by zero or a partial full-benchmark mean."
+    ],
+    [
+      "paragraph",
+      "A separate confirmation protocol freezes 13 equidistant filename ranks from the 130 official Global-Scale OOD tiles: IDs 0, 11, 22, 32, 43, 54, 64, 75, 86, 97, 108, 118, and 129. The original A4/C head and numeric maps are fixed before image access; every prediction and cache hash is saved before any of these labels is acquired. Images and graphs match the publisher hashes at a pinned mirror revision. No sample, threshold, seed, or model is selected using their outcomes. This systematic subset is not the complete official benchmark. Official OOD denotes the publisher partition; geographic separation from WildRoad or foundation-model pretraining is unknown."
     ],
     [
       "heading",
@@ -505,6 +509,72 @@
     ],
     [
       "heading",
+      "5.8. Prediction-before-label OOD confirmation"
+    ],
+    [
+      "table",
+      {
+        "caption": "Table 6. First frozen-role confirmation on 13 official OOD tiles: 99,301 queries and 14,933 four-meter positives; all 13 sources have defined AP. No refitting or outcome-based source selection.",
+        "rows": [
+          [
+            "Score",
+            "Pooled AP",
+            "Pooled Brier",
+            "Macro AP",
+            "Macro Brier"
+          ],
+          [
+            "Original adjacency",
+            "0.3055",
+            "0.2049",
+            "0.3207",
+            "0.2183"
+          ],
+          [
+            "Matched Platt",
+            "0.3055",
+            "0.1284",
+            "0.3207",
+            "0.1361"
+          ],
+          [
+            "Matched geometry",
+            "0.3666",
+            "0.1145",
+            "0.3702",
+            "0.1224"
+          ],
+          [
+            "C: predicted/path",
+            "0.4358",
+            "0.1022",
+            "0.4471",
+            "0.1101"
+          ]
+        ],
+        "widths": [
+          165,
+          75,
+          75,
+          80,
+          80
+        ]
+      }
+    ],
+    [
+      "paragraph",
+      "C exceeds the geometry map in AP on 11 of 13 sources and in Brier on 12 of 13. The pooled AP difference is 0.069265 and Brier difference is -0.012330. A supplemental 1,000-repeat paired source bootstrap gives conditional intervals [0.043421, 0.098934] and [-0.017106, -0.007348], respectively. This interval analysis supplements the original frozen point comparisons and does not make the systematic tile sample representative of a geographic population. IDs 75 and 118 do not improve AP; ID 75 also does not improve Brier. Every source remains in the results."
+    ],
+    [
+      "paragraph",
+      "With every prediction node retained and 20,160 edges selected in both conditions, C replacement increases summed components from 1,057 to 6,355; geometry replacement gives 5,582. All 13 sources fragment more under C replacement. C removes 8,255 original edges, including 4,852 original bridges. A disjoint-set implementation independently reproduces 52 original/replacement component counts. These are structural diagnostics, not official graph-accuracy scores or proof that every removed adjacency was correct."
+    ],
+    [
+      "paragraph",
+      "At the unchanged 0.5 threshold, C accepts 16,328 candidates, of which 9,183 are four-meter proxy negatives; geometry accepts 7,116 with 4,404 negatives. Better pooled scoring therefore does not establish a safe threshold or an effective repair policy. Four-to-eight-meter tolerance changes 16,027 labels. At eight meters, geometry exceeds C in pooled AP (0.698928 versus 0.680278), although C has lower Brier (0.147079 versus 0.158843). Same-K four-meter positives favor C over geometry (8,513 versus 7,145), while eight-meter positives favor geometry (14,296 versus 13,689). No uniform superiority across tolerances is supported. The original inference and CPU budgets are met; summed per-tile inference/cache time is 252.812 seconds and CPU evaluation takes 106.906 seconds. Raw directional scores replay exactly. Prediction hashes, all candidates, source results, and acquisition failures are retained. These 13 tiles become viewed confirmation data after this evaluation and cannot serve as untouched tests for a subsequently tuned method."
+    ],
+    [
+      "heading",
       "6. Limitations and practical implications"
     ],
     [
@@ -513,7 +583,7 @@
     ],
     [
       "paragraph",
-      "The finite duplicate audit finds no exact duplicates among 95 images and retrieves no perceptual-hash pair at the fixed threshold; consequently, ORB verification is not run. No image carries GPS EXIF. These observations do not establish geographic independence. A new thirteen-ID official OOD subset has a frozen model and acquisition protocol, but image transfer stalls before any file is received. Zero new images, labels, predictions, or OOD results are claimed. Request timeouts failed to cap response-open and worker-exit waits; an isolated hard-deadline guard is added and tested rather than silently retrying."
+      "The finite duplicate audit finds no exact duplicates among the original 95 images and retrieves no perceptual-hash pair at the fixed threshold; consequently, ORB verification is not run. No original image carries GPS EXIF. A further 1,235 OOD-versus-original source-pair comparison retrieves no candidate at the same fixed whole-image/quadrant threshold. Neither result establishes geographic or pretraining independence. Original transfer failures remain recorded; an already configured local proxy later permits the same pinned OOD assets to be acquired, with publisher byte counts and hashes verified. Transport changes do not change scientific source roles or replace actual human reference validation. Seven review cases are prepared, but zero human reviews are completed."
     ],
     [
       "paragraph",
@@ -529,7 +599,7 @@
     ],
     [
       "paragraph",
-      "The artifact includes original-ID geometry controls, matching-prefix preservation, bridge-effect tests, a 676-case nonempty histogram property check, phase guards, and a blocked-thread hard-download-deadline subprocess test. Actual-data Dijkstra, frozen-score replay, route-error boundary controls, and a two-node TOPO sampling counterexample complement those tests. Source availability and original data permissions remain requirements for a submission artifact."
+      "The artifact includes original-ID geometry controls, matching-prefix preservation, bridge-effect tests, a 676-case nonempty histogram property check, phase guards, and a blocked-thread hard-download-deadline subprocess test. Actual-data Dijkstra, frozen-score replay, route-error boundary controls, and a two-node TOPO sampling counterexample complement those tests. A separate CPU-only public replay verifies all 99,301 OOD score rows, per-source metrics, decisions, and 39 graph conditions using only the versioned summary and compressed score table, without imagery, checkpoints, GT files, or CUDA. It verifies stored labels and graph construction rather than independently validating the labels. Source availability and original data permissions remain requirements for a submission artifact."
     ],
     [
       "heading",
