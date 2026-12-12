@@ -2,7 +2,7 @@
   "review_date_local": "2026-12-12",
   "timezone": "Asia/Shanghai",
   "pdf": "output/pdf/event_semantics_draft.pdf",
-  "sha256": "6bc475e58c1818ae285872e83eb753fd633386c13a0d038fc237d82c588f065f",
+  "sha256": "8bd4ceb2971ed10c3145720d8fbf78f20f80b6675d7ebee875ee7b2fac4e6c11",
   "pages_reviewed": [
     1,
     2,
@@ -13,9 +13,10 @@
     7,
     8,
     9,
-    10
+    10,
+    11
   ],
-  "method": "Poppler 100 dpi: all ten pages inspected; after orphan-heading correction, pages 8-10 reinspected and pages 1-7 pixel-identical to reviewed renders",
+  "method": "Poppler 100 dpi: pages 9-11 individually inspected; pages 1-8 pixel-identical to previously inspected final renders",
   "visual_result": "No clipping, overlap, broken tables, missing English glyphs or orphan section heading detected",
   "figures": 2,
   "tables": 6,

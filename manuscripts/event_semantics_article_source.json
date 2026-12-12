@@ -575,6 +575,18 @@
     ],
     [
       "heading",
+      "5.9. Post-hoc OOD bridge-effect diagnosis"
+    ],
+    [
+      "paragraph",
+      "After viewing the frozen OOD scoring results, we extend the existing single-bridge definition to all 13 tiles without training or policy selection. The same rejected, incident-endpoint, cross-component rule gives 15,221 candidates. Node-first matching with four-meter edge fallback covers 10,905 of 26,943 original clipped GT controls, leaving substantial unmatched coverage. Only 9,955 candidates have controls on both sides; 5,266 remain unobservable. There are 181 finite-recovery positives and 180 positives additionally requiring route-error gain. Of 108 four-meter path positives in this bridge pool, 107 are observable and only 15 satisfy both functional definitions. Among those 107, 86 induce additional shortening, 18 create new false reachability, and 92 have at least one of these harms. All 18 false-reachability cases involve a pre-existing matched-reference identity mixture on one side. These are proxy- and matching-defined effects, not human-confirmed illegal turns."
+    ],
+    [
+      "paragraph",
+      "Functional-event AP is 0.043082 for original scores, 0.035301 for geometry, and 0.081861 for C on the 9,955 observable bridges. This is a different target and population from Table 6; no new functional predictor or statistical superiority claim follows. The initial implementation stops at its 5,000-candidate resource cap before computing functional labels. An outcome-free inventory then motivates grouping the same candidates into 751 original component pairs, retaining the failed attempt and every candidate. The revised 180-second protocol completes in 7.391 seconds. The 751 independent histogram counts agree with all 15,221 candidate effects. Only 26 of the original 65 designated checks have nonempty cross-control matrices; a separate outcome-unselected first-five-observable check per source validates 65 nonempty actual added graphs, with maximum distance discrepancy 5.01e-12. Saved effects and score provenance also replay without GT or model assets. This supplementary diagnosis is post-hoc and is not an untouched assessment of a newly selected repair method."
+    ],
+    [
+      "heading",
       "6. Limitations and practical implications"
     ],
     [

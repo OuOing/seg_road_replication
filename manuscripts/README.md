@@ -36,4 +36,6 @@ python code/audit_manuscript_evidence.py
 
 公开CPU复算：`python code/replay_public_ood.py`。仅读取公开summary及压缩分数表，验证13图指标、0.5决策和39组构图条件，不读取本地影像/GT/权重。保存的代理标签有效性仍需另行核查。
 
+11页最新版第5.9节加入[评分查看后的OOD补桥诊断](../experiments/2026-12-12_ood_bridge_results.md)：15,221候选、751个分量对，65条非空真实加边Dijkstra另行核查。公开保存效果重放入口`python code/replay_public_ood_bridges.py`，无需原GT/影像/权重；不能将保存效果转写核对称为独立重算GT。
+
 本版已合入[训练监督先导](../experiments/2026-12-11_joint_supervision_results.md)与[定义/指标机制诊断](../experiments/2026-12-11_definition_and_metric_results.md)。旧模型标签与AP/Brier保留，明确区分有限恢复、正距离改善及不同预测图不可直接使用的TOPO同图oracle控制。最新完整测试在工作区隔离临时目录中通过184项，环境与首次失败记录见[验证记录](../experiments/results/2026-12-11/validation/full_suite.json)。

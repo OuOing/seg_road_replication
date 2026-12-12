@@ -1,0 +1,30 @@
+{
+  "all_passed": true,
+  "sources": 13,
+  "candidates": 15221,
+  "observable": 9955,
+  "unobservable": 5266,
+  "functional_positive": 181,
+  "positive_gain_functional": 180,
+  "path4_positive_all": 108,
+  "path4_positive_observed": 107,
+  "joint4_finite": 15,
+  "joint4_gain": 15,
+  "path4_new_false_candidates": 18,
+  "path4_shortening_candidates": 86,
+  "path4_false_candidates_with_mixed_side": 18,
+  "observed_path_harm_union": 92,
+  "functional_ranking_ap": {
+    "score_max": 0.04308229918725563,
+    "matched_geometry": 0.03530097167939081,
+    "native_path": 0.08186112792374396
+  },
+  "maximum_ap_error": 0.0,
+  "actual_nonempty_validation_record_checked": true,
+  "scope": "Saved effects/events/counts and score provenance replay; does not independently recompute GT distances",
+  "input_sha256": {
+    "summary.json": "3acc45be9bfc15a218323ac49c4672220cd7e3a8f8d600e86b61630a45456f39",
+    "candidates.csv.gz": "a6e864b370f1982330db62fa9cada85971cb91f9e895feba8d5b2d03d763a68a"
+  },
+  "wall_seconds": 0.5160000000005311
+}

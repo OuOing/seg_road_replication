@@ -1,0 +1,114 @@
+{
+  "scope": "Resources only: no route distances, functional labels, fitting or outcomes used for selection",
+  "source_count": 13,
+  "records": [
+    {
+      "source": "ood_0",
+      "pool": 5151,
+      "unique_component_pairs": 172,
+      "controls": 1345,
+      "augmented_nodes": 3079,
+      "distance_matrix_cells": 5950280
+    },
+    {
+      "source": "ood_11",
+      "pool": 142,
+      "unique_component_pairs": 32,
+      "controls": 316,
+      "augmented_nodes": 870,
+      "distance_matrix_cells": 374776
+    },
+    {
+      "source": "ood_22",
+      "pool": 269,
+      "unique_component_pairs": 20,
+      "controls": 855,
+      "augmented_nodes": 1858,
+      "distance_matrix_cells": 2319615
+    },
+    {
+      "source": "ood_32",
+      "pool": 245,
+      "unique_component_pairs": 28,
+      "controls": 832,
+      "augmented_nodes": 1885,
+      "distance_matrix_cells": 2260544
+    },
+    {
+      "source": "ood_43",
+      "pool": 391,
+      "unique_component_pairs": 32,
+      "controls": 1460,
+      "augmented_nodes": 3082,
+      "distance_matrix_cells": 6631320
+    },
+    {
+      "source": "ood_54",
+      "pool": 1173,
+      "unique_component_pairs": 65,
+      "controls": 964,
+      "augmented_nodes": 2435,
+      "distance_matrix_cells": 3276636
+    },
+    {
+      "source": "ood_64",
+      "pool": 1550,
+      "unique_component_pairs": 65,
+      "controls": 912,
+      "augmented_nodes": 2622,
+      "distance_matrix_cells": 3223008
+    },
+    {
+      "source": "ood_75",
+      "pool": 1763,
+      "unique_component_pairs": 86,
+      "controls": 492,
+      "augmented_nodes": 2325,
+      "distance_matrix_cells": 1385964
+    },
+    {
+      "source": "ood_86",
+      "pool": 622,
+      "unique_component_pairs": 46,
+      "controls": 881,
+      "augmented_nodes": 2678,
+      "distance_matrix_cells": 3135479
+    },
+    {
+      "source": "ood_97",
+      "pool": 1512,
+      "unique_component_pairs": 56,
+      "controls": 698,
+      "augmented_nodes": 2357,
+      "distance_matrix_cells": 2132390
+    },
+    {
+      "source": "ood_108",
+      "pool": 1316,
+      "unique_component_pairs": 78,
+      "controls": 881,
+      "augmented_nodes": 1867,
+      "distance_matrix_cells": 2420988
+    },
+    {
+      "source": "ood_118",
+      "pool": 284,
+      "unique_component_pairs": 20,
+      "controls": 683,
+      "augmented_nodes": 1926,
+      "distance_matrix_cells": 1781947
+    },
+    {
+      "source": "ood_129",
+      "pool": 803,
+      "unique_component_pairs": 51,
+      "controls": 586,
+      "augmented_nodes": 1260,
+      "distance_matrix_cells": 1081756
+    }
+  ],
+  "total_candidates": 15221,
+  "total_component_pairs": 751,
+  "original_matrix_bounds_passed": true,
+  "wall_seconds": 2.358999999999469
+}

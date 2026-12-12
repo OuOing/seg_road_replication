@@ -1,0 +1,389 @@
+{
+  "all_passed": true,
+  "sources": 13,
+  "original_designated": 65,
+  "original_designated_nonempty": 26,
+  "additional_nonempty_checks": 65,
+  "records": [
+    {
+      "source": "ood_0",
+      "original_designated_checks": 5,
+      "original_designated_nonempty": 4,
+      "additional_nonempty_checks": 5,
+      "node_pairs": [
+        [
+          6,
+          601
+        ],
+        [
+          6,
+          1547
+        ],
+        [
+          6,
+          2017
+        ],
+        [
+          6,
+          2052
+        ],
+        [
+          9,
+          550
+        ]
+      ],
+      "maximum_absolute_distance_error": 6.821210263296962e-13
+    },
+    {
+      "source": "ood_11",
+      "original_designated_checks": 5,
+      "original_designated_nonempty": 2,
+      "additional_nonempty_checks": 5,
+      "node_pairs": [
+        [
+          10,
+          507
+        ],
+        [
+          29,
+          142
+        ],
+        [
+          29,
+          149
+        ],
+        [
+          29,
+          545
+        ],
+        [
+          39,
+          545
+        ]
+      ],
+      "maximum_absolute_distance_error": 5.684341886080802e-14
+    },
+    {
+      "source": "ood_22",
+      "original_designated_checks": 5,
+      "original_designated_nonempty": 2,
+      "additional_nonempty_checks": 5,
+      "node_pairs": [
+        [
+          29,
+          768
+        ],
+        [
+          35,
+          148
+        ],
+        [
+          108,
+          839
+        ],
+        [
+          130,
+          458
+        ],
+        [
+          141,
+          220
+        ]
+      ],
+      "maximum_absolute_distance_error": 1.3642420526593924e-12
+    },
+    {
+      "source": "ood_32",
+      "original_designated_checks": 5,
+      "original_designated_nonempty": 0,
+      "additional_nonempty_checks": 5,
+      "node_pairs": [
+        [
+          106,
+          750
+        ],
+        [
+          157,
+          986
+        ],
+        [
+          157,
+          1281
+        ],
+        [
+          184,
+          353
+        ],
+        [
+          184,
+          445
+        ]
+      ],
+      "maximum_absolute_distance_error": 2.2737367544323206e-12
+    },
+    {
+      "source": "ood_43",
+      "original_designated_checks": 5,
+      "original_designated_nonempty": 3,
+      "additional_nonempty_checks": 5,
+      "node_pairs": [
+        [
+          49,
+          914
+        ],
+        [
+          60,
+          715
+        ],
+        [
+          60,
+          1405
+        ],
+        [
+          89,
+          1995
+        ],
+        [
+          118,
+          218
+        ]
+      ],
+      "maximum_absolute_distance_error": 4.547473508864641e-12
+    },
+    {
+      "source": "ood_54",
+      "original_designated_checks": 5,
+      "original_designated_nonempty": 1,
+      "additional_nonempty_checks": 5,
+      "node_pairs": [
+        [
+          21,
+          1013
+        ],
+        [
+          61,
+          72
+        ],
+        [
+          61,
+          207
+        ],
+        [
+          61,
+          679
+        ],
+        [
+          61,
+          681
+        ]
+      ],
+      "maximum_absolute_distance_error": 2.2737367544323206e-12
+    },
+    {
+      "source": "ood_64",
+      "original_designated_checks": 5,
+      "original_designated_nonempty": 0,
+      "additional_nonempty_checks": 5,
+      "node_pairs": [
+        [
+          45,
+          534
+        ],
+        [
+          45,
+          590
+        ],
+        [
+          45,
+          596
+        ],
+        [
+          45,
+          732
+        ],
+        [
+          45,
+          1454
+        ]
+      ],
+      "maximum_absolute_distance_error": 6.821210263296962e-13
+    },
+    {
+      "source": "ood_75",
+      "original_designated_checks": 5,
+      "original_designated_nonempty": 0,
+      "additional_nonempty_checks": 5,
+      "node_pairs": [
+        [
+          33,
+          213
+        ],
+        [
+          33,
+          491
+        ],
+        [
+          36,
+          1121
+        ],
+        [
+          36,
+          1275
+        ],
+        [
+          45,
+          1275
+        ]
+      ],
+      "maximum_absolute_distance_error": 2.2737367544323206e-12
+    },
+    {
+      "source": "ood_86",
+      "original_designated_checks": 5,
+      "original_designated_nonempty": 1,
+      "additional_nonempty_checks": 5,
+      "node_pairs": [
+        [
+          36,
+          1509
+        ],
+        [
+          54,
+          1750
+        ],
+        [
+          54,
+          2017
+        ],
+        [
+          103,
+          1509
+        ],
+        [
+          111,
+          155
+        ]
+      ],
+      "maximum_absolute_distance_error": 3.637978807091713e-12
+    },
+    {
+      "source": "ood_97",
+      "original_designated_checks": 5,
+      "original_designated_nonempty": 0,
+      "additional_nonempty_checks": 5,
+      "node_pairs": [
+        [
+          109,
+          1047
+        ],
+        [
+          131,
+          156
+        ],
+        [
+          131,
+          901
+        ],
+        [
+          131,
+          932
+        ],
+        [
+          131,
+          945
+        ]
+      ],
+      "maximum_absolute_distance_error": 3.410605131648481e-13
+    },
+    {
+      "source": "ood_108",
+      "original_designated_checks": 5,
+      "original_designated_nonempty": 3,
+      "additional_nonempty_checks": 5,
+      "node_pairs": [
+        [
+          3,
+          733
+        ],
+        [
+          11,
+          28
+        ],
+        [
+          11,
+          964
+        ],
+        [
+          18,
+          28
+        ],
+        [
+          18,
+          55
+        ]
+      ],
+      "maximum_absolute_distance_error": 1.3642420526593924e-12
+    },
+    {
+      "source": "ood_118",
+      "original_designated_checks": 5,
+      "original_designated_nonempty": 5,
+      "additional_nonempty_checks": 5,
+      "node_pairs": [
+        [
+          20,
+          192
+        ],
+        [
+          20,
+          837
+        ],
+        [
+          38,
+          192
+        ],
+        [
+          38,
+          837
+        ],
+        [
+          45,
+          192
+        ]
+      ],
+      "maximum_absolute_distance_error": 5.002220859751105e-12
+    },
+    {
+      "source": "ood_129",
+      "original_designated_checks": 5,
+      "original_designated_nonempty": 5,
+      "additional_nonempty_checks": 5,
+      "node_pairs": [
+        [
+          1,
+          76
+        ],
+        [
+          1,
+          140
+        ],
+        [
+          1,
+          158
+        ],
+        [
+          1,
+          165
+        ],
+        [
+          1,
+          434
+        ]
+      ],
+      "maximum_absolute_distance_error": 2.2737367544323206e-13
+    }
+  ],
+  "scope": "First five observable candidates per source, selected without effect/path/score outcomes; all cross-control pairs; not all candidates",
+  "maximum_absolute_distance_error": 5.002220859751105e-12,
+  "wall_seconds": 5.016000000000531
+}

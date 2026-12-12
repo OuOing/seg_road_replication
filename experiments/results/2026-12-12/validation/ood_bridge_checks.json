@@ -1,0 +1,13 @@
+{
+  "new_grouping_tests": 2,
+  "all_passed": true,
+  "original_designated_dijkstra_checks": 65,
+  "original_nonempty_checks": 26,
+  "additional_nonempty_actual_graph_checks": 65,
+  "maximum_distance_error": 5.002220859751105e-12,
+  "independent_component_pairs": 751,
+  "candidate_counter_agreements": 15221,
+  "public_saved_effect_replay_passed": true,
+  "original_resource_failure_retained": true,
+  "older_full_suite_rerun": false
+}

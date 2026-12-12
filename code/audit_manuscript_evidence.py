@@ -211,11 +211,25 @@ def main():
         compare(macro,ood['models'][name]['macro'],f'ood/{name}/macro')
         expected = [f'{m[key]:.4f}' for m in (pooled,macro) for key in ('ap','brier')]
         assert tables[5][index][1:] == expected
+    bridge_summary = read('experiments/results/2026-12-12/ood_bridge_grouped/summary.json')
+    bridge_rows = read('experiments/results/2026-12-12/ood_bridge_grouped/candidates.csv.gz')
+    observed = [r for r in bridge_rows if r['observable']=='True']
+    assert len(bridge_rows)==15221 and len(observed)==9955
+    bridge_aps = {}
+    for name in ('score_max','matched_geometry','native_path'):
+        value = measures(observed,'functional',name)['ap']
+        assert abs(value-bridge_summary['functional_ranking_ap'][name])<1e-12
+        bridge_aps[name]=value
+    assert sum(r['joint4_gain']=='1' for r in bridge_rows)==15
+    assert sum(r['label4']=='1' for r in observed)==107
+    bridge_validation=read('experiments/results/2026-12-12/ood_bridge_grouped/nonempty_dijkstra_validation.json')
+    assert bridge_validation['all_passed'] and bridge_validation['additional_nonempty_checks']==65
     report = {'scope': 'Frozen-score replay including completed OOD scores and common-control table transcription; no fitting, images, weights or GT access',
               'all_passed': True, 'metric_pairs_replayed': len(comparisons),
               'numeric_table_cells_verified': 89, 'common_control_table_checks': True, 'ood_table_checks': True, 'maximum_absolute_metric_error':
                   max(max(item['absolute_error'].values()) for item in comparisons),
-              'bridge_populations': conjunction, 'comparisons': comparisons,
+              'bridge_populations': conjunction, 'ood_bridge_supplementary_ap_replayed': bridge_aps,
+              'ood_bridge_nonempty_dijkstra_record_checked': True, 'comparisons': comparisons,
               'inputs_sha256': inputs, 'wall_seconds': time.monotonic() - started}
     out = RESULTS / '2026-12-11/manuscript_evidence'
     out.mkdir(parents=True, exist_ok=True)

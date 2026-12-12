@@ -12,7 +12,10 @@
     "Full 99,301-query frozen OOD evaluation, 112 metric-set replay and 52 independent component counts",
     "CPU-only public artifact replay using two versioned files",
     "164 manuscript AP/Brier comparisons and 89 table entries verified",
-    "Seven new download-guard and replay-boundary tests"
+    "Seven new download-guard and replay-boundary tests",
+    "Post-hoc 13-source bridge diagnosis: 15,221 candidates, 751 original component pairs; original failed resource gate retained",
+    "Additional 65 nonempty actual-graph Dijkstra checks and public saved-effect replay",
+    "Eleven-page final manuscript visual review and two grouping boundary tests"
   ],
   "external_confirmation": {
     "state": "completed_frozen_role_confirmation_geographic_independence_unknown",

@@ -1,10 +1,12 @@
 {
   "pdf_sha256_verified": true,
-  "pdf_sha256": "6bc475e58c1818ae285872e83eb753fd633386c13a0d038fc237d82c588f065f",
-  "pages": 10,
+  "pdf_sha256": "8bd4ceb2971ed10c3145720d8fbf78f20f80b6675d7ebee875ee7b2fac4e6c11",
+  "pages": 11,
   "visual_review_hash_matches": true,
   "references_and_citations": 11,
   "tables": 6,
   "raw_table_checks": "164 AP/Brier pairs and 89 numeric table entries; separate actual-data checks include 28 common-control and 52 OOD component counts",
-  "latex_compiled": false
+  "latex_compiled": false,
+  "ood_bridge_supplementary_ap_checks": 3,
+  "ood_bridge_nonempty_actual_graph_checks": 65
 }

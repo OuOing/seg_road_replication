@@ -1,0 +1,7 @@
+{
+  "plan_sha256_lf": "84d7b81a1ca1a6a859f52613acbcf0be8582f241a2c704ac43a12a3a47da5624",
+  "parent_sha256": "64bee1aef434a29c9ad0e32168af85ac4719b92659bbb0e84c4b32d9bf10003f",
+  "scores_sha256": "139a3c8be2730ba08c97f4ea72119531d3eead9ed3a76f1804bcc81b45c45601",
+  "cpu_budget_seconds": 300,
+  "scope": "Post-hoc fixed-definition diagnostic; outcomes not used for training"
+}
